@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:20+00:00",
+ "generated": "2026-11-30T14:56+00:00",
  "window": 28,
  "since": "2026-11-02",
  "objectives": {
@@ -15,8 +15,8 @@
     "quoted": 0.3661,
     "landed": 0.3
    },
-   "emptyDays": 9,
-   "closingMovePct": 0.72
+   "emptyDays": 10,
+   "closingMovePct": 0.69
   },
   "list": {
    "football": {
@@ -36,12 +36,12 @@
     "landed": 0.88
    },
    "nba": {
-    "n": 13,
-    "won": 11,
-    "expected": 11.0,
-    "z": -0.01,
-    "quoted": 0.8474,
-    "landed": 0.8462
+    "n": 14,
+    "won": 12,
+    "expected": 11.8,
+    "z": 0.12,
+    "quoted": 0.8454,
+    "landed": 0.8571
    },
    "ncaab": {
     "n": 208,
@@ -69,12 +69,12 @@
    }
   },
   "listAll": {
-   "n": 370,
-   "won": 330,
-   "expected": 325.3,
-   "z": 0.77,
-   "quoted": 0.8791,
-   "landed": 0.8919
+   "n": 371,
+   "won": 331,
+   "expected": 326.1,
+   "z": 0.8,
+   "quoted": 0.879,
+   "landed": 0.8922
   },
   "honesty": {
    "worstBand": {
@@ -88,7 +88,7 @@
    }
   },
   "coverage": {
-   "fixtures": 1569,
+   "fixtures": 1576,
    "unrated": 0
   }
  },
@@ -96,14 +96,14 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "9 of 28 Card days had no full-rule group",
-   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-09, 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "title": "10 of 29 Card days had no full-rule group",
+   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 28,
+    "n": 29,
     "won": 19,
-    "expected": 28.0,
+    "expected": 29.0,
     "quoted": 1.0,
-    "landed": 0.679,
+    "landed": 0.655,
     "z": -4.0
    },
    "metric": "card",
@@ -161,17 +161,17 @@
    "key": "hq-reserve-other-sports",
    "owner": "curator",
    "title": "Reserve (other sports) landing below its quotes",
-   "brief": "Other Sports reserve picks over the last 28 days: 321 of 486 landed (66%) against 356.6 expected (73% quoted), z -3.7. Find which bands or competitions carry the gap and whether the reserve should exclude them.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Other Sports reserve picks over the last 28 days: 322 of 488 landed (66%) against 357.9 expected (73% quoted), z -3.7. Find which bands or competitions carry the gap and whether the reserve should exclude them.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 486,
-    "won": 321,
-    "expected": 356.6,
-    "z": -3.71,
-    "quoted": 0.7338,
-    "landed": 0.6605
+    "n": 488,
+    "won": 322,
+    "expected": 357.9,
+    "z": -3.73,
+    "quoted": 0.7335,
+    "landed": 0.6598
    },
    "metric": "honesty",
-   "score": 5.56
+   "score": 5.59
   },
   {
    "key": "hq-card-price-1.3",
