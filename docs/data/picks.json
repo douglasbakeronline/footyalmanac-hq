@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T05:30:21",
- "fetched": "2026-12-01T06:16:31.615816+00:00",
+ "generated": "2026-12-01T10:55:17",
+ "fetched": "2026-12-01T11:00:40.005394+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -364,8 +364,8 @@
      "t": "10:00",
      "ko": "2026-12-01T10:00:00Z",
      "lg": "af.343",
-     "lgName": "First League",
-     "country": "Armenia",
+     "lgName": "Armenia First League",
+     "sport": "football",
      "h": "BKMA II",
      "a": "Ararat-Armenia II",
      "side": "h",
@@ -376,18 +376,14 @@
       "d": 0.1314,
       "a": 0.0719
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5371,
-     "o25": 0.6035,
      "hit": 0.7832,
      "hitN": 964,
-     "celtic": false,
      "list": true,
      "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "12:20",
@@ -435,18 +431,24 @@
     },
     {
      "t": "09:00",
+     "ko": "2026-12-01T09:00:00Z",
      "lg": "WTA",
-     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9",
+     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9 \u00b7 Round 1",
      "sport": "tennis",
      "h": "Mina Hodzic",
      "a": "Samira De Stefano",
      "side": "a",
      "pick": "Samira De Stefano",
      "c": 0.7866,
+     "p": null,
      "hit": 0.8286,
      "hitN": 70,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "lost",
+     "score": null,
+     "res": "Mina Hodzic won"
     },
     {
      "t": "20:15",
@@ -733,18 +735,24 @@
     },
     {
      "t": "10:30",
+     "ko": "2026-12-01T10:30:00Z",
      "lg": "WTA",
-     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9",
+     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9 \u00b7 Round 1",
      "sport": "tennis",
      "h": "Weronika Falkowska",
      "a": "Rositsa Dencheva",
      "side": "a",
      "pick": "Rositsa Dencheva",
      "c": 0.6855,
+     "p": null,
      "hit": 0.699,
      "hitN": 103,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "01:00",
@@ -1223,6 +1231,35 @@
      "unrated": false
     },
     {
+     "t": "18:00",
+     "ko": "2026-12-01T18:00:00Z",
+     "lg": "afc.285",
+     "lgName": "Cupa Rom\u00e2niei",
+     "country": "Romania",
+     "h": "FCSB",
+     "a": "Csikszereda",
+     "side": "h",
+     "pick": "FCSB",
+     "c": 0.5734,
+     "p": {
+      "h": 0.5734,
+      "d": 0.2606,
+      "a": 0.166
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.4881,
+     "o25": 0.5167,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-01T15:00:00Z",
      "lg": "afc.420",
@@ -1276,35 +1313,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "18:00",
-     "ko": "2026-12-01T18:00:00Z",
-     "lg": "afc.285",
-     "lgName": "Cupa Rom\u00e2niei",
-     "country": "Romania",
-     "h": "FCSB",
-     "a": "Csikszereda",
-     "side": "h",
-     "pick": "FCSB",
-     "c": 0.5644,
-     "p": {
-      "h": 0.5644,
-      "d": 0.2628,
-      "a": 0.1728
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.4944,
-     "o25": 0.5141,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -2151,35 +2159,6 @@
      "unrated": false
     },
     {
-     "t": "19:30",
-     "ko": "2026-12-01T19:30:00Z",
-     "lg": "afc.209",
-     "lgName": "Schweizer Cup",
-     "country": "Switzerland",
-     "h": "Lausanne",
-     "a": "Grasshoppers",
-     "side": "h",
-     "pick": "Lausanne",
-     "c": 0.4706,
-     "p": {
-      "h": 0.4706,
-      "d": 0.2738,
-      "a": 0.2556
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5276,
-     "o25": 0.499,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "19:00",
      "ko": "2026-12-01T19:00:00Z",
      "lg": "afc.871",
@@ -2204,6 +2183,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "19:30",
+     "ko": "2026-12-01T19:30:00Z",
+     "lg": "afc.209",
+     "lgName": "Schweizer Cup",
+     "country": "Switzerland",
+     "h": "Lausanne",
+     "a": "Grasshoppers",
+     "side": "h",
+     "pick": "Lausanne",
+     "c": 0.4599,
+     "p": {
+      "h": 0.4599,
+      "d": 0.2746,
+      "a": 0.2656
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5277,
+     "o25": 0.4971,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -2392,18 +2400,18 @@
      "a": "CFR 1907 Cluj",
      "side": "h",
      "pick": "Concordia",
-     "c": 0.4459,
+     "c": 0.4432,
      "p": {
-      "h": 0.4459,
-      "d": 0.2432,
-      "a": 0.3109
+      "h": 0.4432,
+      "d": 0.2457,
+      "a": 0.3111
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5699,
-     "o25": 0.5481,
+     "btts": 0.566,
+     "o25": 0.5429,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -2462,35 +2470,6 @@
      ],
      "btts": 0.5824,
      "o25": 0.5653,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-01T15:00:00Z",
-     "lg": "afc.285",
-     "lgName": "Cupa Rom\u00e2niei",
-     "country": "Romania",
-     "h": "Petrolul Ploiesti",
-     "a": "Sepsi OSK Sfantu Gheorghe",
-     "side": "h",
-     "pick": "Petrolul Ploiesti",
-     "c": 0.4415,
-     "p": {
-      "h": 0.4415,
-      "d": 0.2988,
-      "a": 0.2597
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.4999,
-     "o25": 0.4615,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -2578,6 +2557,35 @@
      ],
      "btts": 0.4817,
      "o25": 0.4423,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2026-12-01T15:00:00Z",
+     "lg": "afc.285",
+     "lgName": "Cupa Rom\u00e2niei",
+     "country": "Romania",
+     "h": "Petrolul Ploiesti",
+     "a": "Sepsi OSK Sfantu Gheorghe",
+     "side": "h",
+     "pick": "Petrolul Ploiesti",
+     "c": 0.4332,
+     "p": {
+      "h": 0.4332,
+      "d": 0.3021,
+      "a": 0.2647
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.4976,
+     "o25": 0.458,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -2847,35 +2855,6 @@
      "unrated": false
     },
     {
-     "t": "18:00",
-     "ko": "2026-12-01T18:00:00Z",
-     "lg": "afc.285",
-     "lgName": "Cupa Rom\u00e2niei",
-     "country": "Romania",
-     "h": "Bihor Oradea",
-     "a": "Arges Pitesti",
-     "side": "h",
-     "pick": "Bihor Oradea",
-     "c": 0.4164,
-     "p": {
-      "h": 0.4164,
-      "d": 0.3118,
-      "a": 0.2718
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.4901,
-     "o25": 0.4478,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "14:30",
      "ko": "2026-12-01T14:30:00Z",
      "lg": "af.308",
@@ -2984,6 +2963,35 @@
      ],
      "btts": 0.5337,
      "o25": 0.4997,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "18:00",
+     "ko": "2026-12-01T18:00:00Z",
+     "lg": "afc.285",
+     "lgName": "Cupa Rom\u00e2niei",
+     "country": "Romania",
+     "h": "Bihor Oradea",
+     "a": "Arges Pitesti",
+     "side": "h",
+     "pick": "Bihor Oradea",
+     "c": 0.4052,
+     "p": {
+      "h": 0.4052,
+      "d": 0.313,
+      "a": 0.2818
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.4902,
+     "o25": 0.4472,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -3692,18 +3700,18 @@
     "list": {
      "n": 24,
      "won": 6,
-     "lost": 2,
+     "lost": 3,
      "void": 0,
-     "started": 0,
-     "upcoming": 16
+     "started": 1,
+     "upcoming": 14
     },
     "reserve": {
      "n": 16,
      "won": 3,
      "lost": 0,
      "void": 0,
-     "started": 1,
-     "upcoming": 12
+     "started": 2,
+     "upcoming": 11
     },
     "groupA": {
      "n": 5,
@@ -5491,6 +5499,35 @@
      "unrated": false
     },
     {
+     "t": "19:30",
+     "ko": "2026-12-02T19:30:00Z",
+     "lg": "afc.209",
+     "lgName": "Schweizer Cup",
+     "country": "Switzerland",
+     "h": "BSC Young Boys",
+     "a": "FC Basel 1893",
+     "side": "h",
+     "pick": "BSC Young Boys",
+     "c": 0.569,
+     "p": {
+      "h": 0.569,
+      "d": 0.228,
+      "a": 0.203
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5909,
+     "o25": 0.6221,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-02T13:00:00Z",
      "lg": "af.577",
@@ -5520,35 +5557,6 @@
      "unrated": false
     },
     {
-     "t": "19:30",
-     "ko": "2026-12-02T19:30:00Z",
-     "lg": "afc.209",
-     "lgName": "Schweizer Cup",
-     "country": "Switzerland",
-     "h": "BSC Young Boys",
-     "a": "FC Basel 1893",
-     "side": "h",
-     "pick": "BSC Young Boys",
-     "c": 0.5651,
-     "p": {
-      "h": 0.5651,
-      "d": 0.228,
-      "a": 0.2069
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.594,
-     "o25": 0.6222,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "20:15",
      "ko": "2026-12-02T20:15:00Z",
      "lg": "af.404",
@@ -5572,6 +5580,35 @@
      "o25": 0.4884,
      "hit": 0.5868,
      "hitN": 4716,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "17:30",
+     "ko": "2026-12-02T17:30:00Z",
+     "lg": "afc.285",
+     "lgName": "Cupa Rom\u00e2niei",
+     "country": "Romania",
+     "h": "Rapid",
+     "a": "Uta Arad",
+     "side": "h",
+     "pick": "Rapid",
+     "c": 0.5582,
+     "p": {
+      "h": 0.5582,
+      "d": 0.2586,
+      "a": 0.1833
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5131,
+     "o25": 0.5288,
+     "hit": null,
+     "hitN": null,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -5660,35 +5697,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:30",
-     "ko": "2026-12-02T17:30:00Z",
-     "lg": "afc.285",
-     "lgName": "Cupa Rom\u00e2niei",
-     "country": "Romania",
-     "h": "Rapid",
-     "a": "Uta Arad",
-     "side": "h",
-     "pick": "Rapid",
-     "c": 0.5407,
-     "p": {
-      "h": 0.5407,
-      "d": 0.2634,
-      "a": 0.1959
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5183,
-     "o25": 0.5194,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -6100,6 +6108,35 @@
      "unrated": false
     },
     {
+     "t": "18:30",
+     "ko": "2026-12-02T18:30:00Z",
+     "lg": "afc.209",
+     "lgName": "Schweizer Cup",
+     "country": "Switzerland",
+     "h": "FC WIL 1900",
+     "a": "FC Luzern",
+     "side": "a",
+     "pick": "FC Luzern",
+     "c": 0.5132,
+     "p": {
+      "h": 0.2522,
+      "d": 0.2346,
+      "a": 0.5132
+     },
+     "score": [
+      1,
+      2
+     ],
+     "btts": 0.5931,
+     "o25": 0.5911,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "12:30",
      "ko": "2026-12-02T12:30:00Z",
      "lg": "af.311",
@@ -6152,35 +6189,6 @@
      "o25": 0.5327,
      "hit": 0.5376,
      "hitN": 6805,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "18:30",
-     "ko": "2026-12-02T18:30:00Z",
-     "lg": "afc.209",
-     "lgName": "Schweizer Cup",
-     "country": "Switzerland",
-     "h": "FC WIL 1900",
-     "a": "FC Luzern",
-     "side": "a",
-     "pick": "FC Luzern",
-     "c": 0.5112,
-     "p": {
-      "h": 0.2529,
-      "d": 0.2359,
-      "a": 0.5112
-     },
-     "score": [
-      1,
-      2
-     ],
-     "btts": 0.5904,
-     "o25": 0.587,
-     "hit": null,
-     "hitN": null,
      "celtic": true,
      "list": false,
      "reserve": false,
@@ -7260,27 +7268,27 @@
      "unrated": false
     },
     {
-     "t": "22:30",
-     "ko": "2026-12-02T22:30:00Z",
-     "lg": "bo.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Bolivia",
-     "h": "The Strongest",
-     "a": "Nacional Potos\u00ed",
-     "side": "h",
-     "pick": "The Strongest",
-     "c": 0.4377,
+     "t": "18:00",
+     "ko": "2026-12-02T18:00:00Z",
+     "lg": "afc.209",
+     "lgName": "Schweizer Cup",
+     "country": "Switzerland",
+     "h": "Yverdon Sport",
+     "a": "FC Thun",
+     "side": "a",
+     "pick": "FC Thun",
+     "c": 0.4388,
      "p": {
-      "h": 0.4377,
-      "d": 0.2776,
-      "a": 0.2847
+      "h": 0.3465,
+      "d": 0.2147,
+      "a": 0.4388
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5358,
-     "o25": 0.5063,
+     "btts": 0.6073,
+     "o25": 0.5958,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -7342,35 +7350,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "18:00",
-     "ko": "2026-12-02T18:00:00Z",
-     "lg": "afc.209",
-     "lgName": "Schweizer Cup",
-     "country": "Switzerland",
-     "h": "Stade Lausanne-Ouchy",
-     "a": "FC Sion",
-     "side": "a",
-     "pick": "FC Sion",
-     "c": 0.4311,
-     "p": {
-      "h": 0.3136,
-      "d": 0.2552,
-      "a": 0.4311
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5517,
-     "o25": 0.5238,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -7497,22 +7476,22 @@
      "lg": "afc.209",
      "lgName": "Schweizer Cup",
      "country": "Switzerland",
-     "h": "Yverdon Sport",
-     "a": "FC Thun",
+     "h": "Stade Lausanne-Ouchy",
+     "a": "FC Sion",
      "side": "a",
-     "pick": "FC Thun",
-     "c": 0.4237,
+     "pick": "FC Sion",
+     "c": 0.424,
      "p": {
-      "h": 0.3649,
-      "d": 0.2114,
-      "a": 0.4237
+      "h": 0.3203,
+      "d": 0.2557,
+      "a": 0.424
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.6063,
-     "o25": 0.594,
+     "btts": 0.5502,
+     "o25": 0.5213,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -7571,6 +7550,35 @@
      ],
      "btts": 0.5214,
      "o25": 0.4867,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "22:30",
+     "ko": "2026-12-02T22:30:00Z",
+     "lg": "bo.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Bolivia",
+     "h": "The Strongest",
+     "a": "Nacional Potos\u00ed",
+     "side": "h",
+     "pick": "The Strongest",
+     "c": 0.4174,
+     "p": {
+      "h": 0.4174,
+      "d": 0.2745,
+      "a": 0.3081
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5451,
+     "o25": 0.5159,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -9240,7 +9248,7 @@
      "a": "Sacramento Kings",
      "side": "h",
      "pick": "Phoenix Suns",
-     "c": 0.7822,
+     "c": 0.7929,
      "hit": 0.7668,
      "hitN": 133,
      "list": false,
@@ -9343,22 +9351,6 @@
      "reserve": true
     },
     {
-     "t": "01:00",
-     "ko": "2026-12-03T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "New Orleans Pelicans",
-     "a": "Los Angeles Lakers",
-     "side": "a",
-     "pick": "Los Angeles Lakers",
-     "c": 0.7522,
-     "hit": 0.7668,
-     "hitN": 133,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-03T00:00Z",
      "lg": "ncaab",
@@ -9385,6 +9377,22 @@
      "side": "a",
      "pick": "Minnesota Timberwolves",
      "c": 0.7481,
+     "hit": 0.7741,
+     "hitN": 177,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-03T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "New Orleans Pelicans",
+     "a": "Los Angeles Lakers",
+     "side": "a",
+     "pick": "Los Angeles Lakers",
+     "c": 0.7401,
      "hit": 0.7741,
      "hitN": 177,
      "list": false,
@@ -10050,35 +10058,6 @@
      "unrated": false
     },
     {
-     "t": "20:00",
-     "ko": "2026-12-03T20:00:00Z",
-     "lg": "it.cup",
-     "lgName": "Coppa Italia",
-     "country": "Italy",
-     "h": "Juventus",
-     "a": "Sassuolo",
-     "side": "h",
-     "pick": "Juventus",
-     "c": 0.5371,
-     "p": {
-      "h": 0.5371,
-      "d": 0.2648,
-      "a": 0.1981
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.5132,
-     "o25": 0.4956,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "01:30",
      "ko": "2026-12-03T01:30:00Z",
      "lg": "co.1",
@@ -10601,35 +10580,6 @@
      "unrated": false
     },
     {
-     "t": "19:30",
-     "ko": "2026-12-03T19:30:00Z",
-     "lg": "afc.209",
-     "lgName": "Schweizer Cup",
-     "country": "Switzerland",
-     "h": "Neuchatel Xamax",
-     "a": "Servette",
-     "side": "a",
-     "pick": "Servette",
-     "c": 0.4898,
-     "p": {
-      "h": 0.2426,
-      "d": 0.2676,
-      "a": 0.4898
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.534,
-     "o25": 0.5115,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "11:15",
      "ko": "2026-12-03T11:15:00Z",
      "lg": "af.369",
@@ -10688,6 +10638,35 @@
      "unrated": false
     },
     {
+     "t": "19:30",
+     "ko": "2026-12-03T19:30:00Z",
+     "lg": "afc.209",
+     "lgName": "Schweizer Cup",
+     "country": "Switzerland",
+     "h": "Neuchatel Xamax",
+     "a": "Servette",
+     "side": "a",
+     "pick": "Servette",
+     "c": 0.4848,
+     "p": {
+      "h": 0.2437,
+      "d": 0.2714,
+      "a": 0.4848
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5288,
+     "o25": 0.5038,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "12:30",
      "ko": "2026-12-03T12:30:00Z",
      "lg": "afc.206",
@@ -10741,6 +10720,35 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-03T20:00:00Z",
+     "lg": "it.cup",
+     "lgName": "Coppa Italia",
+     "country": "Italy",
+     "h": "Juventus",
+     "a": "Sassuolo",
+     "side": "h",
+     "pick": "Juventus",
+     "c": 0.4734,
+     "p": {
+      "h": 0.4734,
+      "d": 0.2696,
+      "a": 0.257
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5367,
+     "o25": 0.5118,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -16491,7 +16499,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 601,
+   "count": 602,
    "games": [
     {
      "t": "00:00",
@@ -22932,6 +22940,35 @@
      "unrated": false
     },
     {
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
+     "lg": "py.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Paraguay",
+     "h": "2 de Mayo",
+     "a": "Nacional Asunci\u00f3n",
+     "side": "a",
+     "pick": "Nacional Asunci\u00f3n",
+     "c": 0.5227,
+     "p": {
+      "h": 0.2029,
+      "d": 0.2744,
+      "a": 0.5227
+     },
+     "score": [
+      0,
+      1
+     ],
+     "btts": 0.5056,
+     "o25": 0.4838,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-05T15:00:00Z",
      "lg": "af.183",
@@ -23773,35 +23810,6 @@
      "unrated": false
     },
     {
-     "t": "21:00",
-     "ko": "2026-12-05T21:00:00Z",
-     "lg": "py.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Paraguay",
-     "h": "2 de Mayo",
-     "a": "Nacional Asunci\u00f3n",
-     "side": "a",
-     "pick": "Nacional Asunci\u00f3n",
-     "c": 0.5034,
-     "p": {
-      "h": 0.2134,
-      "d": 0.2832,
-      "a": 0.5034
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.5019,
-     "o25": 0.4758,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-05T14:00:00Z",
      "lg": "cze.1",
@@ -24527,8 +24535,8 @@
      "unrated": false
     },
     {
-     "t": "23:30",
-     "ko": "2026-12-05T23:30:00Z",
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
      "lg": "cl.1",
      "lgName": "Primera Divisi\u00f3n",
      "country": "Chile",
@@ -25159,6 +25167,35 @@
      "o25": 0.5348,
      "hit": 0.4867,
      "hitN": 9010,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
+     "lg": "cl.1",
+     "lgName": "Primera Divisi\u00f3n",
+     "country": "Chile",
+     "h": "La Serena",
+     "a": "Audax Italiano",
+     "side": "h",
+     "pick": "La Serena",
+     "c": 0.471,
+     "p": {
+      "h": 0.471,
+      "d": 0.2693,
+      "a": 0.2596
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.538,
+     "o25": 0.513,
+     "hit": 0.4634,
+     "hitN": 259,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -26441,8 +26478,8 @@
      "unrated": false
     },
     {
-     "t": "23:30",
-     "ko": "2026-12-05T23:30:00Z",
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
      "lg": "cl.1",
      "lgName": "Primera Divisi\u00f3n",
      "country": "Chile",
@@ -27398,8 +27435,8 @@
      "unrated": false
     },
     {
-     "t": "23:30",
-     "ko": "2026-12-05T23:30:00Z",
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
      "lg": "cl.1",
      "lgName": "Primera Divisi\u00f3n",
      "country": "Chile",
@@ -36654,6 +36691,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-06T17:00:00Z",
+     "lg": "us.1",
+     "lgName": "Major League Soccer",
+     "country": "USA",
+     "h": "Charlotte",
+     "a": "FC Cincinnati",
+     "side": "h",
+     "pick": "Charlotte",
+     "c": 0.5714,
+     "p": {
+      "h": 0.5714,
+      "d": 0.2049,
+      "a": 0.2238
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.6054,
+     "o25": 0.6104,
+     "hit": 0.5352,
+     "hitN": 99,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "11:00",
      "ko": "2026-12-06T11:00:00Z",
      "lg": "af.446",
@@ -37118,8 +37184,8 @@
      "unrated": false
     },
     {
-     "t": "21:00",
-     "ko": "2026-12-06T21:00:00Z",
+     "t": "15:00",
+     "ko": "2026-12-06T15:00:00Z",
      "lg": "cl.1",
      "lgName": "Primera Divisi\u00f3n",
      "country": "Chile",
@@ -40650,35 +40716,6 @@
      "o25": 0.5511,
      "hit": 0.4867,
      "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "21:00",
-     "ko": "2026-12-06T21:00:00Z",
-     "lg": "cl.1",
-     "lgName": "Primera Divisi\u00f3n",
-     "country": "Chile",
-     "h": "La Serena",
-     "a": "Audax Italiano",
-     "side": "h",
-     "pick": "La Serena",
-     "c": 0.471,
-     "p": {
-      "h": 0.471,
-      "d": 0.2693,
-      "a": 0.2596
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.538,
-     "o25": 0.513,
-     "hit": 0.4634,
-     "hitN": 259,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -48492,6 +48529,22 @@
    "count": 50,
    "games": [
     {
+     "t": "02:00",
+     "ko": "2026-12-07T02:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Denver Nuggets",
+     "a": "Sacramento Kings",
+     "side": "h",
+     "pick": "Denver Nuggets",
+     "c": 0.8234,
+     "hit": 0.854,
+     "hitN": 89,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "00:00",
      "ko": "2026-12-07T00:00Z",
      "lg": "nba",
@@ -48508,22 +48561,6 @@
      "reserve": false
     },
     {
-     "t": "02:00",
-     "ko": "2026-12-07T02:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Denver Nuggets",
-     "a": "Sacramento Kings",
-     "side": "h",
-     "pick": "Denver Nuggets",
-     "c": 0.814,
-     "hit": 0.854,
-     "hitN": 89,
-     "list": true,
-     "reserve": false
-    },
-    {
      "t": "23:00",
      "ko": "2026-12-07T23:00:00Z",
      "lg": "bo.1",
@@ -48533,20 +48570,20 @@
      "a": "San Antonio Bulo Bulo",
      "side": "h",
      "pick": "Nacional Potos\u00ed",
-     "c": 0.6969,
+     "c": 0.7318,
      "p": {
-      "h": 0.6969,
-      "d": 0.1936,
-      "a": 0.1095
+      "h": 0.7318,
+      "d": 0.1736,
+      "a": 0.0946
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.5128,
-     "o25": 0.5405,
-     "hit": 0.8148,
-     "hitN": 54,
+     "btts": 0.5165,
+     "o25": 0.5574,
+     "hit": 0.718,
+     "hitN": 39,
      "celtic": true,
      "list": false,
      "reserve": false,
