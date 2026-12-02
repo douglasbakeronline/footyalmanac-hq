@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T09:39:15",
- "fetched": "2026-12-02T10:02:35.517706+00:00",
+ "generated": "2026-12-02T11:11:57",
+ "fetched": "2026-12-02T11:36:21.189856+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -516,8 +516,8 @@
      "t": "11:00",
      "ko": "2026-12-02T11:00:00Z",
      "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
+     "lgName": "Macedonia First League",
+     "sport": "football",
      "h": "Shkendija",
      "a": "Aresimi",
      "side": "h",
@@ -528,18 +528,14 @@
       "d": 0.0907,
       "a": 0.0418
      },
-     "score": [
-      3,
-      0
-     ],
-     "btts": 0.5275,
-     "o25": 0.6286,
      "hit": 0.8997,
      "hitN": 628,
-     "celtic": false,
      "list": true,
      "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "00:00",
@@ -696,8 +692,8 @@
      "t": "11:00",
      "ko": "2026-12-02T11:00:00Z",
      "lg": "af.369",
-     "lgName": "Super League",
-     "country": "Uzbekistan",
+     "lgName": "Uzbekistan Super League",
+     "sport": "football",
      "h": "Mash'al",
      "a": "Neftchi",
      "side": "a",
@@ -708,18 +704,14 @@
       "d": 0.1423,
       "a": 0.8046
      },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.4729,
-     "o25": 0.5472,
      "hit": 0.8075,
      "hitN": 644,
-     "celtic": false,
      "list": true,
      "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "02:00",
@@ -979,19 +971,25 @@
      "res": "119-114"
     },
     {
-     "t": "11:00",
+     "t": "11:20",
+     "ko": "2026-12-02T11:20:00Z",
      "lg": "WTA",
-     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9",
+     "lgName": "WTA \u00b7 Open Angers Loire Tr\u00e9laz\u00e9 \u00b7 Round 1",
      "sport": "tennis",
      "h": "Diana Martynov",
      "a": "Katarina Zavatska",
      "side": "a",
      "pick": "Katarina Zavatska",
      "c": 0.7519,
+     "p": null,
      "hit": 0.8194,
      "hitN": 72,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "00:00",
@@ -1738,8 +1736,8 @@
      "t": "11:00",
      "ko": "2026-12-02T11:00:00Z",
      "lg": "af.343",
-     "lgName": "First League",
-     "country": "Armenia",
+     "lgName": "Armenia First League",
+     "sport": "football",
      "h": "Banants II",
      "a": "Shirak II",
      "side": "h",
@@ -1750,18 +1748,14 @@
       "d": 0.2135,
       "a": 0.1627
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5478,
-     "o25": 0.5561,
      "hit": 0.646,
      "hitN": 3240,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "00:30",
@@ -5242,16 +5236,16 @@
      "won": 21,
      "lost": 0,
      "void": 0,
-     "started": 1,
-     "upcoming": 14
+     "started": 3,
+     "upcoming": 12
     },
     "reserve": {
      "n": 41,
      "won": 11,
      "lost": 15,
      "void": 0,
-     "started": 0,
-     "upcoming": 15
+     "started": 1,
+     "upcoming": 14
     },
     "groupA": {
      "n": 5,
@@ -6472,35 +6466,6 @@
      "reserve": true
     },
     {
-     "t": "20:00",
-     "ko": "2026-12-03T20:00:00Z",
-     "lg": "it.cup",
-     "lgName": "Coppa Italia",
-     "country": "Italy",
-     "h": "Juventus",
-     "a": "Sassuolo",
-     "side": "h",
-     "pick": "Juventus",
-     "c": 0.6472,
-     "p": {
-      "h": 0.6472,
-      "d": 0.2233,
-      "a": 0.1296
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5024,
-     "o25": 0.5126,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-03T00:00Z",
      "lg": "ncaab",
@@ -6608,6 +6573,35 @@
      "hitN": 197,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-03T20:00:00Z",
+     "lg": "it.cup",
+     "lgName": "Coppa Italia",
+     "country": "Italy",
+     "h": "Juventus",
+     "a": "Sassuolo",
+     "side": "h",
+     "pick": "Juventus",
+     "c": 0.6324,
+     "p": {
+      "h": 0.6324,
+      "d": 0.2267,
+      "a": 0.1408
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5103,
+     "o25": 0.5167,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "17:30",
@@ -13270,7 +13264,7 @@
   },
   {
    "date": "2026-12-05",
-   "count": 600,
+   "count": 601,
    "games": [
     {
      "t": "00:00",
@@ -22318,6 +22312,35 @@
      "unrated": false
     },
     {
+     "t": "22:00",
+     "ko": "2026-12-05T22:00:00Z",
+     "lg": "ve.1",
+     "lgName": "Primera Divisi\u00f3n",
+     "country": "Venezuela",
+     "h": "Deportivo T\u00e1chira",
+     "a": "Carabobo",
+     "side": "h",
+     "pick": "Deportivo T\u00e1chira",
+     "c": 0.4615,
+     "p": {
+      "h": 0.4615,
+      "d": 0.27,
+      "a": 0.2685
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5403,
+     "o25": 0.5145,
+     "hit": 0.4634,
+     "hitN": 259,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "14:30",
      "ko": "2026-12-05T14:30:00Z",
      "lg": "af.813",
@@ -29571,7 +29594,7 @@
   },
   {
    "date": "2026-12-06",
-   "count": 571,
+   "count": 570,
    "games": [
     {
      "t": "21:00",
@@ -37948,35 +37971,6 @@
      "o25": 0.5192,
      "hit": null,
      "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "20:00",
-     "ko": "2026-12-06T20:00:00Z",
-     "lg": "ve.1",
-     "lgName": "Primera Divisi\u00f3n",
-     "country": "Venezuela",
-     "h": "Deportivo T\u00e1chira",
-     "a": "Carabobo",
-     "side": "h",
-     "pick": "Deportivo T\u00e1chira",
-     "c": 0.4615,
-     "p": {
-      "h": 0.4615,
-      "d": 0.27,
-      "a": 0.2685
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5403,
-     "o25": 0.5145,
-     "hit": 0.4634,
-     "hitN": 259,
      "celtic": false,
      "list": false,
      "reserve": false,
