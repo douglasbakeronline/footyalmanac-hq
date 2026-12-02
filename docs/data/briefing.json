@@ -1,23 +1,21 @@
 {
- "time": "2026-12-02T13:21:48.423020+00:00",
+ "time": "2026-12-02T17:40:36.659840+00:00",
  "date": "2026-12-02",
  "stage": "refresh",
  "pricing": {
-  "priced": 41,
-  "total": 55,
+  "priced": 35,
+  "total": 48,
   "site": true,
-  "generated": "2026-12-02T12:51:28Z"
+  "generated": "2026-12-02T17:28:03Z"
  },
  "review": {
-  "dropped": [
-   "Multiplier"
-  ],
+  "dropped": [],
   "haircut": 0.0719
  },
  "counts": {
   "today": 154,
   "list": 14,
-  "tomorrow": 160
+  "tomorrow": 162
  },
  "impactful": [
   {
@@ -42,76 +40,6 @@
    ],
    "status": "pending",
    "why": "86% Shuai Zhang, calls at this level won 92% (39)"
-  },
-  {
-   "sport": "tennis",
-   "event": "Laura Pigossi v Tatjana Maria",
-   "comp": "Quito Open Round 2",
-   "tour": "WTA",
-   "when": "2026-12-02T17:00:00Z",
-   "date": "2026-12-02",
-   "selection": "Tatjana Maria",
-   "opp": "Laura Pigossi",
-   "p": 0.8296,
-   "modelPick": "Tatjana Maria",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.8049,
-   "hitN": 41,
-   "id": "186914",
-   "rank": [
-    65,
-    null
-   ],
-   "status": "pending",
-   "why": "83% Tatjana Maria, calls at this level won 80% (41)"
-  },
-  {
-   "sport": "tennis",
-   "event": "Carolina Alves v Julia Riera",
-   "comp": "Quito Open Round 2",
-   "tour": "WTA",
-   "when": "2026-12-02T17:00:00Z",
-   "date": "2026-12-02",
-   "selection": "Julia Riera",
-   "opp": "Carolina Alves",
-   "p": 0.7857,
-   "modelPick": "Julia Riera",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.8194,
-   "hitN": 72,
-   "id": "186912",
-   "rank": [
-    132,
-    null
-   ],
-   "status": "pending",
-   "why": "79% Julia Riera, calls at this level won 82% (72)"
-  },
-  {
-   "sport": "ncaab",
-   "event": "Memphis Tigers v Jackson State Tigers",
-   "comp": "NCAA",
-   "when": "2026-12-02T17:00Z",
-   "date": "2026-12-02",
-   "selection": "Memphis Tigers",
-   "opp": "Jackson State Tigers",
-   "p": 0.9487,
-   "modelPick": "Memphis Tigers",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.9254,
-   "hitN": 1395,
-   "id": "401918989",
-   "elo": [
-    1863,
-    1529
-   ],
-   "homeSide": true,
-   "form": "LWWWW",
-   "status": "pending",
-   "why": "95% Memphis Tigers, rating 1863 v 1529, form LWWWW, at home, calls at this level won 93% (1395)"
   },
   {
    "sport": "ncaab",
@@ -169,6 +97,105 @@
    "rankA": null,
    "status": "pending",
    "why": "68% Heart of Midlothian, likely 2-1, xG 2.5 v 1.0, calls at this level won 81% (54)"
+  },
+  {
+   "sport": "football",
+   "event": "Chelsea v Crystal Palace",
+   "comp": "Premier League",
+   "lg": "en.1",
+   "country": "England",
+   "tier": 1,
+   "when": "2026-12-02T19:30:00Z",
+   "date": "2026-12-02",
+   "selection": "Chelsea",
+   "opp": "Crystal Palace",
+   "side": "h",
+   "home": "Chelsea",
+   "away": "Crystal Palace",
+   "p": 0.6475,
+   "modelPick": "Chelsea",
+   "list": false,
+   "reserve": true,
+   "hit": 0.7052,
+   "hitN": 78,
+   "score": [
+    2,
+    1
+   ],
+   "xg": [
+    2.52,
+    1.18
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "65% Chelsea, likely 2-1, xG 2.5 v 1.2, calls at this level won 71% (78)"
+  },
+  {
+   "sport": "football",
+   "event": "Liverpool v Sunderland",
+   "comp": "Premier League",
+   "lg": "en.1",
+   "country": "England",
+   "tier": 1,
+   "when": "2026-12-02T19:30:00Z",
+   "date": "2026-12-02",
+   "selection": "Liverpool",
+   "opp": "Sunderland",
+   "side": "h",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "p": 0.6394,
+   "modelPick": "Liverpool",
+   "list": false,
+   "reserve": true,
+   "hit": 0.7052,
+   "hitN": 78,
+   "score": [
+    1,
+    0
+   ],
+   "xg": [
+    1.87,
+    0.68
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "64% Liverpool, likely 1-0, xG 1.9 v 0.7, calls at this level won 71% (78)"
+  },
+  {
+   "sport": "football",
+   "event": "Saint Johnstone v St. Mirren",
+   "comp": "Premiership",
+   "lg": "sco.1",
+   "country": "Scotland",
+   "tier": 1,
+   "when": "2026-12-02T19:45:00Z",
+   "date": "2026-12-02",
+   "selection": "Saint Johnstone",
+   "opp": "St. Mirren",
+   "side": "h",
+   "home": "Saint Johnstone",
+   "away": "St. Mirren",
+   "p": 0.6366,
+   "modelPick": "Saint Johnstone",
+   "list": false,
+   "reserve": false,
+   "hit": 0.7052,
+   "hitN": 78,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.08,
+    0.87
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "64% Saint Johnstone, likely 2-0, xG 2.1 v 0.9, calls at this level won 71% (78)"
   }
  ],
  "tomorrow": [
@@ -546,5 +573,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/78",
  "issue": 78,
- "text": "Good afternoon Douglas. Wednesday 02 December, 13:21 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (41 of today's 55 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Wednesday 02 December, 17:40 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (35 of today's 48 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
