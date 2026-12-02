@@ -1,6 +1,6 @@
 {
- "id": 1796182451251,
- "time": "2026-12-02T03:34:11.251580+00:00",
+ "id": 1796217722351,
+ "time": "2026-12-02T13:22:02.351298+00:00",
  "trigger": "work",
  "lines": [
   {
@@ -11,7 +11,7 @@
   },
   {
    "agent": "scout",
-   "yesterday": "Swept 1544 football fixtures across 202 competitions for 2026-12-02, plus 386 other-sport and 15 tennis matches.",
+   "yesterday": "Swept 1546 football fixtures across 202 competitions for 2026-12-02, plus 386 other-sport and 15 tennis matches.",
    "today": "Next sweep at 13:00 for late-added fixtures and kick-off changes. Dev work: PR #580 Add a free data source for an uncovered league (shipped, evidence only).",
    "blockers": "None."
   },
@@ -23,14 +23,14 @@
   },
   {
    "agent": "source",
-   "yesterday": "Coverage is API-Football plus free sources; 9/10 recent builds pulled data cleanly.",
+   "yesterday": "Coverage is API-Football plus free sources; 10/10 recent builds pulled data cleanly.",
    "today": "Watch API rate limits during the 03:00 and 13:00 sweeps. Dev work: PR #579 Make one data source fail more gracefully (shipped, changed the model or picks).",
    "blockers": "None."
   },
   {
    "agent": "ratings",
    "yesterday": "Calibration refit 2026-11-23: log loss 1.006 vs shipped 1.0069 (delta -0.0009).",
-   "today": "Rate today's 1544 fixtures; overall log loss is 1.0063. Dev work: PR #584 Test one ratings improvement (shipped, evidence only).",
+   "today": "Rate today's 1546 fixtures; overall log loss is 1.0063. Dev work: PR #584 Test one ratings improvement (shipped, evidence only).",
    "blockers": "None."
   },
   {
@@ -41,13 +41,13 @@
   },
   {
    "agent": "sports",
-   "yesterday": "Other sports: NFL 83/132, MLB 27/40, NBA 201/303, RUGBY 70/94, CFB 343/493, NCAAB 1034/1367, WNBA 9/11. Tennis 64% over 1547 matches (expected 64%).",
+   "yesterday": "Other sports: NFL 83/132, MLB 27/40, NBA 204/311, RUGBY 70/94, CFB 343/493, NCAAB 1073/1422, WNBA 9/11. Tennis 64% over 1549 matches (expected 64%).",
    "today": "Build up NBA and rugby graded history before they go on the board. Dev work: PR #632 Lift the weakest of the other sports (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "auditor",
-   "yesterday": "Graded 2026-12-01: 53/100 correct (53%).",
+   "yesterday": "Graded 2026-12-01: 54/101 correct (53%).",
    "today": "Grade early kick-offs at 13:00 and the full day at 23:30. Dev work: PR #542 Audit the grading of recent results (shipped, evidence only).",
    "blockers": "None."
   },
@@ -65,7 +65,7 @@
   },
   {
    "agent": "engineer",
-   "yesterday": "9/10 recent 'Rebuild and publish' runs green.",
+   "yesterday": "10/10 recent 'Rebuild and publish' runs green.",
    "today": "Keep the build ahead of the 03:00 sweep. Dev work: PR #577 Add tests for the least-tested module (shipped, tests only).",
    "blockers": "None."
   },
@@ -77,7 +77,7 @@
   },
   {
    "agent": "h2",
-   "yesterday": "44% of today's picks carry a live bookmaker price (target 60%).",
+   "yesterday": "75% of today's picks carry a live bookmaker price (target 60%).",
    "today": "Price every candidate leg before the 07:45 briefing and flag anything still on an estimate.",
    "blockers": "None."
   },
@@ -89,13 +89,13 @@
   },
   {
    "agent": "h4",
-   "yesterday": "Legs since 2026-10-19: 72% landed against 73% quoted over 332.",
+   "yesterday": "Legs since 2026-10-19: 72% landed against 73% quoted over 335.",
    "today": "Compare each settled leg's quote with the bookmaker's fair chance, by price range.",
    "blockers": "None."
   },
   {
    "agent": "h5",
-   "yesterday": "Average leg chance 73% over 338 legs grouped since 2026-10-19 (target 75%).",
+   "yesterday": "Average leg chance 73% over 346 legs grouped since 2026-10-19 (target 75%).",
    "today": "Rank today's candidate legs by how firmly their kind of leg has landed against its quote.",
    "blockers": "None."
   },
@@ -171,25 +171,25 @@
   {
    "owner": "source",
    "name": "Clean data pulls (last 10)",
-   "actual": 0.9,
+   "actual": 1.0,
    "target": 0.95,
    "fmt": "pct",
    "higher": true,
-   "status": "at risk"
+   "status": "on track"
   },
   {
    "owner": "engineer",
    "name": "Builds green (last 10)",
-   "actual": 0.9,
+   "actual": 1.0,
    "target": 1.0,
    "fmt": "pct",
    "higher": true,
-   "status": "behind"
+   "status": "on track"
   },
   {
    "owner": "sports",
    "name": "Tennis hit vs expected",
-   "actual": 0.0006000000000000449,
+   "actual": 0.00040000000000006697,
    "target": 0.0,
    "fmt": "pt",
    "higher": true,
@@ -225,11 +225,11 @@
   {
    "owner": "h2",
    "name": "Legs with a live price",
-   "actual": 0.43902439024390244,
+   "actual": 0.7454545454545455,
    "target": 0.6,
    "fmt": "pct",
    "higher": true,
-   "status": "behind"
+   "status": "on track"
   },
   {
    "owner": "h3",
@@ -243,7 +243,7 @@
   {
    "owner": "h4",
    "name": "Legs landed minus quoted",
-   "actual": -0.003682228915662611,
+   "actual": -0.004324776119402962,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -252,7 +252,7 @@
   {
    "owner": "h5",
    "name": "Average leg chance",
-   "actual": 0.727312426035503,
+   "actual": 0.7292864161849711,
    "target": 0.75,
    "fmt": "pct",
    "higher": true,
@@ -689,18 +689,18 @@
   "Weakest league: Italy Serie D - Girone C at 31% over 81 games"
  ],
  "stats": {
-  "fixtures": 1544,
+  "fixtures": 1546,
   "competitions": 202,
   "listPicks": 29,
   "overallAcc": 0.5097,
   "listAcc": 0.8174,
   "listN": 241,
-  "graded": 16791,
+  "graded": 16792,
   "logLoss": 1.0063,
-  "dayAcc": 0.53,
+  "dayAcc": 0.5347,
   "dayDate": "2026-12-01",
-  "tennisAcc": 0.6419,
-  "runsOk": 9,
+  "tennisAcc": 0.6417,
+  "runsOk": 10,
   "runsTotal": 10,
   "tiers": [
    {
@@ -746,11 +746,11 @@
     "name": "No read",
     "k": 0,
     "min": 0.0,
-    "n": 13367,
-    "correct": 6242,
+    "n": 13368,
+    "correct": 6243,
     "hit": 0.467,
     "expected": 0.4436,
-    "reads": 8993,
+    "reads": 8994,
     "readHit": 0.6728,
     "expectedRead": 0.6628,
     "drawnOut": 3393
@@ -760,12 +760,12 @@
    {
     "from": 0.0,
     "to": 0.4,
-    "n": 3879,
-    "hit": 0.3898,
-    "won": 1512,
+    "n": 3880,
+    "hit": 0.3899,
+    "won": 1513,
     "expected": 0.3752,
-    "reads": 2558,
-    "readHit": 0.6594,
+    "reads": 2559,
+    "readHit": 0.6595,
     "expectedRead": 0.6553
    },
    {
@@ -816,8 +816,8 @@
   "days": [
    {
     "date": "2026-12-01",
-    "acc": 0.53,
-    "n": 100
+    "acc": 0.5347,
+    "n": 101
    },
    {
     "date": "2026-11-30",

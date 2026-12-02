@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T11:11:57",
- "fetched": "2026-12-02T11:36:21.189856+00:00",
+ "generated": "2026-12-02T12:55:27",
+ "fetched": "2026-12-02T13:22:08.446313+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -606,8 +606,8 @@
      "t": "12:00",
      "ko": "2026-12-02T12:00:00Z",
      "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
+     "lgName": "Macedonia First League",
+     "sport": "football",
      "h": "Vardar Skopje",
      "a": "Bashkimi Kumanovo",
      "side": "h",
@@ -618,18 +618,14 @@
       "d": 0.1132,
       "a": 0.0548
      },
-     "score": [
-      3,
-      0
-     ],
-     "btts": 0.5249,
-     "o25": 0.6087,
      "hit": 0.8075,
      "hitN": 644,
-     "celtic": false,
      "list": true,
      "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "17:00",
@@ -832,8 +828,8 @@
      "t": "12:30",
      "ko": "2026-12-02T12:30:00Z",
      "lg": "af.311",
-     "lgName": "1st Division",
-     "country": "Albania",
+     "lgName": "Albania 1st Division",
+     "sport": "football",
      "h": "Besa Kavaj\u00eb",
      "a": "Sopoti Librazhd",
      "side": "h",
@@ -844,18 +840,14 @@
       "d": 0.1389,
       "a": 0.0871
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5566,
-     "o25": 0.6123,
      "hit": 0.7832,
      "hitN": 964,
-     "celtic": false,
      "list": true,
      "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "02:00",
@@ -987,9 +979,9 @@
      "list": true,
      "reserve": false,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "Katarina Zavatska won"
     },
     {
      "t": "00:00",
@@ -1536,8 +1528,8 @@
      "t": "13:00",
      "ko": "2026-12-02T13:00:00Z",
      "lg": "af.585",
-     "lgName": "Premier League",
-     "country": "Uganda",
+     "lgName": "Uganda Premier League",
+     "sport": "football",
      "h": "NEC",
      "a": "Police",
      "side": "h",
@@ -1548,18 +1540,14 @@
       "d": 0.2365,
       "a": 0.1212
      },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4794,
-     "o25": 0.4862,
      "hit": 0.646,
      "hitN": 3240,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "19:30",
@@ -1588,6 +1576,35 @@
      "celtic": false,
      "list": false,
      "reserve": true,
+     "unrated": false
+    },
+    {
+     "t": "19:45",
+     "ko": "2026-12-02T19:45:00Z",
+     "lg": "sco.1",
+     "lgName": "Premiership",
+     "country": "Scotland",
+     "h": "Saint Johnstone",
+     "a": "St. Mirren",
+     "side": "h",
+     "pick": "Saint Johnstone",
+     "c": 0.6366,
+     "p": {
+      "h": 0.6366,
+      "d": 0.2165,
+      "a": 0.1469
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5287,
+     "o25": 0.5383,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
      "unrated": false
     },
     {
@@ -2208,35 +2225,6 @@
      "o25": 0.494,
      "hit": 0.5868,
      "hitN": 4716,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "19:45",
-     "ko": "2026-12-02T19:45:00Z",
-     "lg": "sco.1",
-     "lgName": "Premiership",
-     "country": "Scotland",
-     "h": "Saint Johnstone",
-     "a": "St. Mirren",
-     "side": "h",
-     "pick": "Saint Johnstone",
-     "c": 0.5672,
-     "p": {
-      "h": 0.5672,
-      "d": 0.2425,
-      "a": 0.1904
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5339,
-     "o25": 0.5261,
-     "hit": 0.5352,
-     "hitN": 99,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -3925,6 +3913,35 @@
      "unrated": false
     },
     {
+     "t": "22:30",
+     "ko": "2026-12-02T22:30:00Z",
+     "lg": "bo.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Bolivia",
+     "h": "The Strongest",
+     "a": "Nacional Potos\u00ed",
+     "side": "h",
+     "pick": "The Strongest",
+     "c": 0.4384,
+     "p": {
+      "h": 0.4384,
+      "d": 0.2768,
+      "a": 0.2847
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5368,
+     "o25": 0.5075,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "20:15",
      "ko": "2026-12-02T20:15:00Z",
      "lg": "en.1",
@@ -4181,35 +4198,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "22:30",
-     "ko": "2026-12-02T22:30:00Z",
-     "lg": "bo.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Bolivia",
-     "h": "The Strongest",
-     "a": "Nacional Potos\u00ed",
-     "side": "h",
-     "pick": "The Strongest",
-     "c": 0.418,
-     "p": {
-      "h": 0.418,
-      "d": 0.2738,
-      "a": 0.3081
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.546,
-     "o25": 0.5171,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -5233,11 +5221,11 @@
    "pinned": {
     "list": {
      "n": 36,
-     "won": 21,
+     "won": 22,
      "lost": 0,
      "void": 0,
-     "started": 3,
-     "upcoming": 12
+     "started": 5,
+     "upcoming": 9
     },
     "reserve": {
      "n": 41,
@@ -6575,35 +6563,6 @@
      "reserve": true
     },
     {
-     "t": "20:00",
-     "ko": "2026-12-03T20:00:00Z",
-     "lg": "it.cup",
-     "lgName": "Coppa Italia",
-     "country": "Italy",
-     "h": "Juventus",
-     "a": "Sassuolo",
-     "side": "h",
-     "pick": "Juventus",
-     "c": 0.6324,
-     "p": {
-      "h": 0.6324,
-      "d": 0.2267,
-      "a": 0.1408
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5103,
-     "o25": 0.5167,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:30",
      "ko": "2026-12-03T17:30:00Z",
      "lg": "afc.206",
@@ -7469,6 +7428,35 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-03T20:00:00Z",
+     "lg": "it.cup",
+     "lgName": "Coppa Italia",
+     "country": "Italy",
+     "h": "Juventus",
+     "a": "Sassuolo",
+     "side": "h",
+     "pick": "Juventus",
+     "c": 0.4734,
+     "p": {
+      "h": 0.4734,
+      "d": 0.2696,
+      "a": 0.257
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5367,
+     "o25": 0.5118,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15113,35 +15101,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2026-12-05T15:00:00Z",
-     "lg": "sco.1",
-     "lgName": "Premiership",
-     "country": "Scotland",
-     "h": "Celtic",
-     "a": "Saint Johnstone",
-     "side": "h",
-     "pick": "Celtic",
-     "c": 0.7126,
-     "p": {
-      "h": 0.7126,
-      "d": 0.1787,
-      "a": 0.1087
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5316,
-     "o25": 0.5658,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "21:00",
      "ko": "2026-12-05T21:00Z",
      "lg": "ncaab",
@@ -16092,6 +16051,35 @@
      "hitN": 622,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "15:00",
+     "ko": "2026-12-05T15:00:00Z",
+     "lg": "sco.1",
+     "lgName": "Premiership",
+     "country": "Scotland",
+     "h": "Celtic",
+     "a": "Saint Johnstone",
+     "side": "h",
+     "pick": "Celtic",
+     "c": 0.647,
+     "p": {
+      "h": 0.647,
+      "d": 0.2064,
+      "a": 0.1467
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5413,
+     "o25": 0.5553,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "13:00",
@@ -19673,35 +19661,6 @@
      "unrated": false
     },
     {
-     "t": "21:00",
-     "ko": "2026-12-05T21:00:00Z",
-     "lg": "py.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Paraguay",
-     "h": "2 de Mayo",
-     "a": "Nacional Asunci\u00f3n",
-     "side": "a",
-     "pick": "Nacional Asunci\u00f3n",
-     "c": 0.5227,
-     "p": {
-      "h": 0.2029,
-      "d": 0.2744,
-      "a": 0.5227
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.5056,
-     "o25": 0.4838,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-05T15:00:00Z",
      "lg": "af.183",
@@ -20480,6 +20439,35 @@
      "hit": 0.5376,
      "hitN": 6805,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "21:00",
+     "ko": "2026-12-05T21:00:00Z",
+     "lg": "py.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Paraguay",
+     "h": "2 de Mayo",
+     "a": "Nacional Asunci\u00f3n",
+     "side": "a",
+     "pick": "Nacional Asunci\u00f3n",
+     "c": 0.5034,
+     "p": {
+      "h": 0.2134,
+      "d": 0.2832,
+      "a": 0.5034
+     },
+     "score": [
+      0,
+      1
+     ],
+     "btts": 0.5019,
+     "o25": 0.4758,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -45294,35 +45282,6 @@
      "reserve": false
     },
     {
-     "t": "23:00",
-     "ko": "2026-12-07T23:00:00Z",
-     "lg": "bo.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Bolivia",
-     "h": "Nacional Potos\u00ed",
-     "a": "San Antonio Bulo Bulo",
-     "side": "h",
-     "pick": "Nacional Potos\u00ed",
-     "c": 0.733,
-     "p": {
-      "h": 0.733,
-      "d": 0.1727,
-      "a": 0.0943
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5173,
-     "o25": 0.5586,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-07T00:00Z",
      "lg": "ncaab",
@@ -45337,6 +45296,35 @@
      "hitN": 600,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "23:00",
+     "ko": "2026-12-07T23:00:00Z",
+     "lg": "bo.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Bolivia",
+     "h": "Nacional Potos\u00ed",
+     "a": "San Antonio Bulo Bulo",
+     "side": "h",
+     "pick": "Nacional Potos\u00ed",
+     "c": 0.6981,
+     "p": {
+      "h": 0.6981,
+      "d": 0.1927,
+      "a": 0.1092
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5136,
+     "o25": 0.5418,
+     "hit": 0.8148,
+     "hitN": 54,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "09:00",
