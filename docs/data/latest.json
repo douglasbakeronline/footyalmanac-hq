@@ -1,12 +1,12 @@
 {
- "id": 1796356802603,
- "time": "2026-12-04T04:00:02.603294+00:00",
- "trigger": "work",
+ "id": 1796360357013,
+ "time": "2026-12-04T04:59:17.013358+00:00",
+ "trigger": "scheduled 04:00",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 328 of 368 landed against 324 expected (89% landed, 88% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.8); 1,508 football fixtures on the board, 0 unrated.",
-   "today": "Top of the backlog for accas: 11 of 32 Card days had no full-rule group. Dev work: PR #647 Write the office review and next week's priorities (shipped, evidence only).",
+   "yesterday": "Daily List, last 28 days: 325 of 366 landed against 323 expected (89% landed, 88% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.8); 1,461 football fixtures on the board, 0 unrated.",
+   "today": "Top of the backlog for legs: Card tennis legs: 8/17 against 13 expected. Dev work: PR #647 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "agent": "source",
-   "yesterday": "Coverage is API-Football plus free sources; 10/10 recent builds pulled data cleanly.",
+   "yesterday": "Coverage is API-Football plus free sources; 9/10 recent builds pulled data cleanly.",
    "today": "Watch API rate limits during the 03:00 and 13:00 sweeps. Dev work: PR #579 Make one data source fail more gracefully (shipped, changed the model or picks).",
    "blockers": "None."
   },
@@ -65,7 +65,7 @@
   },
   {
    "agent": "engineer",
-   "yesterday": "10/10 recent 'Rebuild and publish' runs green.",
+   "yesterday": "9/10 recent 'Rebuild and publish' runs green.",
    "today": "Keep the build ahead of the 03:00 sweep. Dev work: PR #577 Add tests for the least-tested module (shipped, tests only).",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.8913,
+   "actual": 0.888,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": 0.00990000000000002,
+   "actual": 0.005800000000000027,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -171,20 +171,20 @@
   {
    "owner": "source",
    "name": "Clean data pulls (last 10)",
-   "actual": 1.0,
+   "actual": 0.9,
    "target": 0.95,
    "fmt": "pct",
    "higher": true,
-   "status": "on track"
+   "status": "at risk"
   },
   {
    "owner": "engineer",
    "name": "Builds green (last 10)",
-   "actual": 1.0,
+   "actual": 0.9,
    "target": 1.0,
    "fmt": "pct",
    "higher": true,
-   "status": "on track"
+   "status": "behind"
   },
   {
    "owner": "sports",
@@ -274,17 +274,17 @@
  ],
  "backlog": [
   {
+   "key": "hq-card-legs-tennis",
+   "owner": "legs",
+   "title": "Card tennis legs: 8/17 against 13 expected",
+   "score": 8.85,
+   "metric": "card"
+  },
+  {
    "key": "hq-card-empty-days",
    "owner": "accas",
    "title": "11 of 32 Card days had no full-rule group",
    "score": 8.0,
-   "metric": "card"
-  },
-  {
-   "key": "hq-card-legs-tennis",
-   "owner": "legs",
-   "title": "Card tennis legs: 8/16 against 12 expected",
-   "score": 7.59,
    "metric": "card"
   },
   {
@@ -305,7 +305,7 @@
    "key": "hq-band-50",
    "owner": "calib",
    "title": "Football 50-55% band lands over its quote",
-   "score": 5.64,
+   "score": 5.5,
    "metric": "honesty"
   },
   {
@@ -316,17 +316,17 @@
    "metric": "card"
   },
   {
-   "key": "hq-tennis-atp",
-   "owner": "sports",
-   "title": "ATP landing above its quotes",
-   "score": 2.86,
-   "metric": "honesty"
+   "key": "hq-card-opp-0",
+   "owner": "legs",
+   "title": "Card legs with the opposition priced under 6 land below their chance",
+   "score": 3.28,
+   "metric": "card"
   },
   {
    "key": "hq-legs-tennis",
    "owner": "legs",
-   "title": "Tennis legs: 41/65 against 48 expected",
-   "score": 2.83,
+   "title": "Tennis legs: 41/66 against 48 expected",
+   "score": 3.17,
    "metric": "groups"
   }
  ],
@@ -348,20 +348,20 @@
   },
   "list": {
    "football": {
-    "n": 99,
-    "won": 82,
-    "expected": 81.6,
-    "z": 0.1,
-    "quoted": 0.8245,
-    "landed": 0.8283
+    "n": 98,
+    "won": 81,
+    "expected": 80.9,
+    "z": 0.04,
+    "quoted": 0.8251,
+    "landed": 0.8265
    },
    "tennis": {
-    "n": 39,
-    "won": 37,
-    "expected": 32.6,
-    "z": 1.92,
-    "quoted": 0.8367,
-    "landed": 0.9487
+    "n": 37,
+    "won": 34,
+    "expected": 30.9,
+    "z": 1.38,
+    "quoted": 0.8361,
+    "landed": 0.9189
    },
    "nba": {
     "n": 13,
@@ -372,12 +372,12 @@
     "landed": 0.8462
    },
    "ncaab": {
-    "n": 210,
-    "won": 191,
-    "expected": 193.1,
+    "n": 211,
+    "won": 192,
+    "expected": 194.1,
     "z": -0.55,
-    "quoted": 0.9197,
-    "landed": 0.9095
+    "quoted": 0.92,
+    "landed": 0.91
    },
    "nfl": {
     "n": 6,
@@ -397,26 +397,26 @@
    }
   },
   "listAll": {
-   "n": 368,
-   "won": 328,
-   "expected": 324.3,
-   "z": 0.6,
-   "quoted": 0.8814,
-   "landed": 0.8913
+   "n": 366,
+   "won": 325,
+   "expected": 322.9,
+   "z": 0.35,
+   "quoted": 0.8822,
+   "landed": 0.888
   },
   "honesty": {
    "worstBand": {
-    "n": 983,
-    "won": 561,
-    "expected": 516.8,
-    "z": 2.82,
-    "quoted": 0.5258,
-    "landed": 0.5707,
+    "n": 987,
+    "won": 562,
+    "expected": 518.9,
+    "z": 2.75,
+    "quoted": 0.5257,
+    "landed": 0.5694,
     "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1508,
+   "fixtures": 1461,
    "unrated": 0
   }
  },
@@ -575,10 +575,10 @@
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/644",
    "owner": "champ",
    "platform": "office",
-   "status": "checking",
+   "status": "closed",
    "opened": "2026-12-03T08:14:34Z",
    "merged": null,
-   "closed": null,
+   "closed": "2026-12-04T04:43:19Z",
    "objective": "championship-deep-dive",
    "outcome": null
   },
@@ -698,7 +698,7 @@
   "dayAcc": 0.6744,
   "dayDate": "2026-12-03",
   "tennisAcc": 0.6419,
-  "runsOk": 10,
+  "runsOk": 9,
   "runsTotal": 10,
   "tiers": [
    {
