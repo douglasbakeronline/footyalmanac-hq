@@ -1,11 +1,11 @@
 {
- "id": 1796527306899,
- "time": "2026-12-06T03:21:46.899514+00:00",
- "trigger": "work",
+ "id": 1796529935063,
+ "time": "2026-12-06T04:05:35.063371+00:00",
+ "trigger": "scheduled 04:00",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 308 of 346 landed against 305 expected (89% landed, 88% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.8); 1,421 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 310 of 351 landed against 310 expected (88% landed, 88% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.6); 1,324 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 8/17 against 13 expected. Dev work: PR #647 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.8902,
+   "actual": 0.8832,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": 0.009800000000000031,
+   "actual": 0.0007000000000000339,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -290,133 +290,133 @@
   {
    "key": "hq-card-return",
    "owner": "accas",
-   "title": "The Card returns 0.666 a unit over 44 groups",
-   "score": 7.34,
+   "title": "The Card returns 0.620 a unit over 47 groups",
+   "score": 7.8,
    "metric": "card"
   },
   {
    "key": "hq-reserve-other-sports",
    "owner": "curator",
    "title": "Reserve (other sports) landing below its quotes",
-   "score": 6.75,
+   "score": 6.87,
    "metric": "honesty"
   },
   {
    "key": "hq-band-50",
    "owner": "calib",
    "title": "Football 50-55% band lands over its quote",
-   "score": 5.5,
+   "score": 5.28,
    "metric": "honesty"
   },
   {
    "key": "hq-card-price-1.3",
    "owner": "value",
    "title": "Card legs priced 1.3-1.6 land below their chance",
-   "score": 3.8,
+   "score": 4.83,
    "metric": "card"
   },
   {
    "key": "hq-card-opp-0",
    "owner": "legs",
    "title": "Card legs with the opposition priced under 6 land below their chance",
-   "score": 3.55,
+   "score": 4.4,
    "metric": "card"
   },
   {
    "key": "hq-legs-tennis",
    "owner": "legs",
-   "title": "Tennis legs: 42/67 against 49 expected",
-   "score": 3.07,
+   "title": "Tennis legs: 43/68 against 50 expected",
+   "score": 2.94,
    "metric": "groups"
   }
  ],
  "siteObjectives": {
   "card": {
-   "groups": 44,
+   "groups": 47,
    "won": 12,
-   "return": 0.666,
+   "return": 0.62,
    "gap": {
-    "n": 44,
+    "n": 47,
     "won": 12,
-    "expected": 16.5,
-    "z": -1.41,
-    "quoted": 0.3748,
-    "landed": 0.2727
+    "expected": 17.6,
+    "z": -1.71,
+    "quoted": 0.3752,
+    "landed": 0.2553
    },
    "emptyDays": 11,
-   "closingMovePct": 0.89
+   "closingMovePct": 0.76
   },
   "list": {
    "football": {
-    "n": 98,
-    "won": 81,
-    "expected": 81.0,
-    "z": -0.01,
-    "quoted": 0.8268,
-    "landed": 0.8265
+    "n": 99,
+    "won": 80,
+    "expected": 81.7,
+    "z": -0.47,
+    "quoted": 0.8257,
+    "landed": 0.8081
    },
    "tennis": {
-    "n": 37,
-    "won": 34,
-    "expected": 30.9,
-    "z": 1.38,
-    "quoted": 0.8361,
-    "landed": 0.9189
+    "n": 35,
+    "won": 32,
+    "expected": 29.3,
+    "z": 1.24,
+    "quoted": 0.8377,
+    "landed": 0.9143
    },
    "nba": {
-    "n": 12,
-    "won": 10,
-    "expected": 10.1,
-    "z": -0.08,
-    "quoted": 0.8422,
-    "landed": 0.8333
+    "n": 10,
+    "won": 9,
+    "expected": 8.4,
+    "z": 0.5,
+    "quoted": 0.8429,
+    "landed": 0.9
    },
    "ncaab": {
-    "n": 191,
-    "won": 175,
-    "expected": 175.7,
-    "z": -0.19,
-    "quoted": 0.9199,
-    "landed": 0.9162
+    "n": 201,
+    "won": 183,
+    "expected": 185.0,
+    "z": -0.53,
+    "quoted": 0.9204,
+    "landed": 0.9104
    },
    "nfl": {
-    "n": 6,
-    "won": 6,
-    "expected": 5.1,
-    "z": 1.02,
-    "quoted": 0.853,
-    "landed": 1.0
-   },
-   "rugby": {
     "n": 2,
     "won": 2,
     "expected": 1.7,
-    "z": 0.55,
-    "quoted": 0.8696,
+    "z": 0.59,
+    "quoted": 0.8561,
+    "landed": 1.0
+   },
+   "rugby": {
+    "n": 4,
+    "won": 4,
+    "expected": 3.6,
+    "z": 0.71,
+    "quoted": 0.8912,
     "landed": 1.0
    }
   },
   "listAll": {
-   "n": 346,
-   "won": 308,
-   "expected": 304.6,
-   "z": 0.57,
-   "quoted": 0.8804,
-   "landed": 0.8902
+   "n": 351,
+   "won": 310,
+   "expected": 309.8,
+   "z": 0.04,
+   "quoted": 0.8825,
+   "landed": 0.8832
   },
   "honesty": {
    "worstBand": {
-    "n": 1007,
-    "won": 573,
-    "expected": 529.4,
-    "z": 2.75,
-    "quoted": 0.5258,
-    "landed": 0.569,
+    "n": 1025,
+    "won": 581,
+    "expected": 538.8,
+    "z": 2.64,
+    "quoted": 0.5256,
+    "landed": 0.5668,
     "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1421,
+   "fixtures": 1324,
    "unrated": 0
   }
  },
