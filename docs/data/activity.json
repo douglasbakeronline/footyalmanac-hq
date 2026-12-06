@@ -1,6 +1,19 @@
 {
  "prs": [
   {
+   "n": 688,
+   "title": "[value] Legs priced 1.3-1.6 land below their chance",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/688",
+   "owner": "value",
+   "platform": "office",
+   "status": "checking",
+   "opened": "2026-12-06T15:56:16Z",
+   "merged": null,
+   "closed": null,
+   "objective": "hq-price-1.3",
+   "outcome": null
+  },
+  {
    "n": 678,
    "title": "[odds] Price more of the Odds tab legs",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/678",
@@ -636,22 +649,9 @@
    "closed": "2026-11-24T04:09:05Z",
    "objective": "hq-tennis-surface",
    "outcome": "evidence"
-  },
-  {
-   "n": 485,
-   "title": "[experiment] England Isthmian League Premier lands below its quotes",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/485",
-   "owner": "experiment",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-11-22T23:47:58Z",
-   "merged": "2026-11-22T23:50:35Z",
-   "closed": "2026-11-22T23:50:35Z",
-   "objective": "hq-league-en.7i",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-06T15:51:20.044748+00:00",
+ "fetched": "2026-12-06T15:57:35.498140+00:00",
  "commits": [
   {
    "sha": "e247387",
@@ -776,6 +776,24 @@
  ],
  "runs": [
   {
+   "conclusion": "success",
+   "createdAt": "2026-12-06T15:56:20Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47669946336"
+  },
+  {
+   "conclusion": "",
+   "createdAt": "2026-12-06T15:56:20Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47669946332"
+  },
+  {
+   "conclusion": "",
+   "createdAt": "2026-12-06T15:56:12Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47669934454"
+  },
+  {
    "conclusion": "",
    "createdAt": "2026-12-06T15:50:38Z",
    "name": "Office agents",
@@ -816,24 +834,6 @@
    "createdAt": "2026-12-06T14:47:37Z",
    "name": "Tests",
    "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47662959989"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-06T14:47:33Z",
-   "name": "Tests",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47662953305"
-  },
-  {
-   "conclusion": "",
-   "createdAt": "2026-12-06T14:31:51Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47661390298"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-06T14:24:05Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/47660613242"
   }
  ]
 }
