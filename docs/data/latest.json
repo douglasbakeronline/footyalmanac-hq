@@ -1,11 +1,11 @@
 {
- "id": 1796614828216,
- "time": "2026-12-07T03:40:28.216847+00:00",
- "trigger": "work",
+ "id": 1796617352651,
+ "time": "2026-12-07T04:22:32.651012+00:00",
+ "trigger": "scheduled 04:00",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 310 of 351 landed against 310 expected (88% landed, 88% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.6); 1,324 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 316 of 361 landed against 319 expected (88% landed, 88% quoted); widest football band gap 50-55%: 56% landed v 53% quoted (z +2.5); 1,383 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 8/17 against 13 expected. Dev work: PR #647 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.8832,
+   "actual": 0.8753,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": 0.0007000000000000339,
+   "actual": -0.009199999999999986,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -287,77 +287,77 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "11 of 34 Card days had no full-rule group",
+   "title": "11 of 35 Card days had no full-rule group",
    "score": 8.0,
    "metric": "card"
   },
   {
    "key": "hq-card-return",
    "owner": "accas",
-   "title": "The Card returns 0.620 a unit over 47 groups",
-   "score": 7.8,
+   "title": "The Card returns 0.606 a unit over 48 groups",
+   "score": 7.94,
    "metric": "card"
   },
   {
    "key": "hq-reserve-other-sports",
    "owner": "curator",
    "title": "Reserve (other sports) landing below its quotes",
-   "score": 6.87,
+   "score": 6.68,
    "metric": "honesty"
-  },
-  {
-   "key": "hq-band-50",
-   "owner": "calib",
-   "title": "Football 50-55% band lands over its quote",
-   "score": 5.28,
-   "metric": "honesty"
-  },
-  {
-   "key": "hq-card-price-1.3",
-   "owner": "value",
-   "title": "Card legs priced 1.3-1.6 land below their chance",
-   "score": 4.83,
-   "metric": "card"
   },
   {
    "key": "hq-card-opp-0",
    "owner": "legs",
    "title": "Card legs with the opposition priced under 6 land below their chance",
-   "score": 4.4,
+   "score": 5.22,
    "metric": "card"
   },
   {
-   "key": "hq-legs-tennis",
-   "owner": "legs",
-   "title": "Tennis legs: 43/68 against 50 expected",
-   "score": 2.94,
-   "metric": "groups"
+   "key": "hq-card-price-1.3",
+   "owner": "value",
+   "title": "Card legs priced 1.3-1.6 land below their chance",
+   "score": 5.07,
+   "metric": "card"
+  },
+  {
+   "key": "hq-band-50",
+   "owner": "calib",
+   "title": "Football 50-55% band lands over its quote",
+   "score": 4.9,
+   "metric": "honesty"
+  },
+  {
+   "key": "hq-list-ncaab",
+   "owner": "sports",
+   "title": "Daily List college basketball: 191/213 against 196 expected",
+   "score": 3.99,
+   "metric": "list"
   }
  ],
  "siteObjectives": {
   "card": {
-   "groups": 47,
+   "groups": 48,
    "won": 12,
-   "return": 0.62,
+   "return": 0.606,
    "gap": {
-    "n": 47,
+    "n": 48,
     "won": 12,
-    "expected": 17.6,
-    "z": -1.71,
-    "quoted": 0.3752,
-    "landed": 0.2553
+    "expected": 18.1,
+    "z": -1.84,
+    "quoted": 0.3778,
+    "landed": 0.25
    },
    "emptyDays": 11,
-   "closingMovePct": 0.76
+   "closingMovePct": 0.85
   },
   "list": {
    "football": {
-    "n": 99,
-    "won": 80,
-    "expected": 81.7,
-    "z": -0.47,
+    "n": 95,
+    "won": 77,
+    "expected": 78.4,
+    "z": -0.4,
     "quoted": 0.8257,
-    "landed": 0.8081
+    "landed": 0.8105
    },
    "tennis": {
     "n": 35,
@@ -368,27 +368,27 @@
     "landed": 0.9143
    },
    "nba": {
-    "n": 10,
+    "n": 11,
     "won": 9,
-    "expected": 8.4,
-    "z": 0.5,
-    "quoted": 0.8429,
-    "landed": 0.9
+    "expected": 9.2,
+    "z": -0.17,
+    "quoted": 0.8371,
+    "landed": 0.8182
    },
    "ncaab": {
-    "n": 201,
-    "won": 183,
-    "expected": 185.0,
-    "z": -0.53,
-    "quoted": 0.9204,
-    "landed": 0.9104
+    "n": 213,
+    "won": 191,
+    "expected": 196.2,
+    "z": -1.33,
+    "quoted": 0.921,
+    "landed": 0.8967
    },
    "nfl": {
-    "n": 2,
-    "won": 2,
-    "expected": 1.7,
-    "z": 0.59,
-    "quoted": 0.8561,
+    "n": 3,
+    "won": 3,
+    "expected": 2.6,
+    "z": 0.7,
+    "quoted": 0.8629,
     "landed": 1.0
    },
    "rugby": {
@@ -401,26 +401,26 @@
    }
   },
   "listAll": {
-   "n": 351,
-   "won": 310,
-   "expected": 309.8,
-   "z": 0.04,
-   "quoted": 0.8825,
-   "landed": 0.8832
+   "n": 361,
+   "won": 316,
+   "expected": 319.3,
+   "z": -0.56,
+   "quoted": 0.8845,
+   "landed": 0.8753
   },
   "honesty": {
    "worstBand": {
-    "n": 1025,
-    "won": 581,
-    "expected": 538.8,
-    "z": 2.64,
+    "n": 1060,
+    "won": 597,
+    "expected": 557.1,
+    "z": 2.45,
     "quoted": 0.5256,
-    "landed": 0.5668,
+    "landed": 0.5632,
     "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1324,
+   "fixtures": 1383,
    "unrated": 0
   }
  },
