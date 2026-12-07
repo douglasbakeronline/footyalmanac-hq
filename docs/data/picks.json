@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T11:10:59",
- "fetched": "2026-12-07T14:43:58.249032+00:00",
+ "generated": "2026-12-07T17:10:51",
+ "fetched": "2026-12-07T20:12:48.901113+00:00",
  "bar": 0.8,
  "days": [
   {
    "date": "2026-12-07",
-   "count": 58,
+   "count": 34,
    "games": [
     {
      "t": "12:00",
@@ -28,9 +28,9 @@
      "list": true,
      "reserve": false,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "3-0"
     },
     {
      "t": "02:00",
@@ -96,6 +96,35 @@
      "res": "78-79"
     },
     {
+     "t": "23:00",
+     "ko": "2026-12-07T23:00:00Z",
+     "lg": "bo.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Bolivia",
+     "h": "Nacional Potos\u00ed",
+     "a": "San Antonio Bulo Bulo",
+     "side": "h",
+     "pick": "Nacional Potos\u00ed",
+     "c": 0.7177,
+     "p": {
+      "h": 0.7177,
+      "d": 0.1798,
+      "a": 0.1025
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5207,
+     "o25": 0.5564,
+     "hit": 0.718,
+     "hitN": 39,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "01:00",
      "ko": "2026-12-07T01:00:00Z",
      "lg": "NCAA",
@@ -117,40 +146,11 @@
      "res": "70-87"
     },
     {
-     "t": "23:00",
-     "ko": "2026-12-07T23:00:00Z",
-     "lg": "bo.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Bolivia",
-     "h": "Nacional Potos\u00ed",
-     "a": "San Antonio Bulo Bulo",
-     "side": "h",
-     "pick": "Nacional Potos\u00ed",
-     "c": 0.6836,
-     "p": {
-      "h": 0.6836,
-      "d": 0.1989,
-      "a": 0.1175
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5169,
-     "o25": 0.5403,
-     "hit": 0.8148,
-     "hitN": 54,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "18:00",
      "ko": "2026-12-07T18:00:00Z",
      "lg": "dnk.1",
-     "lgName": "Superliga",
-     "country": "Denmark",
+     "lgName": "Denmark Superliga",
+     "sport": "football",
      "h": "Viborg FF",
      "a": "S\u00f8nderjyske Fodbold",
      "side": "h",
@@ -161,18 +161,14 @@
       "d": 0.1952,
       "a": 0.1399
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5489,
-     "o25": 0.5688,
      "hit": 0.8148,
      "hitN": 54,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "13:00",
@@ -195,16 +191,16 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "1-1"
     },
     {
      "t": "19:45",
      "ko": "2026-12-07T19:45:00Z",
      "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
+     "lgName": "England National League South",
+     "sport": "football",
      "h": "Chelmsford City",
      "a": "Hemel Hempstead Town",
      "side": "h",
@@ -215,76 +211,39 @@
       "d": 0.226,
       "a": 0.1294
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.4992,
-     "o25": 0.5083,
      "hit": 0.7052,
      "hitN": 78,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-07T11:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Zorya Luhansk",
-     "a": "Kudrivka",
-     "side": "h",
-     "pick": "Zorya Luhansk",
-     "c": 0.6334,
-     "p": {
-      "h": 0.6334,
-      "d": 0.2096,
-      "a": 0.1571
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5476,
-     "o25": 0.5585,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "17:00",
      "ko": "2026-12-07T17:00:00Z",
      "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
+     "lgName": "Turkey 1. Lig",
+     "sport": "football",
      "h": "Esenler Erokspor",
      "a": "Pendikspor",
      "side": "h",
      "pick": "Esenler Erokspor",
-     "c": 0.623,
+     "c": 0.6241,
      "p": {
-      "h": 0.623,
-      "d": 0.2173,
-      "a": 0.1597
+      "h": 0.6241,
+      "d": 0.2164,
+      "a": 0.1594
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5401,
-     "o25": 0.5473,
      "hit": 0.646,
      "hitN": 3240,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "20:00",
@@ -311,35 +270,6 @@
      "hit": 0.7052,
      "hitN": 78,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "14:00",
-     "ko": "2026-12-07T14:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "I\u011fd\u0131r FK",
-     "a": "Sivasspor",
-     "side": "h",
-     "pick": "I\u011fd\u0131r FK",
-     "c": 0.5945,
-     "p": {
-      "h": 0.5945,
-      "d": 0.2412,
-      "a": 0.1642
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.5152,
-     "o25": 0.5115,
-     "hit": 0.5868,
-     "hitN": 4716,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -403,59 +333,30 @@
      "unrated": false
     },
     {
-     "t": "14:00",
-     "ko": "2026-12-07T14:00:00Z",
+     "t": "17:00",
+     "ko": "2026-12-07T17:00:00Z",
      "lg": "af.204",
      "lgName": "1. Lig",
      "country": "Turkey",
-     "h": "Mardin 1969",
-     "a": "Sar\u0131yer",
+     "h": "Fatih Karag\u00fcmr\u00fck",
+     "a": "Vanspor FK",
      "side": "h",
-     "pick": "Mardin 1969",
-     "c": 0.5615,
+     "pick": "Fatih Karag\u00fcmr\u00fck",
+     "c": 0.5426,
      "p": {
-      "h": 0.5615,
-      "d": 0.2583,
-      "a": 0.1802
+      "h": 0.5426,
+      "d": 0.2451,
+      "a": 0.2124
      },
      "score": [
       1,
-      0
+      1
      ],
-     "btts": 0.5086,
-     "o25": 0.4958,
-     "hit": 0.5868,
-     "hitN": 4716,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "EM Mahdia",
-     "a": "B\u00e9ni-Khalled",
-     "side": "h",
-     "pick": "EM Mahdia",
-     "c": 0.5435,
-     "p": {
-      "h": 0.5435,
-      "d": 0.284,
-      "a": 0.1725
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4778,
-     "o25": 0.4574,
+     "btts": 0.545,
+     "o25": 0.5339,
      "hit": 0.5376,
      "hitN": 6805,
-     "celtic": false,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -484,35 +385,6 @@
      "o25": 0.5244,
      "hit": null,
      "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-07T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Fatih Karag\u00fcmr\u00fck",
-     "a": "Vanspor FK",
-     "side": "h",
-     "pick": "Fatih Karag\u00fcmr\u00fck",
-     "c": 0.5417,
-     "p": {
-      "h": 0.5417,
-      "d": 0.2458,
-      "a": 0.2124
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5442,
-     "o25": 0.5327,
-     "hit": 0.5376,
-     "hitN": 6805,
      "celtic": true,
      "list": false,
      "reserve": false,
@@ -577,64 +449,6 @@
      "unrated": false
     },
     {
-     "t": "12:30",
-     "ko": "2026-12-07T12:30:00Z",
-     "lg": "af.311",
-     "lgName": "1st Division",
-     "country": "Albania",
-     "h": "Bes\u00eblidhja Lezh\u00eb",
-     "a": "Bylis",
-     "side": "h",
-     "pick": "Bes\u00eblidhja Lezh\u00eb",
-     "c": 0.511,
-     "p": {
-      "h": 0.511,
-      "d": 0.2807,
-      "a": 0.2083
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.502,
-     "o25": 0.4774,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "14:30",
-     "ko": "2026-12-07T14:30:00Z",
-     "lg": "af.308",
-     "lgName": "Division 1",
-     "country": "Saudi Arabia",
-     "h": "Hajer",
-     "a": "Al Wehda Club",
-     "side": "a",
-     "pick": "Al Wehda Club",
-     "c": 0.5008,
-     "p": {
-      "h": 0.2718,
-      "d": 0.2273,
-      "a": 0.5008
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5977,
-     "o25": 0.5907,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "20:15",
      "ko": "2026-12-07T20:15:00Z",
      "lg": "pt.1",
@@ -658,35 +472,6 @@
      "o25": 0.5122,
      "hit": 0.4634,
      "hitN": 259,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:00",
-     "ko": "2026-12-07T12:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Tikve\u0161",
-     "a": "Sileks",
-     "side": "h",
-     "pick": "Tikve\u0161",
-     "c": 0.4873,
-     "p": {
-      "h": 0.4873,
-      "d": 0.2611,
-      "a": 0.2516
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5449,
-     "o25": 0.5239,
-     "hit": 0.4867,
-     "hitN": 9010,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -722,35 +507,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "Bouchamma",
-     "a": "JS Kairouanaise",
-     "side": "h",
-     "pick": "Bouchamma",
-     "c": 0.4818,
-     "p": {
-      "h": 0.4818,
-      "d": 0.2914,
-      "a": 0.2268
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4997,
-     "o25": 0.4695,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "23:00",
      "ko": "2026-12-07T23:00:00Z",
      "lg": "af.1048",
@@ -772,151 +528,6 @@
      ],
      "btts": 0.6265,
      "o25": 0.6238,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-07T11:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Shk\u00ebndija Hara\u00e7in\u00eb",
-     "a": "Vardar Skopje",
-     "side": "a",
-     "pick": "Vardar Skopje",
-     "c": 0.4685,
-     "p": {
-      "h": 0.237,
-      "d": 0.2946,
-      "a": 0.4685
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.5006,
-     "o25": 0.4684,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "AS Agareb",
-     "a": "AS Gabes",
-     "side": "h",
-     "pick": "AS Agareb",
-     "c": 0.4674,
-     "p": {
-      "h": 0.4674,
-      "d": 0.2991,
-      "a": 0.2335
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4946,
-     "o25": 0.4614,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:15",
-     "ko": "2026-12-07T12:15:00Z",
-     "lg": "af.308",
-     "lgName": "Division 1",
-     "country": "Saudi Arabia",
-     "h": "Al Zulfi",
-     "a": "Damac",
-     "side": "h",
-     "pick": "Al Zulfi",
-     "c": 0.464,
-     "p": {
-      "h": 0.464,
-      "d": 0.277,
-      "a": 0.259
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5285,
-     "o25": 0.5005,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:00",
-     "ko": "2026-12-07T12:00:00Z",
-     "lg": "afc.1199",
-     "lgName": "League Cup",
-     "country": "Hong Kong",
-     "h": "Wofoo Tai Po",
-     "a": "Kitchee",
-     "side": "a",
-     "pick": "Kitchee",
-     "c": 0.4597,
-     "p": {
-      "h": 0.3238,
-      "d": 0.2165,
-      "a": 0.4597
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.6122,
-     "o25": 0.6034,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:30",
-     "ko": "2026-12-07T11:30:00Z",
-     "lg": "af.291",
-     "lgName": "Azadegan League",
-     "country": "Iran",
-     "h": "Fard Alborz",
-     "a": "Novin Ahvaz",
-     "side": "h",
-     "pick": "Fard Alborz",
-     "c": 0.4555,
-     "p": {
-      "h": 0.4555,
-      "d": 0.3308,
-      "a": 0.2137
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4584,
-     "o25": 0.4204,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -963,47 +574,18 @@
      "a": "Cukaricki",
      "side": "a",
      "pick": "Cukaricki",
-     "c": 0.4548,
+     "c": 0.4532,
      "p": {
-      "h": 0.2804,
-      "d": 0.2648,
-      "a": 0.4548
+      "h": 0.2806,
+      "d": 0.2662,
+      "a": 0.4532
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5507,
-     "o25": 0.5266,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:00",
-     "ko": "2026-12-07T12:00:00Z",
-     "lg": "srb.1",
-     "lgName": "SuperLiga",
-     "country": "Serbia",
-     "h": "Radnicki NIS",
-     "a": "IMT Novi Beograd",
-     "side": "a",
-     "pick": "IMT Novi Beograd",
-     "c": 0.4499,
-     "p": {
-      "h": 0.2299,
-      "d": 0.3202,
-      "a": 0.4499
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.4731,
-     "o25": 0.435,
+     "btts": 0.5489,
+     "o25": 0.5242,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -1033,35 +615,6 @@
      ],
      "btts": 0.5154,
      "o25": 0.4826,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "M'saken",
-     "a": "M\u00e9grine",
-     "side": "h",
-     "pick": "M'saken",
-     "c": 0.4441,
-     "p": {
-      "h": 0.4441,
-      "d": 0.2851,
-      "a": 0.2708
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5228,
-     "o25": 0.4912,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -1128,35 +681,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "US Tataouine",
-     "a": "CS Chebba",
-     "side": "h",
-     "pick": "US Tataouine",
-     "c": 0.4193,
-     "p": {
-      "h": 0.4193,
-      "d": 0.264,
-      "a": 0.3167
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5607,
-     "o25": 0.5359,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "19:00",
      "ko": "2026-12-07T19:00:00Z",
      "lg": "nl.2",
@@ -1215,93 +739,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "Sporting Ben Arous",
-     "a": "Stade Soussien",
-     "side": "h",
-     "pick": "Sporting Ben Arous",
-     "c": 0.4084,
-     "p": {
-      "h": 0.4084,
-      "d": 0.3328,
-      "a": 0.2588
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4701,
-     "o25": 0.4268,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "10:00",
-     "ko": "2026-12-07T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Karak\u00f6pr\u00fc Belediyespor",
-     "a": "Talasg\u00fcc\u00fc Belediyespor",
-     "side": "h",
-     "pick": "Karak\u00f6pr\u00fc Belediyespor",
-     "c": 0.4069,
-     "p": {
-      "h": 0.4069,
-      "d": 0.2739,
-      "a": 0.3192
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5479,
-     "o25": 0.5187,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:45",
-     "ko": "2026-12-07T13:45:00Z",
-     "lg": "af.291",
-     "lgName": "Azadegan League",
-     "country": "Iran",
-     "h": "Shenavarsazi Qeshm",
-     "a": "Havadar",
-     "side": "h",
-     "pick": "Shenavarsazi Qeshm",
-     "c": 0.3986,
-     "p": {
-      "h": 0.3986,
-      "d": 0.3949,
-      "a": 0.2065
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4138,
-     "o25": 0.3714,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:30",
      "ko": "2026-12-07T17:30:00Z",
      "lg": "it.1",
@@ -1326,35 +763,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-07T11:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Veres Rivne",
-     "a": "Livyi Bereh",
-     "side": "a",
-     "pick": "Livyi Bereh",
-     "c": 0.393,
-     "p": {
-      "h": 0.266,
-      "d": 0.3411,
-      "a": 0.393
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4642,
-     "o25": 0.4191,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -1389,35 +797,6 @@
      "unrated": false
     },
     {
-     "t": "13:40",
-     "ko": "2026-12-07T13:40:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Abha",
-     "a": "Al Kholood",
-     "side": "a",
-     "pick": "Al Kholood",
-     "c": 0.3922,
-     "p": {
-      "h": 0.3352,
-      "d": 0.2726,
-      "a": 0.3922
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5518,
-     "o25": 0.5229,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:00",
      "ko": "2026-12-07T17:00:00Z",
      "lg": "tr.1",
@@ -1439,35 +818,6 @@
      ],
      "btts": 0.5539,
      "o25": 0.5253,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-07T11:00:00Z",
-     "lg": "af.340",
-     "lgName": "V.League 1",
-     "country": "Vietnam",
-     "h": "Da Nang",
-     "a": "Viettel",
-     "side": "h",
-     "pick": "Da Nang",
-     "c": 0.3753,
-     "p": {
-      "h": 0.3753,
-      "d": 0.2925,
-      "a": 0.3322
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5255,
-     "o25": 0.4891,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -1563,64 +913,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "BS Bouhajla",
-     "a": "Sfax Railways",
-     "side": "d",
-     "pick": "Draw",
-     "c": 0.3636,
-     "p": {
-      "h": 0.2871,
-      "d": 0.3636,
-      "a": 0.3494
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.448,
-     "o25": 0.3996,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:00",
-     "ko": "2026-12-07T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "Kerkennah",
-     "a": "AS Soliman",
-     "side": "h",
-     "pick": "Kerkennah",
-     "c": 0.3601,
-     "p": {
-      "h": 0.3601,
-      "d": 0.2987,
-      "a": 0.3412
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5183,
-     "o25": 0.4797,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "23:00",
      "ko": "2026-12-07T23:00:00Z",
      "lg": "bo.1",
@@ -1653,27 +945,27 @@
    "pinned": {
     "list": {
      "n": 3,
-     "won": 2,
+     "won": 3,
      "lost": 0,
      "void": 0,
      "started": 0,
-     "upcoming": 1
+     "upcoming": 0
     },
     "reserve": {
      "n": 6,
      "won": 1,
-     "lost": 1,
+     "lost": 2,
      "void": 0,
-     "started": 0,
-     "upcoming": 4
+     "started": 1,
+     "upcoming": 2
     },
     "groupA": {
      "n": 1,
-     "won": 0,
+     "won": 1,
      "lost": 0,
      "void": 0,
      "started": 0,
-     "upcoming": 1
+     "upcoming": 0
     },
     "groupB": {
      "n": 2,
@@ -2084,18 +1376,18 @@
      "a": "Al Jandal",
      "side": "h",
      "pick": "Al Jabalain",
-     "c": 0.7171,
+     "c": 0.7181,
      "p": {
-      "h": 0.7171,
-      "d": 0.1922,
-      "a": 0.0906
+      "h": 0.7181,
+      "d": 0.1915,
+      "a": 0.0904
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.4867,
-     "o25": 0.5207,
+     "btts": 0.4872,
+     "o25": 0.5216,
      "hit": 0.7405,
      "hitN": 1426,
      "celtic": false,
@@ -2377,18 +1669,18 @@
      "a": "Al Bukayriyah",
      "side": "h",
      "pick": "Al-Raed",
-     "c": 0.669,
+     "c": 0.6699,
      "p": {
-      "h": 0.669,
-      "d": 0.1983,
-      "a": 0.1327
+      "h": 0.6699,
+      "d": 0.1976,
+      "a": 0.1325
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.5365,
-     "o25": 0.5566,
+     "btts": 0.5372,
+     "o25": 0.5576,
      "hit": 0.6793,
      "hitN": 2254,
      "celtic": false,
@@ -2474,6 +1766,35 @@
      "reserve": true
     },
     {
+     "t": "12:50",
+     "ko": "2026-12-08T12:50:00Z",
+     "lg": "af.308",
+     "lgName": "Division 1",
+     "country": "Saudi Arabia",
+     "h": "Al Najma",
+     "a": "Al-Adalah",
+     "side": "h",
+     "pick": "Al Najma",
+     "c": 0.6387,
+     "p": {
+      "h": 0.6387,
+      "d": 0.1941,
+      "a": 0.1672
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5785,
+     "o25": 0.594,
+     "hit": 0.646,
+     "hitN": 3240,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "19:00",
      "ko": "2026-12-08T19:00:00Z",
      "lg": "efl.trophy",
@@ -2500,35 +1821,6 @@
      "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "12:50",
-     "ko": "2026-12-08T12:50:00Z",
-     "lg": "af.308",
-     "lgName": "Division 1",
-     "country": "Saudi Arabia",
-     "h": "Al Najma",
-     "a": "Al-Adalah",
-     "side": "h",
-     "pick": "Al Najma",
-     "c": 0.6379,
-     "p": {
-      "h": 0.6379,
-      "d": 0.1947,
-      "a": 0.1674
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5778,
-     "o25": 0.593,
-     "hit": 0.646,
-     "hitN": 3240,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
      "unrated": false
     },
     {
@@ -3195,18 +2487,18 @@
      "a": "Ntugasaze",
      "side": "h",
      "pick": "Kigezi HomeBoyz",
-     "c": 0.4929,
+     "c": 0.4931,
      "p": {
-      "h": 0.4929,
-      "d": 0.2755,
+      "h": 0.4931,
+      "d": 0.2753,
       "a": 0.2316
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.519,
-     "o25": 0.4938,
+     "btts": 0.5193,
+     "o25": 0.4941,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -3273,35 +2565,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-08T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "Redeyef",
-     "a": "CO Medenine",
-     "side": "h",
-     "pick": "Redeyef",
-     "c": 0.486,
-     "p": {
-      "h": 0.486,
-      "d": 0.2914,
-      "a": 0.2226
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4979,
-     "o25": 0.4681,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "19:45",
      "ko": "2026-12-08T19:45:00Z",
      "lg": "en.5",
@@ -3326,6 +2589,35 @@
      "hit": 0.4634,
      "hitN": 259,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-08T13:00:00Z",
+     "lg": "af.828",
+     "lgName": "Ligue 2",
+     "country": "Tunisia",
+     "h": "Redeyef",
+     "a": "CO Medenine",
+     "side": "h",
+     "pick": "Redeyef",
+     "c": 0.485,
+     "p": {
+      "h": 0.485,
+      "d": 0.2922,
+      "a": 0.2228
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4971,
+     "o25": 0.4671,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -3601,18 +2893,18 @@
      "a": "AS Kasserine",
      "side": "a",
      "pick": "AS Kasserine",
-     "c": 0.4615,
+     "c": 0.4607,
      "p": {
       "h": 0.2427,
-      "d": 0.2958,
-      "a": 0.4615
+      "d": 0.2965,
+      "a": 0.4607
      },
      "score": [
       0,
       1
      ],
-     "btts": 0.5015,
-     "o25": 0.4684,
+     "btts": 0.5007,
+     "o25": 0.4674,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -3630,18 +2922,18 @@
      "a": "EGS Gafsa",
      "side": "h",
      "pick": "Jendouba Sport",
-     "c": 0.458,
+     "c": 0.4575,
      "p": {
-      "h": 0.458,
-      "d": 0.3054,
-      "a": 0.2366
+      "h": 0.4575,
+      "d": 0.3061,
+      "a": 0.2365
      },
      "score": [
       1,
       0
      ],
-     "btts": 0.4895,
-     "o25": 0.4542,
+     "btts": 0.4887,
+     "o25": 0.4533,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -3824,6 +3116,35 @@
      "unrated": false
     },
     {
+     "t": "10:30",
+     "ko": "2026-12-08T10:30:00Z",
+     "lg": "af.291",
+     "lgName": "Azadegan League",
+     "country": "Iran",
+     "h": "Mes Soongoun",
+     "a": "Naft Bandar Abbas",
+     "side": "h",
+     "pick": "Mes Soongoun",
+     "c": 0.4402,
+     "p": {
+      "h": 0.4402,
+      "d": 0.3638,
+      "a": 0.1959
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4289,
+     "o25": 0.3895,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "20:00",
      "ko": "2026-12-08T20:00:00Z",
      "lg": "eu.cl",
@@ -3845,35 +3166,6 @@
      ],
      "btts": 0.5159,
      "o25": 0.4824,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "10:30",
-     "ko": "2026-12-08T10:30:00Z",
-     "lg": "af.291",
-     "lgName": "Azadegan League",
-     "country": "Iran",
-     "h": "Mes Soongoun",
-     "a": "Naft Bandar Abbas",
-     "side": "h",
-     "pick": "Mes Soongoun",
-     "c": 0.4392,
-     "p": {
-      "h": 0.4392,
-      "d": 0.3647,
-      "a": 0.196
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4283,
-     "o25": 0.3889,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4036,18 +3328,18 @@
      "a": "Ario Eslamshahr",
      "side": "d",
      "pick": "Draw",
-     "c": 0.4298,
+     "c": 0.429,
      "p": {
-      "h": 0.3506,
-      "d": 0.4298,
-      "a": 0.2195
+      "h": 0.3512,
+      "d": 0.429,
+      "a": 0.2198
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.3996,
-     "o25": 0.3559,
+     "btts": 0.4,
+     "o25": 0.3563,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4152,18 +3444,18 @@
      "a": "Naft Gachsaran",
      "side": "h",
      "pick": "Shahin Bandar Ameri",
-     "c": 0.425,
+     "c": 0.4254,
      "p": {
-      "h": 0.425,
-      "d": 0.3183,
-      "a": 0.2567
+      "h": 0.4254,
+      "d": 0.3176,
+      "a": 0.257
      },
      "score": [
       1,
       0
      ],
-     "btts": 0.4832,
-     "o25": 0.4429,
+     "btts": 0.4839,
+     "o25": 0.4437,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4239,18 +3531,18 @@
      "a": "Pars Jonoubi JAM",
      "side": "d",
      "pick": "Draw",
-     "c": 0.4187,
+     "c": 0.418,
      "p": {
-      "h": 0.2444,
-      "d": 0.4187,
-      "a": 0.3369
+      "h": 0.2446,
+      "d": 0.418,
+      "a": 0.3375
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4081,
-     "o25": 0.362,
+     "btts": 0.4085,
+     "o25": 0.3624,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4297,18 +3589,18 @@
      "a": "NEC",
      "side": "h",
      "pick": "SC Villa",
-     "c": 0.4167,
+     "c": 0.4168,
      "p": {
-      "h": 0.4167,
-      "d": 0.3264,
-      "a": 0.2569
+      "h": 0.4168,
+      "d": 0.3261,
+      "a": 0.257
      },
      "score": [
       1,
       0
      ],
-     "btts": 0.4755,
-     "o25": 0.4336,
+     "btts": 0.4758,
+     "o25": 0.4338,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4433,35 +3725,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-08T13:00:00Z",
-     "lg": "af.828",
-     "lgName": "Ligue 2",
-     "country": "Tunisia",
-     "h": "Moknine",
-     "a": "Ariana",
-     "side": "a",
-     "pick": "Ariana",
-     "c": 0.408,
-     "p": {
-      "h": 0.3103,
-      "d": 0.2817,
-      "a": 0.408
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5364,
-     "o25": 0.5043,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "12:30",
      "ko": "2026-12-08T12:30:00Z",
      "lg": "af.291",
@@ -4471,21 +3734,50 @@
      "a": "Mes Rafsanjan",
      "side": "h",
      "pick": "Naft Masjed Soleyman",
-     "c": 0.4072,
+     "c": 0.4076,
      "p": {
-      "h": 0.4072,
-      "d": 0.3339,
-      "a": 0.2589
+      "h": 0.4076,
+      "d": 0.3332,
+      "a": 0.2592
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4691,
-     "o25": 0.4257,
+     "btts": 0.4698,
+     "o25": 0.4264,
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-08T13:00:00Z",
+     "lg": "af.828",
+     "lgName": "Ligue 2",
+     "country": "Tunisia",
+     "h": "Moknine",
+     "a": "Ariana",
+     "side": "a",
+     "pick": "Ariana",
+     "c": 0.4072,
+     "p": {
+      "h": 0.3104,
+      "d": 0.2824,
+      "a": 0.4072
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5355,
+     "o25": 0.5031,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -4500,18 +3792,18 @@
      "a": "Olympique du Kef",
      "side": "h",
      "pick": "Stade Gabesien",
-     "c": 0.4038,
+     "c": 0.4036,
      "p": {
-      "h": 0.4038,
-      "d": 0.3173,
-      "a": 0.2789
+      "h": 0.4036,
+      "d": 0.318,
+      "a": 0.2784
      },
      "score": [
       1,
-      1
+      0
      ],
-     "btts": 0.4893,
-     "o25": 0.4477,
+     "btts": 0.4886,
+     "o25": 0.4468,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4935,18 +4227,18 @@
      "a": "Be'sat Kermanshah",
      "side": "d",
      "pick": "Draw",
-     "c": 0.3731,
+     "c": 0.3724,
      "p": {
-      "h": 0.3161,
-      "d": 0.3731,
-      "a": 0.3109
+      "h": 0.3163,
+      "d": 0.3724,
+      "a": 0.3113
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4416,
-     "o25": 0.3923,
+     "btts": 0.4421,
+     "o25": 0.3929,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -5083,15 +4375,15 @@
      "c": 0.3634,
      "p": {
       "h": 0.3634,
-      "d": 0.3296,
-      "a": 0.307
+      "d": 0.3301,
+      "a": 0.3065
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4809,
-     "o25": 0.4355,
+     "btts": 0.4802,
+     "o25": 0.4347,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -5219,7 +4511,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 123,
+   "count": 126,
    "games": [
     {
      "t": "00:00",
@@ -5606,6 +4898,21 @@
      "reserve": true
     },
     {
+     "t": "14:30",
+     "lg": "ATP",
+     "lgName": "ATP \u00b7 Next Gen ATP Finals",
+     "sport": "tennis",
+     "h": "Jan Kumstat",
+     "a": "Rei Sakamoto",
+     "side": "a",
+     "pick": "Rei Sakamoto",
+     "c": 0.8279,
+     "hit": null,
+     "hitN": null,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "02:00",
      "ko": "2026-12-09T02:00Z",
      "lg": "ncaab",
@@ -5869,6 +5176,21 @@
      "reserve": true
     },
     {
+     "t": "13:00",
+     "lg": "ATP",
+     "lgName": "ATP \u00b7 Next Gen ATP Finals",
+     "sport": "tennis",
+     "h": "Pierluigi Basile",
+     "a": "Moise Kouame",
+     "side": "a",
+     "pick": "Moise Kouame",
+     "c": 0.7053,
+     "hit": 0.7679,
+     "hitN": 56,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "01:00",
      "ko": "2026-12-09T01:00Z",
      "lg": "ncaab",
@@ -5944,6 +5266,21 @@
      "list": false,
      "reserve": false,
      "unrated": false
+    },
+    {
+     "t": "18:30",
+     "lg": "ATP",
+     "lgName": "ATP \u00b7 Next Gen ATP Finals",
+     "sport": "tennis",
+     "h": "Darwin Blanch",
+     "a": "Federico Cina",
+     "side": "a",
+     "pick": "Federico Cina",
+     "c": 0.6809,
+     "hit": 0.6486,
+     "hitN": 74,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "02:00",
@@ -6194,35 +5531,6 @@
      "o25": 0.5308,
      "hit": 0.7052,
      "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-09T11:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Kolos Kovalivka",
-     "a": "Polessya",
-     "side": "a",
-     "pick": "Polessya",
-     "c": 0.6026,
-     "p": {
-      "h": 0.168,
-      "d": 0.2293,
-      "a": 0.6026
-     },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5325,
-     "o25": 0.5332,
-     "hit": null,
-     "hitN": null,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -6934,18 +6242,18 @@
      "a": "Maroons",
      "side": "h",
      "pick": "Police",
-     "c": 0.4511,
+     "c": 0.4513,
      "p": {
-      "h": 0.4511,
-      "d": 0.2992,
-      "a": 0.2497
+      "h": 0.4513,
+      "d": 0.299,
+      "a": 0.2498
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5004,
-     "o25": 0.4656,
+     "btts": 0.5006,
+     "o25": 0.4659,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -7273,35 +6581,6 @@
      "unrated": false
     },
     {
-     "t": "11:00",
-     "ko": "2026-12-09T11:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Obolon'-Brovar",
-     "a": "Kryvbas KR",
-     "side": "a",
-     "pick": "Kryvbas KR",
-     "c": 0.4268,
-     "p": {
-      "h": 0.2764,
-      "d": 0.2969,
-      "a": 0.4268
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5108,
-     "o25": 0.4749,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:00",
      "ko": "2026-12-09T17:00:00Z",
      "lg": "es.w1",
@@ -7360,6 +6639,35 @@
      "unrated": false
     },
     {
+     "t": "11:00",
+     "ko": "2026-12-09T11:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Obolon'-Brovar",
+     "a": "Kryvbas KR",
+     "side": "a",
+     "pick": "Kryvbas KR",
+     "c": 0.4252,
+     "p": {
+      "h": 0.276,
+      "d": 0.2988,
+      "a": 0.4252
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5086,
+     "o25": 0.472,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "11:30",
      "ko": "2026-12-09T11:30:00Z",
      "lg": "in.1",
@@ -7381,6 +6689,35 @@
      ],
      "btts": 0.5086,
      "o25": 0.472,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-09T10:00:00Z",
+     "lg": "af.334",
+     "lgName": "Persha Liga",
+     "country": "Ukraine",
+     "h": "Chernihiv",
+     "a": "Lokomotiv Kyiv",
+     "side": "a",
+     "pick": "Lokomotiv Kyiv",
+     "c": 0.4241,
+     "p": {
+      "h": 0.2853,
+      "d": 0.2906,
+      "a": 0.4241
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5203,
+     "o25": 0.4859,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -7601,18 +6938,18 @@
      "a": "Shakhtar Donetsk",
      "side": "a",
      "pick": "Shakhtar Donetsk",
-     "c": 0.4085,
+     "c": 0.4063,
      "p": {
-      "h": 0.3181,
-      "d": 0.2734,
-      "a": 0.4085
+      "h": 0.3197,
+      "d": 0.2741,
+      "a": 0.4063
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5484,
-     "o25": 0.5195,
+     "btts": 0.5478,
+     "o25": 0.5186,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -7824,35 +7161,6 @@
      "unrated": false
     },
     {
-     "t": "11:00",
-     "ko": "2026-12-09T11:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "FC Kharkiv",
-     "a": "Karpaty",
-     "side": "h",
-     "pick": "FC Kharkiv",
-     "c": 0.385,
-     "p": {
-      "h": 0.385,
-      "d": 0.2922,
-      "a": 0.3228
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5249,
-     "o25": 0.4887,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "19:00",
      "ko": "2026-12-09T19:00:00Z",
      "lg": "es.1",
@@ -7874,6 +7182,35 @@
      ],
      "btts": 0.5166,
      "o25": 0.4784,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "11:00",
+     "ko": "2026-12-09T11:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "FC Kharkiv",
+     "a": "Karpaty",
+     "side": "h",
+     "pick": "FC Kharkiv",
+     "c": 0.3841,
+     "p": {
+      "h": 0.3841,
+      "d": 0.2944,
+      "a": 0.3215
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5221,
+     "o25": 0.4852,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -8152,18 +7489,18 @@
      "a": "BUL",
      "side": "a",
      "pick": "BUL",
-     "c": 0.3518,
+     "c": 0.3519,
      "p": {
-      "h": 0.3443,
-      "d": 0.3039,
-      "a": 0.3518
+      "h": 0.3444,
+      "d": 0.3037,
+      "a": 0.3519
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5118,
-     "o25": 0.4717,
+     "btts": 0.5121,
+     "o25": 0.472,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -9290,6 +8627,35 @@
      "unrated": false
     },
     {
+     "t": "13:00",
+     "ko": "2026-12-10T13:00:00Z",
+     "lg": "af.585",
+     "lgName": "Premier League",
+     "country": "Uganda",
+     "h": "Blacks Power",
+     "a": "Kataka",
+     "side": "h",
+     "pick": "Blacks Power",
+     "c": 0.5032,
+     "p": {
+      "h": 0.5032,
+      "d": 0.2601,
+      "a": 0.2367
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5396,
+     "o25": 0.5201,
+     "hit": 0.5376,
+     "hitN": 6805,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "12:30",
      "ko": "2026-12-10T12:30:00Z",
      "lg": "af.887",
@@ -9319,35 +8685,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-10T13:00:00Z",
-     "lg": "af.585",
-     "lgName": "Premier League",
-     "country": "Uganda",
-     "h": "Blacks Power",
-     "a": "Kataka",
-     "side": "h",
-     "pick": "Blacks Power",
-     "c": 0.503,
-     "p": {
-      "h": 0.503,
-      "d": 0.2603,
-      "a": 0.2367
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5393,
-     "o25": 0.5197,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:00",
      "ko": "2026-12-10T17:00:00Z",
      "lg": "af.585",
@@ -9357,18 +8694,18 @@
      "a": "KCCA",
      "side": "h",
      "pick": "Vipers",
-     "c": 0.4894,
+     "c": 0.4896,
      "p": {
-      "h": 0.4894,
-      "d": 0.3223,
-      "a": 0.1883
+      "h": 0.4896,
+      "d": 0.322,
+      "a": 0.1884
      },
      "score": [
       1,
       0
      ],
-     "btts": 0.4545,
-     "o25": 0.422,
+     "btts": 0.4547,
+     "o25": 0.4223,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -9609,6 +8946,35 @@
      "unrated": false
     },
     {
+     "t": "12:30",
+     "ko": "2026-12-10T12:30:00Z",
+     "lg": "sa.1",
+     "lgName": "Pro League",
+     "country": "Saudi Arabia",
+     "h": "Abha",
+     "a": "Al Riyadh",
+     "side": "h",
+     "pick": "Abha",
+     "c": 0.4487,
+     "p": {
+      "h": 0.4487,
+      "d": 0.2824,
+      "a": 0.2689
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5254,
+     "o25": 0.4948,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "21:00",
      "ko": "2026-12-10T21:00:00Z",
      "lg": "cl.cup",
@@ -9633,35 +8999,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:30",
-     "ko": "2026-12-10T12:30:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Abha",
-     "a": "Al Riyadh",
-     "side": "h",
-     "pick": "Abha",
-     "c": 0.4428,
-     "p": {
-      "h": 0.4428,
-      "d": 0.2832,
-      "a": 0.274
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.526,
-     "o25": 0.4949,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -9908,18 +9245,18 @@
      "a": "UPDF",
      "side": "d",
      "pick": "Draw",
-     "c": 0.3921,
+     "c": 0.3918,
      "p": {
-      "h": 0.2974,
-      "d": 0.3921,
-      "a": 0.3105
+      "h": 0.2975,
+      "d": 0.3918,
+      "a": 0.3107
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4274,
-     "o25": 0.3784,
+     "btts": 0.4276,
+     "o25": 0.3785,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -9966,18 +9303,18 @@
      "a": "Al Fayha",
      "side": "h",
      "pick": "Al Diriyah",
-     "c": 0.3835,
+     "c": 0.3837,
      "p": {
-      "h": 0.3835,
-      "d": 0.2888,
-      "a": 0.3277
+      "h": 0.3837,
+      "d": 0.2884,
+      "a": 0.3279
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5297,
-     "o25": 0.4946,
+     "btts": 0.5303,
+     "o25": 0.4953,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -10140,18 +9477,18 @@
      "a": "Al Khaleej",
      "side": "h",
      "pick": "Al Faisaly",
-     "c": 0.3708,
+     "c": 0.3709,
      "p": {
-      "h": 0.3708,
-      "d": 0.2624,
-      "a": 0.3668
+      "h": 0.3709,
+      "d": 0.262,
+      "a": 0.3671
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5683,
-     "o25": 0.5437,
+     "btts": 0.5688,
+     "o25": 0.5445,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -10227,18 +9564,18 @@
      "a": "Express",
      "side": "d",
      "pick": "Draw",
-     "c": 0.3618,
+     "c": 0.3613,
      "p": {
-      "h": 0.3014,
-      "d": 0.3618,
-      "a": 0.3368
+      "h": 0.3072,
+      "d": 0.3613,
+      "a": 0.3314
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4505,
-     "o25": 0.4017,
+     "btts": 0.4511,
+     "o25": 0.4022,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -10308,7 +9645,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 136,
+   "count": 140,
    "games": [
     {
      "t": "00:00",
@@ -10432,18 +9769,18 @@
      "a": "Al Jeel",
      "side": "h",
      "pick": "Al Ula",
-     "c": 0.885,
+     "c": 0.886,
      "p": {
-      "h": 0.885,
-      "d": 0.0854,
-      "a": 0.0296
+      "h": 0.886,
+      "d": 0.0847,
+      "a": 0.0293
      },
      "score": [
       3,
       0
      ],
-     "btts": 0.4843,
-     "o25": 0.6059,
+     "btts": 0.4846,
+     "o25": 0.6069,
      "hit": 0.8997,
      "hitN": 628,
      "celtic": false,
@@ -10477,18 +9814,18 @@
      "a": "Al Fateh",
      "side": "h",
      "pick": "Al Qadsiah",
-     "c": 0.8351,
+     "c": 0.8359,
      "p": {
-      "h": 0.8351,
-      "d": 0.1143,
-      "a": 0.0506
+      "h": 0.8359,
+      "d": 0.1137,
+      "a": 0.0504
      },
      "score": [
       3,
       0
      ],
-     "btts": 0.5099,
-     "o25": 0.5974,
+     "btts": 0.5103,
+     "o25": 0.5982,
      "hit": 0.8397,
      "hitN": 131,
      "celtic": false,
@@ -10590,35 +9927,6 @@
      "reserve": true
     },
     {
-     "t": "14:50",
-     "ko": "2026-12-11T14:50:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Al Kholood",
-     "a": "Al Hilal",
-     "side": "a",
-     "pick": "Al Hilal",
-     "c": 0.775,
-     "p": {
-      "h": 0.0894,
-      "d": 0.1356,
-      "a": 0.775
-     },
-     "score": [
-      1,
-      3
-     ],
-     "btts": 0.5668,
-     "o25": 0.6218,
-     "hit": 0.7298,
-     "hitN": 111,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "03:30",
      "ko": "2026-12-11T03:30Z",
      "lg": "nba",
@@ -10633,6 +9941,35 @@
      "hitN": 133,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "14:50",
+     "ko": "2026-12-11T14:50:00Z",
+     "lg": "sa.1",
+     "lgName": "Pro League",
+     "country": "Saudi Arabia",
+     "h": "Al Kholood",
+     "a": "Al Hilal",
+     "side": "a",
+     "pick": "Al Hilal",
+     "c": 0.7692,
+     "p": {
+      "h": 0.0919,
+      "d": 0.1389,
+      "a": 0.7692
+     },
+     "score": [
+      1,
+      3
+     ],
+     "btts": 0.5659,
+     "o25": 0.619,
+     "hit": 0.7298,
+     "hitN": 111,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
     },
     {
      "t": "01:00",
@@ -11613,18 +10950,18 @@
      "a": "Al Okhdood",
      "side": "h",
      "pick": "Al Anwar",
-     "c": 0.5563,
+     "c": 0.5571,
      "p": {
-      "h": 0.5563,
-      "d": 0.2382,
-      "a": 0.2056
+      "h": 0.5571,
+      "d": 0.2375,
+      "a": 0.2054
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5495,
-     "o25": 0.5419,
+     "btts": 0.5501,
+     "o25": 0.5429,
      "hit": 0.5868,
      "hitN": 4716,
      "celtic": true,
@@ -11769,7 +11106,7 @@
       1
      ],
      "btts": 0.5544,
-     "o25": 0.5617,
+     "o25": 0.5616,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -11845,18 +11182,18 @@
      "a": "Song Lam Nghe An",
      "side": "h",
      "pick": "Nam Dinh",
-     "c": 0.525,
+     "c": 0.5254,
      "p": {
-      "h": 0.525,
-      "d": 0.2667,
+      "h": 0.5254,
+      "d": 0.2662,
       "a": 0.2084
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5172,
-     "o25": 0.4976,
+     "btts": 0.5177,
+     "o25": 0.4982,
      "hit": 0.5376,
      "hitN": 6805,
      "celtic": false,
@@ -12237,6 +11574,35 @@
      "hit": 0.4634,
      "hitN": 259,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:10",
+     "ko": "2026-12-11T15:10:00Z",
+     "lg": "af.406",
+     "lgName": "Professional League",
+     "country": "Oman",
+     "h": "Bahla",
+     "a": "Fanja",
+     "side": "h",
+     "pick": "Bahla",
+     "c": 0.478,
+     "p": {
+      "h": 0.478,
+      "d": 0.2794,
+      "a": 0.2427
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5195,
+     "o25": 0.4919,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -12764,6 +12130,35 @@
      "unrated": false
     },
     {
+     "t": "13:55",
+     "ko": "2026-12-11T13:55:00Z",
+     "lg": "af.406",
+     "lgName": "Professional League",
+     "country": "Oman",
+     "h": "Oman Club",
+     "a": "Sohar",
+     "side": "h",
+     "pick": "Oman Club",
+     "c": 0.4313,
+     "p": {
+      "h": 0.4313,
+      "d": 0.3195,
+      "a": 0.2492
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4799,
+     "o25": 0.44,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "10:45",
      "ko": "2026-12-11T10:45:00Z",
      "lg": "au.1",
@@ -12967,6 +12362,35 @@
      "unrated": false
     },
     {
+     "t": "12:45",
+     "ko": "2026-12-11T12:45:00Z",
+     "lg": "af.406",
+     "lgName": "Professional League",
+     "country": "Oman",
+     "h": "Saham",
+     "a": "Al Nasr",
+     "side": "a",
+     "pick": "Al Nasr",
+     "c": 0.4198,
+     "p": {
+      "h": 0.264,
+      "d": 0.3162,
+      "a": 0.4198
+     },
+     "score": [
+      0,
+      1
+     ],
+     "btts": 0.4871,
+     "o25": 0.4468,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "16:00",
      "ko": "2026-12-11T16:00:00Z",
      "lg": "af.542",
@@ -13121,18 +12545,18 @@
      "a": "Bes\u00eblidhja Lezh\u00eb",
      "side": "h",
      "pick": "Besa Kavaj\u00eb",
-     "c": 0.4117,
+     "c": 0.4128,
      "p": {
-      "h": 0.4117,
-      "d": 0.2794,
-      "a": 0.3089
+      "h": 0.4128,
+      "d": 0.2838,
+      "a": 0.3034
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.539,
-     "o25": 0.5079,
+     "btts": 0.5324,
+     "o25": 0.4997,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -13576,35 +13000,6 @@
      "unrated": false
     },
     {
-     "t": "12:15",
-     "ko": "2026-12-11T12:15:00Z",
-     "lg": "af.340",
-     "lgName": "V.League 1",
-     "country": "Vietnam",
-     "h": "Viettel",
-     "a": "Ha Noi",
-     "side": "h",
-     "pick": "Viettel",
-     "c": 0.3829,
-     "p": {
-      "h": 0.3829,
-      "d": 0.272,
-      "a": 0.345
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5536,
-     "o25": 0.5248,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "17:30",
      "ko": "2026-12-11T17:30:00Z",
      "lg": "sa.1",
@@ -13614,18 +13009,18 @@
      "a": "Al Ahli",
      "side": "h",
      "pick": "Al Ittihad",
-     "c": 0.3823,
+     "c": 0.3826,
      "p": {
-      "h": 0.3823,
-      "d": 0.2451,
-      "a": 0.3726
+      "h": 0.3826,
+      "d": 0.2447,
+      "a": 0.3727
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5937,
-     "o25": 0.5771,
+     "btts": 0.5943,
+     "o25": 0.578,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -13643,18 +13038,76 @@
      "a": "Pogradeci",
      "side": "h",
      "pick": "Flamurtari",
-     "c": 0.3801,
+     "c": 0.3815,
      "p": {
-      "h": 0.3801,
-      "d": 0.282,
-      "a": 0.338
+      "h": 0.3815,
+      "d": 0.2801,
+      "a": 0.3384
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5396,
-     "o25": 0.5069,
+     "btts": 0.5422,
+     "o25": 0.5102,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "12:15",
+     "ko": "2026-12-11T12:15:00Z",
+     "lg": "af.340",
+     "lgName": "V.League 1",
+     "country": "Vietnam",
+     "h": "Viettel",
+     "a": "Ha Noi",
+     "side": "h",
+     "pick": "Viettel",
+     "c": 0.3808,
+     "p": {
+      "h": 0.3808,
+      "d": 0.2728,
+      "a": 0.3465
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5527,
+     "o25": 0.5236,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-11T20:00:00Z",
+     "lg": "es.1",
+     "lgName": "La Liga",
+     "country": "Spain",
+     "h": "Elche",
+     "a": "Sevilla",
+     "side": "h",
+     "pick": "Elche",
+     "c": 0.3778,
+     "p": {
+      "h": 0.3778,
+      "d": 0.2791,
+      "a": 0.3431
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5438,
+     "o25": 0.5122,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -13730,18 +13183,18 @@
      "a": "Al Orubah",
      "side": "a",
      "pick": "Al Orubah",
-     "c": 0.3728,
+     "c": 0.3691,
      "p": {
-      "h": 0.3425,
-      "d": 0.2847,
-      "a": 0.3728
+      "h": 0.3458,
+      "d": 0.2852,
+      "a": 0.3691
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5363,
-     "o25": 0.5025,
+     "btts": 0.5359,
+     "o25": 0.5019,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -13759,18 +13212,18 @@
      "a": "Kitara",
      "side": "d",
      "pick": "Draw",
-     "c": 0.3677,
+     "c": 0.368,
      "p": {
-      "h": 0.3453,
-      "d": 0.3677,
-      "a": 0.287
+      "h": 0.3489,
+      "d": 0.368,
+      "a": 0.2831
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4448,
-     "o25": 0.3961,
+     "btts": 0.4442,
+     "o25": 0.3957,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -13985,7 +13438,7 @@
   },
   {
    "date": "2026-12-12",
-   "count": 524,
+   "count": 530,
    "games": [
     {
      "t": "19:00",
@@ -14244,6 +13697,35 @@
      "reserve": false
     },
     {
+     "t": "12:00",
+     "ko": "2026-12-12T12:00:00Z",
+     "lg": "af.371",
+     "lgName": "First League",
+     "country": "Macedonia",
+     "h": "Struga",
+     "a": "Bashkimi Kumanovo",
+     "side": "h",
+     "pick": "Struga",
+     "c": 0.9169,
+     "p": {
+      "h": 0.9169,
+      "d": 0.0606,
+      "a": 0.0225
+     },
+     "score": [
+      3,
+      0
+     ],
+     "btts": 0.5074,
+     "o25": 0.6442,
+     "hit": 0.8997,
+     "hitN": 628,
+     "celtic": false,
+     "list": true,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "20:00",
      "ko": "2026-12-12T20:00Z",
      "lg": "rugby",
@@ -14274,35 +13756,6 @@
      "hitN": 1395,
      "list": true,
      "reserve": false
-    },
-    {
-     "t": "12:00",
-     "ko": "2026-12-12T12:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Struga",
-     "a": "Bashkimi Kumanovo",
-     "side": "h",
-     "pick": "Struga",
-     "c": 0.9156,
-     "p": {
-      "h": 0.9156,
-      "d": 0.0615,
-      "a": 0.0229
-     },
-     "score": [
-      3,
-      0
-     ],
-     "btts": 0.5066,
-     "o25": 0.6428,
-     "hit": 0.8997,
-     "hitN": 628,
-     "celtic": false,
-     "list": true,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "22:00",
@@ -14821,6 +14274,35 @@
      "reserve": true
     },
     {
+     "t": "17:30",
+     "ko": "2026-12-12T17:30:00Z",
+     "lg": "es.1",
+     "lgName": "La Liga",
+     "country": "Spain",
+     "h": "M\u00e1laga",
+     "a": "FC Barcelona",
+     "side": "a",
+     "pick": "FC Barcelona",
+     "c": 0.7909,
+     "p": {
+      "h": 0.0742,
+      "d": 0.1349,
+      "a": 0.7909
+     },
+     "score": [
+      0,
+      2
+     ],
+     "btts": 0.5363,
+     "o25": 0.6004,
+     "hit": 0.7298,
+     "hitN": 111,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-12T13:00Z",
      "lg": "rugby",
@@ -14959,35 +14441,6 @@
      "reserve": true
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Polessya",
-     "a": "Chornomorets",
-     "side": "h",
-     "pick": "Polessya",
-     "c": 0.7702,
-     "p": {
-      "h": 0.7702,
-      "d": 0.1613,
-      "a": 0.0685
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.484,
-     "o25": 0.5408,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "22:00",
      "ko": "2026-12-12T22:00Z",
      "lg": "nba",
@@ -15004,6 +14457,35 @@
      "reserve": true
     },
     {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Kudrivka",
+     "a": "Shakhtar Donetsk",
+     "side": "a",
+     "pick": "Shakhtar Donetsk",
+     "c": 0.7674,
+     "p": {
+      "h": 0.0755,
+      "d": 0.1571,
+      "a": 0.7674
+     },
+     "score": [
+      0,
+      2
+     ],
+     "btts": 0.5043,
+     "o25": 0.5598,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "17:30",
      "ko": "2026-12-12T17:30Z",
      "lg": "ncaab",
@@ -15018,6 +14500,35 @@
      "hitN": 585,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Polessya",
+     "a": "Chornomorets",
+     "side": "h",
+     "pick": "Polessya",
+     "c": 0.7661,
+     "p": {
+      "h": 0.7661,
+      "d": 0.1645,
+      "a": 0.0695
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.482,
+     "o25": 0.537,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "22:30",
@@ -15045,18 +14556,18 @@
      "a": "Bitlis \u00d6zg\u00fczelderespor",
      "side": "a",
      "pick": "Bitlis \u00d6zg\u00fczelderespor",
-     "c": 0.7627,
+     "c": 0.7608,
      "p": {
-      "h": 0.0791,
-      "d": 0.1582,
-      "a": 0.7627
+      "h": 0.0797,
+      "d": 0.1595,
+      "a": 0.7608
      },
      "score": [
       0,
       2
      ],
-     "btts": 0.5099,
-     "o25": 0.5633,
+     "btts": 0.5092,
+     "o25": 0.5618,
      "hit": 0.7832,
      "hitN": 964,
      "celtic": true,
@@ -15079,35 +14590,6 @@
      "hitN": 585,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Kudrivka",
-     "a": "Shakhtar Donetsk",
-     "side": "a",
-     "pick": "Shakhtar Donetsk",
-     "c": 0.7532,
-     "p": {
-      "h": 0.0838,
-      "d": 0.163,
-      "a": 0.7532
-     },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5122,
-     "o25": 0.5616,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "14:00",
@@ -15377,6 +14859,35 @@
      "unrated": false
     },
     {
+     "t": "11:00",
+     "ko": "2026-12-12T11:00:00Z",
+     "lg": "af.371",
+     "lgName": "First League",
+     "country": "Macedonia",
+     "h": "Vardar Skopje",
+     "a": "Skopje",
+     "side": "h",
+     "pick": "Vardar Skopje",
+     "c": 0.7244,
+     "p": {
+      "h": 0.7244,
+      "d": 0.1798,
+      "a": 0.0957
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.51,
+     "o25": 0.5478,
+     "hit": 0.7405,
+     "hitN": 1426,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
      "t": "10:00",
      "ko": "2026-12-12T10:00:00Z",
      "lg": "af.205",
@@ -15553,52 +15064,23 @@
      "a": "Kryvbas KR",
      "side": "h",
      "pick": "Karpaty",
-     "c": 0.7072,
+     "c": 0.7029,
      "p": {
-      "h": 0.7072,
-      "d": 0.1899,
-      "a": 0.1029
+      "h": 0.7029,
+      "d": 0.193,
+      "a": 0.1042
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.508,
-     "o25": 0.5392,
+     "btts": 0.5061,
+     "o25": 0.5356,
      "hit": null,
      "hitN": null,
      "celtic": false,
      "list": false,
      "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-12T11:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Vardar Skopje",
-     "a": "Skopje",
-     "side": "h",
-     "pick": "Vardar Skopje",
-     "c": 0.7042,
-     "p": {
-      "h": 0.7042,
-      "d": 0.19,
-      "a": 0.1058
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5122,
-     "o25": 0.5425,
-     "hit": 0.7405,
-     "hitN": 1426,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
      "unrated": false
     },
     {
@@ -15677,6 +15159,35 @@
      "hitN": 622,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "11:00",
+     "ko": "2026-12-12T11:00:00Z",
+     "lg": "af.371",
+     "lgName": "First League",
+     "country": "Macedonia",
+     "h": "Shkendija",
+     "a": "Shk\u00ebndija Hara\u00e7in\u00eb",
+     "side": "h",
+     "pick": "Shkendija",
+     "c": 0.698,
+     "p": {
+      "h": 0.698,
+      "d": 0.2022,
+      "a": 0.0998
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.4891,
+     "o25": 0.5158,
+     "hit": 0.6793,
+     "hitN": 2254,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
     },
     {
      "t": "19:00",
@@ -15930,35 +15441,6 @@
      "celtic": false,
      "list": false,
      "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-12T11:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Shkendija",
-     "a": "Shk\u00ebndija Hara\u00e7in\u00eb",
-     "side": "h",
-     "pick": "Shkendija",
-     "c": 0.6778,
-     "p": {
-      "h": 0.6778,
-      "d": 0.212,
-      "a": 0.1102
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.492,
-     "o25": 0.5116,
-     "hit": 0.6793,
-     "hitN": 2254,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
      "unrated": false
     },
     {
@@ -16416,6 +15898,35 @@
      "unrated": false
     },
     {
+     "t": "17:30",
+     "ko": "2026-12-12T17:30:00Z",
+     "lg": "sa.1",
+     "lgName": "Pro League",
+     "country": "Saudi Arabia",
+     "h": "Al Nassr",
+     "a": "Al Shabab",
+     "side": "h",
+     "pick": "Al Nassr",
+     "c": 0.6422,
+     "p": {
+      "h": 0.6422,
+      "d": 0.2028,
+      "a": 0.155
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5546,
+     "o25": 0.5686,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
      "t": "20:00",
      "ko": "2026-12-12T20:00Z",
      "lg": "ncaab",
@@ -16430,35 +15941,6 @@
      "hitN": 659,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "17:30",
-     "ko": "2026-12-12T17:30:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Al Nassr",
-     "a": "Al Shabab",
-     "side": "h",
-     "pick": "Al Nassr",
-     "c": 0.6417,
-     "p": {
-      "h": 0.6417,
-      "d": 0.2033,
-      "a": 0.155
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.554,
-     "o25": 0.5678,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
     },
     {
      "t": "15:00",
@@ -16683,6 +16165,35 @@
      "celtic": false,
      "list": false,
      "reserve": true,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-12T20:00:00Z",
+     "lg": "es.1",
+     "lgName": "La Liga",
+     "country": "Spain",
+     "h": "Real Betis Balompi\u00e9",
+     "a": "Real Racing Club de Santander",
+     "side": "h",
+     "pick": "Real Betis Balompi\u00e9",
+     "c": 0.6283,
+     "p": {
+      "h": 0.6283,
+      "d": 0.1986,
+      "a": 0.1731
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5774,
+     "o25": 0.5904,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
      "unrated": false
     },
     {
@@ -17282,35 +16793,6 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Veres Rivne",
-     "a": "FC Kharkiv",
-     "side": "a",
-     "pick": "FC Kharkiv",
-     "c": 0.5947,
-     "p": {
-      "h": 0.1514,
-      "d": 0.2539,
-      "a": 0.5947
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.4909,
-     "o25": 0.4845,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "16:30",
      "ko": "2026-12-12T16:30:00Z",
      "lg": "af.138",
@@ -17891,6 +17373,35 @@
      "unrated": false
     },
     {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Veres Rivne",
+     "a": "FC Kharkiv",
+     "side": "a",
+     "pick": "FC Kharkiv",
+     "c": 0.572,
+     "p": {
+      "h": 0.1713,
+      "d": 0.2567,
+      "a": 0.572
+     },
+     "score": [
+      0,
+      1
+     ],
+     "btts": 0.5039,
+     "o25": 0.493,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
      "lg": "en.6n",
@@ -17912,6 +17423,35 @@
      ],
      "btts": 0.551,
      "o25": 0.5464,
+     "hit": 0.5352,
+     "hitN": 99,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:15",
+     "ko": "2026-12-12T15:15:00Z",
+     "lg": "es.1",
+     "lgName": "La Liga",
+     "country": "Spain",
+     "h": "Villarreal",
+     "a": "Rayo Vallecano de Madrid",
+     "side": "h",
+     "pick": "Villarreal",
+     "c": 0.5682,
+     "p": {
+      "h": 0.5682,
+      "d": 0.2447,
+      "a": 0.1871
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.529,
+     "o25": 0.5207,
      "hit": 0.5352,
      "hitN": 99,
      "celtic": false,
@@ -18616,6 +18156,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2026-12-12T15:00:00Z",
+     "lg": "sco.1",
+     "lgName": "Premiership",
+     "country": "Scotland",
+     "h": "Saint Johnstone",
+     "a": "Rangers",
+     "side": "a",
+     "pick": "Rangers",
+     "c": 0.5499,
+     "p": {
+      "h": 0.2064,
+      "d": 0.2437,
+      "a": 0.5499
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5431,
+     "o25": 0.5331,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-12T13:00:00Z",
      "lg": "af.87",
@@ -18877,6 +18446,35 @@
      "unrated": false
     },
     {
+     "t": "12:40",
+     "ko": "2026-12-12T12:40:00Z",
+     "lg": "sa.1",
+     "lgName": "Pro League",
+     "country": "Saudi Arabia",
+     "h": "Neom",
+     "a": "Al Taawoun",
+     "side": "h",
+     "pick": "Neom",
+     "c": 0.5394,
+     "p": {
+      "h": 0.5394,
+      "d": 0.2726,
+      "a": 0.188
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4986,
+     "o25": 0.4795,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
      "lg": "en.7sc",
@@ -18901,35 +18499,6 @@
      "hit": 0.4811,
      "hitN": 266,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:40",
-     "ko": "2026-12-12T12:40:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Neom",
-     "a": "Al Taawoun",
-     "side": "h",
-     "pick": "Neom",
-     "c": 0.5386,
-     "p": {
-      "h": 0.5386,
-      "d": 0.2732,
-      "a": 0.1882
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4982,
-     "o25": 0.4788,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -19428,35 +18997,6 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "LNZ Cherkasy",
-     "a": "Bukovyna",
-     "side": "h",
-     "pick": "LNZ Cherkasy",
-     "c": 0.519,
-     "p": {
-      "h": 0.519,
-      "d": 0.282,
-      "a": 0.199
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4956,
-     "o25": 0.4717,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:30",
      "ko": "2026-12-12T15:30:00Z",
      "lg": "af.456",
@@ -19568,6 +19108,35 @@
      "hit": 0.4896,
      "hitN": 194,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "LNZ Cherkasy",
+     "a": "Bukovyna",
+     "side": "h",
+     "pick": "LNZ Cherkasy",
+     "c": 0.5163,
+     "p": {
+      "h": 0.5163,
+      "d": 0.2845,
+      "a": 0.1992
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4932,
+     "o25": 0.4685,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -20095,6 +19664,35 @@
      "unrated": false
     },
     {
+     "t": "12:30",
+     "ko": "2026-12-12T12:30:00Z",
+     "lg": "af.311",
+     "lgName": "1st Division",
+     "country": "Albania",
+     "h": "Kastrioti Kruj\u00eb",
+     "a": "Sopoti Librazhd",
+     "side": "h",
+     "pick": "Kastrioti Kruj\u00eb",
+     "c": 0.5028,
+     "p": {
+      "h": 0.5028,
+      "d": 0.2441,
+      "a": 0.2531
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5674,
+     "o25": 0.5538,
+     "hit": 0.5376,
+     "hitN": 6805,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
      "lg": "en.7n",
@@ -20269,30 +19867,30 @@
      "unrated": false
     },
     {
-     "t": "12:30",
-     "ko": "2026-12-12T12:30:00Z",
-     "lg": "af.311",
-     "lgName": "1st Division",
-     "country": "Albania",
-     "h": "Kastrioti Kruj\u00eb",
-     "a": "Sopoti Librazhd",
-     "side": "h",
-     "pick": "Kastrioti Kruj\u00eb",
-     "c": 0.5004,
+     "t": "19:00",
+     "ko": "2026-12-12T19:00:00Z",
+     "lg": "bo.1",
+     "lgName": "Divisi\u00f3n Profesional",
+     "country": "Bolivia",
+     "h": "ABB",
+     "a": "Nacional Potos\u00ed",
+     "side": "a",
+     "pick": "Nacional Potos\u00ed",
+     "c": 0.5005,
      "p": {
-      "h": 0.5004,
-      "d": 0.2463,
-      "a": 0.2533
+      "h": 0.2582,
+      "d": 0.2413,
+      "a": 0.5005
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5647,
-     "o25": 0.5501,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": false,
+     "btts": 0.5733,
+     "o25": 0.5607,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -20764,35 +20362,6 @@
     {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
-     "lg": "sco.1",
-     "lgName": "Premiership",
-     "country": "Scotland",
-     "h": "Saint Johnstone",
-     "a": "Rangers",
-     "side": "a",
-     "pick": "Rangers",
-     "c": 0.4915,
-     "p": {
-      "h": 0.2514,
-      "d": 0.2571,
-      "a": 0.4915
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5499,
-     "o25": 0.5305,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-12T15:00:00Z",
      "lg": "afc.47",
      "lgName": "FA Trophy",
      "country": "England",
@@ -20843,6 +20412,35 @@
      "o25": 0.5765,
      "hit": 0.4634,
      "hitN": 259,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "12:35",
+     "ko": "2026-12-12T12:35:00Z",
+     "lg": "af.406",
+     "lgName": "Professional League",
+     "country": "Oman",
+     "h": "Sur",
+     "a": "Ibri",
+     "side": "h",
+     "pick": "Sur",
+     "c": 0.4886,
+     "p": {
+      "h": 0.4886,
+      "d": 0.238,
+      "a": 0.2733
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5837,
+     "o25": 0.5719,
+     "hit": 0.4867,
+     "hitN": 9010,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -21748,35 +21346,6 @@
      "unrated": false
     },
     {
-     "t": "19:00",
-     "ko": "2026-12-12T19:00:00Z",
-     "lg": "bo.1",
-     "lgName": "Divisi\u00f3n Profesional",
-     "country": "Bolivia",
-     "h": "ABB",
-     "a": "Nacional Potos\u00ed",
-     "side": "a",
-     "pick": "Nacional Potos\u00ed",
-     "c": 0.4679,
-     "p": {
-      "h": 0.2797,
-      "d": 0.2524,
-      "a": 0.4679
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5666,
-     "o25": 0.5481,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
      "lg": "be.1",
@@ -22009,35 +21578,6 @@
      "unrated": false
     },
     {
-     "t": "12:30",
-     "ko": "2026-12-12T12:30:00Z",
-     "lg": "af.311",
-     "lgName": "1st Division",
-     "country": "Albania",
-     "h": "Bylis",
-     "a": "Iliria Fush\u00eb-Kruj\u00eb",
-     "side": "h",
-     "pick": "Bylis",
-     "c": 0.4614,
-     "p": {
-      "h": 0.4614,
-      "d": 0.2992,
-      "a": 0.2394
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4967,
-     "o25": 0.4628,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "14:00",
      "ko": "2026-12-12T14:00:00Z",
      "lg": "in.1",
@@ -22183,6 +21723,35 @@
      "unrated": false
     },
     {
+     "t": "14:25",
+     "ko": "2026-12-12T14:25:00Z",
+     "lg": "sa.1",
+     "lgName": "Pro League",
+     "country": "Saudi Arabia",
+     "h": "Al Ettifaq",
+     "a": "Al Hazem",
+     "side": "h",
+     "pick": "Al Ettifaq",
+     "c": 0.458,
+     "p": {
+      "h": 0.458,
+      "d": 0.2604,
+      "a": 0.2816
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5568,
+     "o25": 0.5346,
+     "hit": 0.4634,
+     "hitN": 259,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-12T13:00:00Z",
      "lg": "af.400",
@@ -22206,35 +21775,6 @@
      "o25": 0.3451,
      "hit": 0.4867,
      "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "14:25",
-     "ko": "2026-12-12T14:25:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Al Ettifaq",
-     "a": "Al Hazem",
-     "side": "h",
-     "pick": "Al Ettifaq",
-     "c": 0.4577,
-     "p": {
-      "h": 0.4577,
-      "d": 0.2608,
-      "a": 0.2815
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5562,
-     "o25": 0.5338,
-     "hit": 0.4634,
-     "hitN": 259,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -22415,6 +21955,35 @@
      "unrated": false
     },
     {
+     "t": "12:30",
+     "ko": "2026-12-12T12:30:00Z",
+     "lg": "af.311",
+     "lgName": "1st Division",
+     "country": "Albania",
+     "h": "Bylis",
+     "a": "Iliria Fush\u00eb-Kruj\u00eb",
+     "side": "h",
+     "pick": "Bylis",
+     "c": 0.4539,
+     "p": {
+      "h": 0.4539,
+      "d": 0.3057,
+      "a": 0.2404
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4905,
+     "o25": 0.4548,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "18:00",
      "ko": "2026-12-12T17:00:00Z",
      "lg": "cze.1",
@@ -22482,18 +22051,18 @@
      "a": "Da Nang",
      "side": "h",
      "pick": "H\u1ed3ng L\u0129nh H\u00e0 T\u0129nh",
-     "c": 0.4524,
+     "c": 0.4521,
      "p": {
-      "h": 0.4524,
-      "d": 0.285,
-      "a": 0.2626
+      "h": 0.4521,
+      "d": 0.2868,
+      "a": 0.2611
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5203,
-     "o25": 0.4892,
+     "btts": 0.5178,
+     "o25": 0.4861,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -22583,6 +22152,35 @@
      "o25": 0.4405,
      "hit": 0.4867,
      "hitN": 9010,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Livyi Bereh",
+     "a": "Dynamo Kyiv",
+     "side": "a",
+     "pick": "Dynamo Kyiv",
+     "c": 0.45,
+     "p": {
+      "h": 0.2629,
+      "d": 0.2871,
+      "a": 0.45
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5181,
+     "o25": 0.4862,
+     "hit": null,
+     "hitN": null,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -23439,18 +23037,18 @@
      "a": "B\u1eafc Ninh",
      "side": "h",
      "pick": "Hai Phong",
-     "c": 0.438,
+     "c": 0.4382,
      "p": {
-      "h": 0.438,
-      "d": 0.2731,
-      "a": 0.2889
+      "h": 0.4382,
+      "d": 0.2727,
+      "a": 0.2891
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5426,
-     "o25": 0.5146,
+     "btts": 0.5431,
+     "o25": 0.5153,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -23570,35 +23168,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Livyi Bereh",
-     "a": "Dynamo Kyiv",
-     "side": "a",
-     "pick": "Dynamo Kyiv",
-     "c": 0.4355,
-     "p": {
-      "h": 0.2678,
-      "d": 0.2967,
-      "a": 0.4355
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5087,
-     "o25": 0.4733,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -23865,35 +23434,6 @@
      "unrated": false
     },
     {
-     "t": "10:00",
-     "ko": "2026-12-12T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "A\u011fr\u0131 1970",
-     "a": "Maz\u0131da\u011f\u0131 Fosfatspor",
-     "side": "a",
-     "pick": "Maz\u0131da\u011f\u0131 Fosfatspor",
-     "c": 0.4326,
-     "p": {
-      "h": 0.2256,
-      "d": 0.3418,
-      "a": 0.4326
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4537,
-     "o25": 0.4124,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "16:00",
      "ko": "2026-12-12T16:00:00Z",
      "lg": "af.387",
@@ -24126,6 +23666,35 @@
      "unrated": false
     },
     {
+     "t": "10:00",
+     "ko": "2026-12-12T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "A\u011fr\u0131 1970",
+     "a": "Maz\u0131da\u011f\u0131 Fosfatspor",
+     "side": "a",
+     "pick": "Maz\u0131da\u011f\u0131 Fosfatspor",
+     "c": 0.4296,
+     "p": {
+      "h": 0.2267,
+      "d": 0.3437,
+      "a": 0.4296
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4525,
+     "o25": 0.4109,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "06:00",
      "ko": "2026-12-12T06:00:00Z",
      "lg": "af.100",
@@ -24324,6 +23893,35 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-12T20:00:00Z",
+     "lg": "ar.1",
+     "lgName": "Liga Profesional",
+     "country": "Argentina",
+     "h": "Rosario Central",
+     "a": "River Plate",
+     "side": "h",
+     "pick": "Rosario Central",
+     "c": 0.4261,
+     "p": {
+      "h": 0.4261,
+      "d": 0.3051,
+      "a": 0.2687
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.4998,
+     "o25": 0.4619,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -25083,35 +24681,6 @@
      "unrated": false
     },
     {
-     "t": "12:30",
-     "ko": "2026-12-12T12:30:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Adanaspor",
-     "a": "Karaman FK",
-     "side": "h",
-     "pick": "Adanaspor",
-     "c": 0.4135,
-     "p": {
-      "h": 0.4135,
-      "d": 0.285,
-      "a": 0.3015
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5306,
-     "o25": 0.4975,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "05:00",
      "ko": "2026-12-12T05:00:00Z",
      "lg": "af.99",
@@ -25162,6 +24731,35 @@
      ],
      "btts": 0.5421,
      "o25": 0.5118,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "12:30",
+     "ko": "2026-12-12T12:30:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "Adanaspor",
+     "a": "Karaman FK",
+     "side": "h",
+     "pick": "Adanaspor",
+     "c": 0.4121,
+     "p": {
+      "h": 0.4121,
+      "d": 0.2866,
+      "a": 0.3013
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5286,
+     "o25": 0.4949,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -25510,35 +25108,6 @@
      ],
      "btts": 0.5148,
      "o25": 0.4776,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-12T16:00:00Z",
-     "lg": "ukr.1",
-     "lgName": "Premier League",
-     "country": "Ukraine",
-     "h": "Kolos Kovalivka",
-     "a": "Zorya Luhansk",
-     "side": "h",
-     "pick": "Kolos Kovalivka",
-     "c": 0.4036,
-     "p": {
-      "h": 0.4036,
-      "d": 0.2916,
-      "a": 0.3047
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5231,
-     "o25": 0.4875,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -26707,6 +26276,35 @@
      "unrated": false
     },
     {
+     "t": "11:00",
+     "ko": "2026-12-12T11:00:00Z",
+     "lg": "af.340",
+     "lgName": "V.League 1",
+     "country": "Vietnam",
+     "h": "B\u00ecnh Ph\u01b0\u1edbc",
+     "a": "Phu Dong",
+     "side": "a",
+     "pick": "Phu Dong",
+     "c": 0.3809,
+     "p": {
+      "h": 0.3366,
+      "d": 0.2825,
+      "a": 0.3809
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5388,
+     "o25": 0.5059,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": null,
      "ko": null,
      "lg": "fr.1",
@@ -26757,35 +26355,6 @@
      ],
      "btts": 0.5634,
      "o25": 0.5375,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "11:00",
-     "ko": "2026-12-12T11:00:00Z",
-     "lg": "af.340",
-     "lgName": "V.League 1",
-     "country": "Vietnam",
-     "h": "B\u00ecnh Ph\u01b0\u1edbc",
-     "a": "Phu Dong",
-     "side": "a",
-     "pick": "Phu Dong",
-     "c": 0.3803,
-     "p": {
-      "h": 0.3368,
-      "d": 0.2829,
-      "a": 0.3803
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5383,
-     "o25": 0.5052,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -27258,6 +26827,35 @@
      "unrated": false
     },
     {
+     "t": "16:00",
+     "ko": "2026-12-12T16:00:00Z",
+     "lg": "ukr.1",
+     "lgName": "Premier League",
+     "country": "Ukraine",
+     "h": "Kolos Kovalivka",
+     "a": "Zorya Luhansk",
+     "side": "h",
+     "pick": "Kolos Kovalivka",
+     "c": 0.3732,
+     "p": {
+      "h": 0.3732,
+      "d": 0.2935,
+      "a": 0.3333
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5243,
+     "o25": 0.4875,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-12T15:00:00Z",
      "lg": "en.1",
@@ -27456,6 +27054,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-12T13:00:00Z",
+     "lg": "es.1",
+     "lgName": "La Liga",
+     "country": "Spain",
+     "h": "Levante",
+     "a": "Deportivo Alav\u00e9s",
+     "side": "h",
+     "pick": "Levante",
+     "c": 0.3697,
+     "p": {
+      "h": 0.3697,
+      "d": 0.2824,
+      "a": 0.3479
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5397,
+     "o25": 0.5068,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -27673,18 +27300,18 @@
      "a": "Epitsentr Dunayivtsi",
      "side": "a",
      "pick": "Epitsentr Dunayivtsi",
-     "c": 0.3615,
+     "c": 0.3601,
      "p": {
-      "h": 0.3302,
-      "d": 0.3084,
-      "a": 0.3615
+      "h": 0.3294,
+      "d": 0.3104,
+      "a": 0.3601
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5059,
-     "o25": 0.4647,
+     "btts": 0.5035,
+     "o25": 0.4617,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -27751,6 +27378,35 @@
      "unrated": false
     },
     {
+     "t": "12:30",
+     "ko": "2026-12-12T12:30:00Z",
+     "lg": "af.311",
+     "lgName": "1st Division",
+     "country": "Albania",
+     "h": "Burreli",
+     "a": "Oriku",
+     "side": "h",
+     "pick": "Burreli",
+     "c": 0.3589,
+     "p": {
+      "h": 0.3589,
+      "d": 0.3559,
+      "a": 0.2852
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4542,
+     "o25": 0.4063,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "04:45",
      "ko": "2026-12-12T04:45:00Z",
      "lg": "af.99",
@@ -27775,35 +27431,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:30",
-     "ko": "2026-12-12T12:30:00Z",
-     "lg": "af.311",
-     "lgName": "1st Division",
-     "country": "Albania",
-     "h": "Burreli",
-     "a": "Oriku",
-     "side": "d",
-     "pick": "Draw",
-     "c": 0.3581,
-     "p": {
-      "h": 0.3571,
-      "d": 0.3581,
-      "a": 0.2848
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4523,
-     "o25": 0.4043,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -28079,18 +27706,18 @@
      "a": "FK Kukesi",
      "side": "a",
      "pick": "FK Kukesi",
-     "c": 0.3449,
+     "c": 0.3466,
      "p": {
-      "h": 0.3283,
-      "d": 0.3268,
-      "a": 0.3449
+      "h": 0.3287,
+      "d": 0.3247,
+      "a": 0.3466
      },
      "score": [
-      0,
-      0
+      1,
+      1
      ],
-     "btts": 0.485,
-     "o25": 0.4397,
+     "btts": 0.4873,
+     "o25": 0.4424,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -28160,7 +27787,7 @@
   },
   {
    "date": "2026-12-13",
-   "count": 573,
+   "count": 568,
    "games": [
     {
      "t": "23:00",
@@ -28766,6 +28393,35 @@
      "unrated": false
     },
     {
+     "t": "11:00",
+     "ko": "2026-12-13T11:00:00Z",
+     "lg": "af.371",
+     "lgName": "First League",
+     "country": "Macedonia",
+     "h": "Sileks",
+     "a": "Aresimi",
+     "side": "h",
+     "pick": "Sileks",
+     "c": 0.7984,
+     "p": {
+      "h": 0.7984,
+      "d": 0.1357,
+      "a": 0.0659
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5152,
+     "o25": 0.5842,
+     "hit": 0.7832,
+     "hitN": 964,
+     "celtic": false,
+     "list": true,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "16:00",
      "ko": "2026-12-13T16:00:00Z",
      "lg": "nor.1",
@@ -28792,35 +28448,6 @@
      "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "M\u00e1laga",
-     "a": "FC Barcelona",
-     "side": "a",
-     "pick": "FC Barcelona",
-     "c": 0.7909,
-     "p": {
-      "h": 0.0742,
-      "d": 0.1349,
-      "a": 0.7909
-     },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5363,
-     "o25": 0.6004,
-     "hit": 0.7298,
-     "hitN": 111,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
      "unrated": false
     },
     {
@@ -28943,35 +28570,6 @@
      "unrated": false
     },
     {
-     "t": "11:00",
-     "ko": "2026-12-13T11:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Sileks",
-     "a": "Aresimi",
-     "side": "h",
-     "pick": "Sileks",
-     "c": 0.7801,
-     "p": {
-      "h": 0.7801,
-      "d": 0.1458,
-      "a": 0.0741
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5181,
-     "o25": 0.5788,
-     "hit": 0.7832,
-     "hitN": 964,
-     "celtic": false,
-     "list": true,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "16:00",
      "ko": "2026-12-13T16:00:00Z",
      "lg": "af.454",
@@ -29030,6 +28628,35 @@
      "unrated": false
     },
     {
+     "t": "12:15",
+     "ko": "2026-12-13T12:15:00Z",
+     "lg": "af.340",
+     "lgName": "V.League 1",
+     "country": "Vietnam",
+     "h": "C\u00f4ng An Nh\u00e2n D\u00e2n",
+     "a": "Hoang Anh Gia Lai",
+     "side": "h",
+     "pick": "C\u00f4ng An Nh\u00e2n D\u00e2n",
+     "c": 0.773,
+     "p": {
+      "h": 0.773,
+      "d": 0.1524,
+      "a": 0.0746
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5092,
+     "o25": 0.567,
+     "hit": 0.7832,
+     "hitN": 964,
+     "celtic": false,
+     "list": true,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "18:00",
      "ko": "2026-12-13T18:00Z",
      "lg": "ncaab",
@@ -29044,35 +28671,6 @@
      "hitN": 585,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "12:15",
-     "ko": "2026-12-13T12:15:00Z",
-     "lg": "af.340",
-     "lgName": "V.League 1",
-     "country": "Vietnam",
-     "h": "C\u00f4ng An Nh\u00e2n D\u00e2n",
-     "a": "Hoang Anh Gia Lai",
-     "side": "h",
-     "pick": "C\u00f4ng An Nh\u00e2n D\u00e2n",
-     "c": 0.7723,
-     "p": {
-      "h": 0.7723,
-      "d": 0.1529,
-      "a": 0.0748
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5088,
-     "o25": 0.5663,
-     "hit": 0.7832,
-     "hitN": 964,
-     "celtic": false,
-     "list": true,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "20:30",
@@ -29104,8 +28702,8 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
+     "t": "20:00",
+     "ko": "2026-12-13T20:00:00Z",
      "lg": "es.1",
      "lgName": "La Liga",
      "country": "Spain",
@@ -30014,6 +29612,35 @@
      "reserve": true
     },
     {
+     "t": "16:00",
+     "ko": "2026-12-13T16:00:00Z",
+     "lg": "af.879",
+     "lgName": "Segunda Divisi\u00f3n RFEF - Group 5",
+     "country": "Spain",
+     "h": "Guadalajara",
+     "a": "Real \u00c1vila",
+     "side": "h",
+     "pick": "Guadalajara",
+     "c": 0.6821,
+     "p": {
+      "h": 0.6821,
+      "d": 0.1909,
+      "a": 0.127
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5396,
+     "o25": 0.564,
+     "hit": 0.6793,
+     "hitN": 2254,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "21:30",
      "ko": "2026-12-13T21:30Z",
      "lg": "ncaab",
@@ -30028,35 +29655,6 @@
      "hitN": 622,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "af.879",
-     "lgName": "Segunda Divisi\u00f3n RFEF - Group 5",
-     "country": "Spain",
-     "h": "Guadalajara",
-     "a": "Real \u00c1vila",
-     "side": "h",
-     "pick": "Guadalajara",
-     "c": 0.6774,
-     "p": {
-      "h": 0.6774,
-      "d": 0.1934,
-      "a": 0.1292
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5388,
-     "o25": 0.5618,
-     "hit": 0.6793,
-     "hitN": 2254,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "13:00",
@@ -30371,8 +29969,8 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
+     "t": "13:00",
+     "ko": "2026-12-13T13:00:00Z",
      "lg": "es.1",
      "lgName": "La Liga",
      "country": "Spain",
@@ -30903,35 +30501,6 @@
      "hit": 0.646,
      "hitN": 3240,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "Real Betis Balompi\u00e9",
-     "a": "Real Racing Club de Santander",
-     "side": "h",
-     "pick": "Real Betis Balompi\u00e9",
-     "c": 0.6283,
-     "p": {
-      "h": 0.6283,
-      "d": 0.1986,
-      "a": 0.1731
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5774,
-     "o25": 0.5904,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -32242,6 +31811,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Sar\u0131yer",
+     "a": "Bursaspor",
+     "side": "a",
+     "pick": "Bursaspor",
+     "c": 0.5694,
+     "p": {
+      "h": 0.1844,
+      "d": 0.2462,
+      "a": 0.5694
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5252,
+     "o25": 0.5165,
+     "hit": 0.5868,
+     "hitN": 4716,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-13T15:00:00Z",
      "lg": "afc.721",
@@ -32265,64 +31863,6 @@
      "o25": 0.59,
      "hit": null,
      "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Sar\u0131yer",
-     "a": "Bursaspor",
-     "side": "a",
-     "pick": "Bursaspor",
-     "c": 0.5683,
-     "p": {
-      "h": 0.1846,
-      "d": 0.2471,
-      "a": 0.5683
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5243,
-     "o25": 0.5153,
-     "hit": 0.5868,
-     "hitN": 4716,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "Villarreal",
-     "a": "Rayo Vallecano de Madrid",
-     "side": "h",
-     "pick": "Villarreal",
-     "c": 0.5682,
-     "p": {
-      "h": 0.5682,
-      "d": 0.2447,
-      "a": 0.1871
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.529,
-     "o25": 0.5207,
-     "hit": 0.5352,
-     "hitN": 99,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -32469,35 +32009,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "12:00",
-     "ko": "2026-12-13T12:00:00Z",
-     "lg": "af.371",
-     "lgName": "First League",
-     "country": "Macedonia",
-     "h": "Bregalnica \u0160tip",
-     "a": "Tikve\u0161",
-     "side": "a",
-     "pick": "Tikve\u0161",
-     "c": 0.5605,
-     "p": {
-      "h": 0.2174,
-      "d": 0.222,
-      "a": 0.5605
-     },
-     "score": [
-      1,
-      2
-     ],
-     "btts": 0.578,
-     "o25": 0.5765,
-     "hit": 0.5868,
-     "hitN": 4716,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -32793,35 +32304,6 @@
      "unrated": false
     },
     {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Bodrum FK",
-     "a": "I\u011fd\u0131r FK",
-     "side": "h",
-     "pick": "Bodrum FK",
-     "c": 0.5549,
-     "p": {
-      "h": 0.5549,
-      "d": 0.255,
-      "a": 0.19
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.519,
-     "o25": 0.5061,
-     "hit": 0.5868,
-     "hitN": 4716,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "18:15",
      "ko": "2026-12-13T18:15:00Z",
      "lg": "af.145",
@@ -32996,8 +32478,8 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
+     "t": "17:30",
+     "ko": "2026-12-13T17:30:00Z",
      "lg": "es.1",
      "lgName": "La Liga",
      "country": "Spain",
@@ -33315,6 +32797,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Bodrum FK",
+     "a": "I\u011fd\u0131r FK",
+     "side": "h",
+     "pick": "Bodrum FK",
+     "c": 0.5428,
+     "p": {
+      "h": 0.5428,
+      "d": 0.261,
+      "a": 0.1962
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.5162,
+     "o25": 0.5002,
+     "hit": 0.5376,
+     "hitN": 6805,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "22:00",
      "ko": "2026-12-13T22:00:00Z",
      "lg": "pe.1",
@@ -33498,9 +33009,9 @@
      "a": "Dobrudzha",
      "side": "h",
      "pick": "Spartak Varna",
-     "c": 0.5398,
+     "c": 0.5397,
      "p": {
-      "h": 0.5398,
+      "h": 0.5397,
       "d": 0.2592,
       "a": 0.201
      },
@@ -33508,7 +33019,7 @@
       2,
       0
      ],
-     "btts": 0.529,
+     "btts": 0.5289,
      "o25": 0.5309,
      "hit": null,
      "hitN": null,
@@ -33721,6 +33232,35 @@
      "unrated": false
     },
     {
+     "t": "12:00",
+     "ko": "2026-12-13T12:00:00Z",
+     "lg": "af.371",
+     "lgName": "First League",
+     "country": "Macedonia",
+     "h": "Bregalnica \u0160tip",
+     "a": "Tikve\u0161",
+     "side": "a",
+     "pick": "Tikve\u0161",
+     "c": 0.5338,
+     "p": {
+      "h": 0.2376,
+      "d": 0.2286,
+      "a": 0.5338
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5806,
+     "o25": 0.5748,
+     "hit": 0.5376,
+     "hitN": 6805,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "16:30",
      "ko": "2026-12-13T16:30:00Z",
      "lg": "af.444",
@@ -33837,6 +33377,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Antalyaspor",
+     "a": "Manisa F.K.",
+     "side": "h",
+     "pick": "Antalyaspor",
+     "c": 0.5286,
+     "p": {
+      "h": 0.5286,
+      "d": 0.2315,
+      "a": 0.2399
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5779,
+     "o25": 0.5707,
+     "hit": 0.5376,
+     "hitN": 6805,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "16:00",
      "ko": "2026-12-13T16:00:00Z",
      "lg": "af.411",
@@ -33861,35 +33430,6 @@
      "hit": 0.5376,
      "hitN": 6805,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Antalyaspor",
-     "a": "Manisa F.K.",
-     "side": "h",
-     "pick": "Antalyaspor",
-     "c": 0.5279,
-     "p": {
-      "h": 0.5279,
-      "d": 0.2322,
-      "a": 0.2399
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.577,
-     "o25": 0.5695,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -34629,18 +34169,18 @@
      "a": "Lugazi",
      "side": "h",
      "pick": "Blacks Power",
-     "c": 0.5111,
+     "c": 0.5113,
      "p": {
-      "h": 0.5111,
-      "d": 0.3013,
+      "h": 0.5113,
+      "d": 0.3011,
       "a": 0.1876
      },
      "score": [
       1,
       0
      ],
-     "btts": 0.4712,
-     "o25": 0.4435,
+     "btts": 0.4714,
+     "o25": 0.4438,
      "hit": 0.5376,
      "hitN": 6805,
      "celtic": false,
@@ -35896,35 +35436,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-13T13:00:00Z",
-     "lg": "af.585",
-     "lgName": "Premier League",
-     "country": "Uganda",
-     "h": "Maroons",
-     "a": "Mbarara City",
-     "side": "h",
-     "pick": "Maroons",
-     "c": 0.4799,
-     "p": {
-      "h": 0.4799,
-      "d": 0.32,
-      "a": 0.2001
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4617,
-     "o25": 0.4277,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "11:00",
      "ko": "2026-12-13T11:00:00Z",
      "lg": "af.454",
@@ -36007,6 +35518,35 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-13T20:00:00Z",
+     "lg": "mx.1",
+     "lgName": "Liga MX",
+     "country": "Mexico",
+     "h": "Guadalajara",
+     "a": "Cruz Azul",
+     "side": "h",
+     "pick": "Guadalajara",
+     "c": 0.4762,
+     "p": {
+      "h": 0.4762,
+      "d": 0.2546,
+      "a": 0.2692
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5602,
+     "o25": 0.541,
+     "hit": 0.4634,
+     "hitN": 259,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -36239,6 +35779,35 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-13T13:00:00Z",
+     "lg": "af.585",
+     "lgName": "Premier League",
+     "country": "Uganda",
+     "h": "Maroons",
+     "a": "Mbarara City",
+     "side": "h",
+     "pick": "Maroons",
+     "c": 0.4735,
+     "p": {
+      "h": 0.4735,
+      "d": 0.3214,
+      "a": 0.2051
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4626,
+     "o25": 0.4277,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -36505,35 +36074,6 @@
      "unrated": false
     },
     {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Diyarbekirspor",
-     "a": "Adana Adaletgucu",
-     "side": "h",
-     "pick": "Diyarbekirspor",
-     "c": 0.4692,
-     "p": {
-      "h": 0.4692,
-      "d": 0.2852,
-      "a": 0.2457
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5141,
-     "o25": 0.4842,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "08:30",
      "ko": "2026-12-13T08:30:00Z",
      "lg": "af.410",
@@ -36555,6 +36095,93 @@
      ],
      "btts": 0.5601,
      "o25": 0.5399,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Ke\u00e7i\u00f6reng\u00fcc\u00fc",
+     "a": "Mardin 1969",
+     "side": "h",
+     "pick": "Ke\u00e7i\u00f6reng\u00fcc\u00fc",
+     "c": 0.4677,
+     "p": {
+      "h": 0.4677,
+      "d": 0.2632,
+      "a": 0.2691
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.549,
+     "o25": 0.526,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "Diyarbekirspor",
+     "a": "Adana Adaletgucu",
+     "side": "h",
+     "pick": "Diyarbekirspor",
+     "c": 0.4675,
+     "p": {
+      "h": 0.4675,
+      "d": 0.2869,
+      "a": 0.2456
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5121,
+     "o25": 0.4816,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.340",
+     "lgName": "V.League 1",
+     "country": "Vietnam",
+     "h": "Thanh H\u00f3a",
+     "a": "Ho Chi Minh",
+     "side": "h",
+     "pick": "Thanh H\u00f3a",
+     "c": 0.4675,
+     "p": {
+      "h": 0.4675,
+      "d": 0.2866,
+      "a": 0.2459
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5126,
+     "o25": 0.4821,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -36587,64 +36214,6 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Ke\u00e7i\u00f6reng\u00fcc\u00fc",
-     "a": "Mardin 1969",
-     "side": "h",
-     "pick": "Ke\u00e7i\u00f6reng\u00fcc\u00fc",
-     "c": 0.467,
-     "p": {
-      "h": 0.467,
-      "d": 0.2639,
-      "a": 0.269
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5481,
-     "o25": 0.5249,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.340",
-     "lgName": "V.League 1",
-     "country": "Vietnam",
-     "h": "Thanh H\u00f3a",
-     "a": "Ho Chi Minh",
-     "side": "h",
-     "pick": "Thanh H\u00f3a",
-     "c": 0.467,
-     "p": {
-      "h": 0.467,
-      "d": 0.2871,
-      "a": 0.2459
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5121,
-     "o25": 0.4814,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -37065,18 +36634,18 @@
      "a": "Kayserispor",
      "side": "a",
      "pick": "Kayserispor",
-     "c": 0.4603,
+     "c": 0.4612,
      "p": {
-      "h": 0.2749,
-      "d": 0.2648,
-      "a": 0.4603
+      "h": 0.2748,
+      "d": 0.264,
+      "a": 0.4612
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.549,
-     "o25": 0.5251,
+     "btts": 0.5499,
+     "o25": 0.5264,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": true,
@@ -37491,35 +37060,6 @@
      "unrated": false
     },
     {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "K\u0131r\u0131kkale B\u00fcy\u00fck Anadolu",
-     "a": "Ni\u011fde Belediyesispor",
-     "side": "h",
-     "pick": "K\u0131r\u0131kkale B\u00fcy\u00fck Anadolu",
-     "c": 0.4519,
-     "p": {
-      "h": 0.4519,
-      "d": 0.2969,
-      "a": 0.2513
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5034,
-     "o25": 0.4692,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "13:30",
      "ko": "2026-12-13T13:30:00Z",
      "lg": "af.428",
@@ -37573,6 +37113,35 @@
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "K\u0131r\u0131kkale B\u00fcy\u00fck Anadolu",
+     "a": "Ni\u011fde Belediyesispor",
+     "side": "h",
+     "pick": "K\u0131r\u0131kkale B\u00fcy\u00fck Anadolu",
+     "c": 0.4509,
+     "p": {
+      "h": 0.4509,
+      "d": 0.2985,
+      "a": 0.2506
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5015,
+     "o25": 0.4668,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -38303,6 +37872,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Pendikspor",
+     "a": "Mu\u011flaspor",
+     "side": "h",
+     "pick": "Pendikspor",
+     "c": 0.4366,
+     "p": {
+      "h": 0.4366,
+      "d": 0.269,
+      "a": 0.2944
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5492,
+     "o25": 0.5227,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "10:00",
      "ko": "2026-12-13T10:00:00Z",
      "lg": "af.205",
@@ -38327,35 +37925,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Pendikspor",
-     "a": "Mu\u011flaspor",
-     "side": "h",
-     "pick": "Pendikspor",
-     "c": 0.4361,
-     "p": {
-      "h": 0.4361,
-      "d": 0.2697,
-      "a": 0.2942
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5482,
-     "o25": 0.5214,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -38738,6 +38307,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Vanspor FK",
+     "a": "Esenler Erokspor",
+     "side": "a",
+     "pick": "Esenler Erokspor",
+     "c": 0.4272,
+     "p": {
+      "h": 0.3095,
+      "d": 0.2632,
+      "a": 0.4272
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5603,
+     "o25": 0.5359,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-13T13:00:00Z",
      "lg": "tr.1",
@@ -38759,35 +38357,6 @@
      ],
      "btts": 0.5763,
      "o25": 0.5564,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Vanspor FK",
-     "a": "Esenler Erokspor",
-     "side": "a",
-     "pick": "Esenler Erokspor",
-     "c": 0.4267,
-     "p": {
-      "h": 0.3094,
-      "d": 0.2639,
-      "a": 0.4267
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5594,
-     "o25": 0.5347,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -38999,35 +38568,6 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "RCD Espanyol de Barcelona",
-     "a": "RC Celta de Vigo",
-     "side": "h",
-     "pick": "RCD Espanyol de Barcelona",
-     "c": 0.4237,
-     "p": {
-      "h": 0.4237,
-      "d": 0.3334,
-      "a": 0.2429
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4655,
-     "o25": 0.4236,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "13:30",
      "ko": "2026-12-13T13:30:00Z",
      "lg": "af.426",
@@ -39052,35 +38592,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Talasg\u00fcc\u00fc Belediyespor",
-     "a": "Ye\u015filyurt Belediyespor",
-     "side": "a",
-     "pick": "Ye\u015filyurt Belediyespor",
-     "c": 0.4235,
-     "p": {
-      "h": 0.3197,
-      "d": 0.2568,
-      "a": 0.4235
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5711,
-     "o25": 0.5494,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -39512,7 +39023,7 @@
       1
      ],
      "btts": 0.4869,
-     "o25": 0.4443,
+     "o25": 0.4442,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -39571,6 +39082,35 @@
      ],
      "btts": 0.4586,
      "o25": 0.4156,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Sivasspor",
+     "a": "Fatih Karag\u00fcmr\u00fck",
+     "side": "a",
+     "pick": "Fatih Karag\u00fcmr\u00fck",
+     "c": 0.4158,
+     "p": {
+      "h": 0.3038,
+      "d": 0.2804,
+      "a": 0.4158
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5367,
+     "o25": 0.5053,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -40188,27 +39728,27 @@
      "unrated": false
     },
     {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
      "country": "Turkey",
-     "h": "Sivasspor",
-     "a": "Fatih Karag\u00fcmr\u00fck",
+     "h": "Talasg\u00fcc\u00fc Belediyespor",
+     "a": "Ye\u015filyurt Belediyespor",
      "side": "a",
-     "pick": "Fatih Karag\u00fcmr\u00fck",
-     "c": 0.4107,
+     "pick": "Ye\u015filyurt Belediyespor",
+     "c": 0.4106,
      "p": {
-      "h": 0.3111,
-      "d": 0.2783,
-      "a": 0.4107
+      "h": 0.335,
+      "d": 0.2544,
+      "a": 0.4106
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5409,
-     "o25": 0.5101,
+     "btts": 0.577,
+     "o25": 0.5562,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -40971,6 +40511,35 @@
      "unrated": false
     },
     {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "Yeni Mersin Idmanyurdu",
+     "a": "Karak\u00f6pr\u00fc Belediyespor",
+     "side": "h",
+     "pick": "Yeni Mersin Idmanyurdu",
+     "c": 0.397,
+     "p": {
+      "h": 0.397,
+      "d": 0.2797,
+      "a": 0.3233
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5409,
+     "o25": 0.5093,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "15:00",
      "ko": "2026-12-13T15:00:00Z",
      "lg": "af.458",
@@ -41232,35 +40801,6 @@
      "unrated": false
     },
     {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Yozgat Bld Bozokspor",
-     "a": "Silifke Belediyespor",
-     "side": "h",
-     "pick": "Yozgat Bld Bozokspor",
-     "c": 0.3912,
-     "p": {
-      "h": 0.3912,
-      "d": 0.3076,
-      "a": 0.3012
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5037,
-     "o25": 0.4634,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "13:30",
      "ko": "2026-12-13T13:30:00Z",
      "lg": "af.427",
@@ -41314,6 +40854,35 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "Yozgat Bld Bozokspor",
+     "a": "Silifke Belediyespor",
+     "side": "h",
+     "pick": "Yozgat Bld Bozokspor",
+     "c": 0.3907,
+     "p": {
+      "h": 0.3907,
+      "d": 0.3092,
+      "a": 0.3001
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5019,
+     "o25": 0.4612,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -41638,6 +41207,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "Boluspor",
+     "a": "\u0130stanbulspor",
+     "side": "h",
+     "pick": "Boluspor",
+     "c": 0.3877,
+     "p": {
+      "h": 0.3877,
+      "d": 0.2829,
+      "a": 0.3294
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5375,
+     "o25": 0.5045,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:30",
      "ko": "2026-12-13T13:30:00Z",
      "lg": "af.430",
@@ -41662,35 +41260,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "Boluspor",
-     "a": "\u0130stanbulspor",
-     "side": "h",
-     "pick": "Boluspor",
-     "c": 0.3874,
-     "p": {
-      "h": 0.3874,
-      "d": 0.2835,
-      "a": 0.329
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5367,
-     "o25": 0.5035,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -41928,8 +41497,8 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
+     "t": "15:15",
+     "ko": "2026-12-13T15:15:00Z",
      "lg": "es.1",
      "lgName": "La Liga",
      "country": "Spain",
@@ -42247,35 +41816,6 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "Elche",
-     "a": "Sevilla",
-     "side": "h",
-     "pick": "Elche",
-     "c": 0.3778,
-     "p": {
-      "h": 0.3778,
-      "d": 0.2791,
-      "a": 0.3431
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5438,
-     "o25": 0.5122,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-13T15:00:00Z",
      "lg": "af.457",
@@ -42334,6 +41874,35 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-13T17:00:00Z",
+     "lg": "af.204",
+     "lgName": "1. Lig",
+     "country": "Turkey",
+     "h": "\u00dcmraniyespor",
+     "a": "Batman Petrolspor",
+     "side": "a",
+     "pick": "Batman Petrolspor",
+     "c": 0.3764,
+     "p": {
+      "h": 0.3628,
+      "d": 0.2609,
+      "a": 0.3764
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5704,
+     "o25": 0.5465,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "11:00",
      "ko": "2026-12-13T11:00:00Z",
      "lg": "af.876",
@@ -42355,35 +41924,6 @@
      ],
      "btts": 0.5603,
      "o25": 0.5334,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-13T17:00:00Z",
-     "lg": "af.204",
-     "lgName": "1. Lig",
-     "country": "Turkey",
-     "h": "\u00dcmraniyespor",
-     "a": "Batman Petrolspor",
-     "side": "a",
-     "pick": "Batman Petrolspor",
-     "c": 0.3761,
-     "p": {
-      "h": 0.3624,
-      "d": 0.2615,
-      "a": 0.3761
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5694,
-     "o25": 0.5453,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -42479,35 +42019,6 @@
      "unrated": false
     },
     {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Osmaniyespor",
-     "a": "K\u0131r\u015fehir Belediyespor",
-     "side": "a",
-     "pick": "K\u0131r\u015fehir Belediyespor",
-     "c": 0.3734,
-     "p": {
-      "h": 0.3591,
-      "d": 0.2675,
-      "a": 0.3734
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5608,
-     "o25": 0.5339,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "12:15",
      "ko": "2026-12-13T12:15:00Z",
      "lg": "af.390",
@@ -42532,6 +42043,35 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "10:00",
+     "ko": "2026-12-13T10:00:00Z",
+     "lg": "af.554",
+     "lgName": "3. Lig - Group 3",
+     "country": "Turkey",
+     "h": "Osmaniyespor",
+     "a": "K\u0131r\u015fehir Belediyespor",
+     "side": "a",
+     "pick": "K\u0131r\u015fehir Belediyespor",
+     "c": 0.3721,
+     "p": {
+      "h": 0.3588,
+      "d": 0.2691,
+      "a": 0.3721
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5585,
+     "o25": 0.531,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -42587,35 +42127,6 @@
      ],
      "btts": 0.5525,
      "o25": 0.5233,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "10:00",
-     "ko": "2026-12-13T10:00:00Z",
-     "lg": "af.554",
-     "lgName": "3. Lig - Group 3",
-     "country": "Turkey",
-     "h": "Yeni Mersin Idmanyurdu",
-     "a": "Karak\u00f6pr\u00fc Belediyespor",
-     "side": "h",
-     "pick": "Yeni Mersin Idmanyurdu",
-     "c": 0.3712,
-     "p": {
-      "h": 0.3712,
-      "d": 0.2863,
-      "a": 0.3425
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5342,
-     "o25": 0.4999,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -42703,35 +42214,6 @@
      ],
      "btts": 0.5253,
      "o25": 0.4886,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-13T16:00:00Z",
-     "lg": "es.1",
-     "lgName": "La Liga",
-     "country": "Spain",
-     "h": "Levante",
-     "a": "Deportivo Alav\u00e9s",
-     "side": "h",
-     "pick": "Levante",
-     "c": 0.3697,
-     "p": {
-      "h": 0.3697,
-      "d": 0.2824,
-      "a": 0.3479
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5397,
-     "o25": 0.5068,
      "hit": null,
      "hitN": null,
      "celtic": false,
