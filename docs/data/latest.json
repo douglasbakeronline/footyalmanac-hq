@@ -1,7 +1,7 @@
 {
- "id": 1796738524265,
- "time": "2026-12-08T14:02:04.265551+00:00",
- "trigger": "scheduled 13:30",
+ "id": 1796774136326,
+ "time": "2026-12-08T23:55:36.326969+00:00",
+ "trigger": "work",
  "lines": [
   {
    "agent": "chief",
@@ -11,13 +11,13 @@
   },
   {
    "agent": "scout",
-   "yesterday": "Swept 1388 football fixtures across 180 competitions for 2026-12-08, plus 328 other-sport and 12 tennis matches.",
+   "yesterday": "Swept 1392 football fixtures across 181 competitions for 2026-12-08, plus 328 other-sport and 12 tennis matches.",
    "today": "Next sweep at 13:00 for late-added fixtures and kick-off changes. Dev work: PR #580 Add a free data source for an uncovered league (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "quality",
-   "yesterday": "0 unrated fixtures in today's slate; 180 competitions matched to a rated team pool.",
+   "yesterday": "0 unrated fixtures in today's slate; 181 competitions matched to a rated team pool.",
    "today": "Recheck club-name matching for new API-Football leagues. Dev work: PR #668 Check today's fixtures for duplicates, wrong dates and doubtful name matches (shipped, evidence only).",
    "blockers": "None."
   },
@@ -30,12 +30,12 @@
   {
    "agent": "ratings",
    "yesterday": "Calibration refit 2026-11-23: log loss 1.006 vs shipped 1.0069 (delta -0.0009).",
-   "today": "Rate today's 1388 fixtures; overall log loss is 1.0062. Dev work: PR #584 Test one ratings improvement (shipped, evidence only).",
+   "today": "Rate today's 1392 fixtures; overall log loss is 1.006. Dev work: PR #584 Test one ratings improvement (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "experiment",
-   "yesterday": "Weekly retune 2026-12-07 failed its gates. Latest test: Weekly retune 2026-12-07 [skip ci].",
+   "yesterday": "Weekly retune 2026-12-07 failed its gates. Latest test: Office agent (value): Test whether the model has any edge over bookmaker prices (#714).",
    "today": "Overnight at 23:30: backtest one change aimed at the weakest league. Dev work: PR #643 Lift accuracy in Colombia Primera B (shipped, evidence only).",
    "blockers": "None."
   },
@@ -47,13 +47,13 @@
   },
   {
    "agent": "auditor",
-   "yesterday": "Graded 2026-12-08: 1/2 correct (50%).",
+   "yesterday": "Graded 2026-12-08: 39/67 correct (58%).",
    "today": "Grade early kick-offs at 13:00 and the full day at 23:30. Dev work: PR #645 Audit the grading of recent results (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "calib",
-   "yesterday": "Biggest calibration gap: picks at 40%-50% won 48% vs 45% expected (7311 games).",
+   "yesterday": "Biggest calibration gap: picks at 40%-50% won 48% vs 45% expected (7342 games).",
    "today": "Track tiers: Strong 79% vs 77%, Firm 71% vs 68%, Lean 61% vs 59%. Dev work: PR #694 Check calibration by sport and confidence band (shipped, evidence only).",
    "blockers": "None."
   },
@@ -83,19 +83,19 @@
   },
   {
    "agent": "h3",
-   "yesterday": "Groups since 2026-10-19: 46 of 132 won against 49.6 expected.",
+   "yesterday": "Groups since 2026-10-19: 46 of 134 won against 50.3 expected.",
    "today": "Lead the desk: check today's groups against their honest chances before the 07:45 briefing.",
    "blockers": "None."
   },
   {
    "agent": "h4",
-   "yesterday": "Legs since 2026-10-19: 71% landed against 73% quoted over 376.",
+   "yesterday": "Legs since 2026-10-19: 71% landed against 73% quoted over 381.",
    "today": "Compare each settled leg's quote with the bookmaker's fair chance, by price range.",
    "blockers": "None."
   },
   {
    "agent": "h5",
-   "yesterday": "Average leg chance 73% over 385 legs grouped since 2026-10-19 (target 75%).",
+   "yesterday": "Average leg chance 73% over 387 legs grouped since 2026-10-19 (target 75%).",
    "today": "Rank today's candidate legs by how firmly their kind of leg has landed against its quote.",
    "blockers": "None."
   },
@@ -135,7 +135,7 @@
   {
    "owner": "ratings",
    "name": "Strong tier hit rate",
-   "actual": 0.7898,
+   "actual": 0.7893,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -144,7 +144,7 @@
   {
    "owner": "calib",
    "name": "Largest calibration gap",
-   "actual": 0.031000000000000028,
+   "actual": 0.031200000000000006,
    "target": 0.05,
    "fmt": "pct",
    "higher": false,
@@ -153,7 +153,7 @@
   {
    "owner": "scout",
    "name": "Competitions covered today",
-   "actual": 180,
+   "actual": 181,
    "target": 150,
    "fmt": "num",
    "higher": true,
@@ -234,16 +234,16 @@
   {
    "owner": "h3",
    "name": "Groups won minus expected",
-   "actual": -0.02736969696969697,
+   "actual": -0.03193656716417909,
    "target": 0.0,
    "fmt": "pt",
    "higher": true,
-   "status": "at risk"
+   "status": "behind"
   },
   {
    "owner": "h4",
    "name": "Legs landed minus quoted",
-   "actual": -0.020140691489361706,
+   "actual": -0.021675853018372715,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -252,7 +252,7 @@
   {
    "owner": "h5",
    "name": "Average leg chance",
-   "actual": 0.7341246753246753,
+   "actual": 0.733875968992248,
    "target": 0.75,
    "fmt": "pct",
    "higher": true,
@@ -270,7 +270,7 @@
  ],
  "star": "chief",
  "wins": [
-  "CSKA Sofia II v Pirin Blagoevgrad (88%) finished 3-0"
+  "Ebbsfleet United v Slough Town (86%) finished 2-0"
  ],
  "backlog": [
   {
@@ -422,14 +422,28 @@
  },
  "outcomes": {
   "days": 7,
-  "merged": 21,
+  "merged": 23,
   "count": {
    "model": 1,
    "data": 0,
    "tests": 0,
-   "evidence": 20
+   "evidence": 22
   },
   "items": [
+   {
+    "n": 715,
+    "title": "Find which legs land at or above their quote",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/715",
+    "owner": "legs",
+    "outcome": "evidence"
+   },
+   {
+    "n": 714,
+    "title": "Test whether the model has any edge over bookmaker prices",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/714",
+    "owner": "value",
+    "outcome": "evidence"
+   },
    {
     "n": 706,
     "title": "Card nba legs: 38/57 against 42 expected",
@@ -499,24 +513,36 @@
     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/668",
     "owner": "quality",
     "outcome": "evidence"
-   },
-   {
-    "n": 667,
-    "title": "Add tests for the least-tested module",
-    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/667",
-    "owner": "engineer",
-    "outcome": "evidence"
-   },
-   {
-    "n": 661,
-    "title": "Baseball (MLB) landing above its quotes",
-    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/661",
-    "owner": "sports",
-    "outcome": "evidence"
    }
   ]
  },
  "dev": [
+  {
+   "n": 715,
+   "title": "[legs] Find which legs land at or above their quote",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/715",
+   "owner": "legs",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-08T19:12:19Z",
+   "merged": "2026-12-08T19:18:34Z",
+   "closed": "2026-12-08T19:18:34Z",
+   "objective": "firm-legs",
+   "outcome": "evidence"
+  },
+  {
+   "n": 714,
+   "title": "[value] Test whether the model has any edge over bookmaker prices",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/714",
+   "owner": "value",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-08T19:01:06Z",
+   "merged": "2026-12-08T19:06:48Z",
+   "closed": "2026-12-08T19:06:48Z",
+   "objective": "value-edge",
+   "outcome": "evidence"
+  },
   {
    "n": 706,
    "title": "[legs] Card nba legs: 38/57 against 42 expected",
@@ -646,56 +672,30 @@
    "closed": "2026-12-05T16:00:48Z",
    "objective": "hq-reserve-other-sports",
    "outcome": "evidence"
-  },
-  {
-   "n": 670,
-   "title": "[scout] Add a free data source for an uncovered league",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/670",
-   "owner": "scout",
-   "platform": "office",
-   "status": "closed",
-   "opened": "2026-12-05T02:01:29Z",
-   "merged": null,
-   "closed": "2026-12-06T00:41:27Z",
-   "objective": "coverage",
-   "outcome": null
-  },
-  {
-   "n": 669,
-   "title": "[source] Make one data source fail more gracefully",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/669",
-   "owner": "source",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-05T01:51:50Z",
-   "merged": "2026-12-05T01:55:57Z",
-   "closed": "2026-12-05T01:55:57Z",
-   "objective": "source-resilience",
-   "outcome": "model"
   }
  ],
  "shipped": [
+  "PR #715 Find which legs land at or above their quote (shipped, evidence only) by legs",
+  "PR #714 Test whether the model has any edge over bookmaker prices (shipped, evidence only) by value",
   "PR #706 Card nba legs: 38/57 against 42 expected (shipped, evidence only) by legs",
   "PR #705 Daily List college basketball: 191/213 against 196 expected (shipped, evidence only) by Theo",
   "PR #704 Card legs priced 1.3-1.6 land below their chance (shipped, evidence only) by value",
-  "PR #696 Test the Daily List bar (shipped, evidence only) by Nina",
-  "PR #694 Check calibration by sport and confidence band (shipped, evidence only) by Andrew",
-  "PR #688 Legs priced 1.3-1.6 land below their chance (shipped, evidence only) by value"
+  "PR #696 Test the Daily List bar (shipped, evidence only) by Nina"
  ],
  "lessons": [
   "Calibration: 40%-50% band won 48% vs 45% expected",
   "Weakest league: Colombia Primera B at 33% over 69 games"
  ],
  "stats": {
-  "fixtures": 1388,
-  "competitions": 180,
+  "fixtures": 1392,
+  "competitions": 181,
   "listPicks": 20,
-  "overallAcc": 0.51,
-  "listAcc": 0.8092,
-  "listN": 262,
-  "graded": 18222,
-  "logLoss": 1.0062,
-  "dayAcc": 0.5,
+  "overallAcc": 0.5103,
+  "listAcc": 0.8099,
+  "listN": 263,
+  "graded": 18287,
+  "logLoss": 1.006,
+  "dayAcc": 0.5821,
   "dayDate": "2026-12-08",
   "tennisAcc": 0.6413,
   "runsOk": 10,
@@ -705,25 +705,25 @@
     "name": "Strong",
     "k": 3,
     "min": 0.7,
-    "n": 766,
-    "correct": 605,
-    "hit": 0.7898,
+    "n": 769,
+    "correct": 607,
+    "hit": 0.7893,
     "expected": 0.7742,
-    "reads": 606,
-    "readHit": 0.7911,
+    "reads": 608,
+    "readHit": 0.7906,
     "expectedRead": 0.7744,
-    "drawnOut": 85
+    "drawnOut": 86
    },
    {
     "name": "Firm",
     "k": 2,
     "min": 0.62,
-    "n": 1127,
-    "correct": 797,
-    "hit": 0.7072,
+    "n": 1134,
+    "correct": 803,
+    "hit": 0.7081,
     "expected": 0.6784,
-    "reads": 797,
-    "readHit": 0.7072,
+    "reads": 803,
+    "readHit": 0.7081,
     "expectedRead": 0.6785,
     "drawnOut": 190
    },
@@ -731,91 +731,91 @@
     "name": "Lean",
     "k": 1,
     "min": 0.55,
-    "n": 1830,
-    "correct": 1119,
-    "hit": 0.6115,
-    "expected": 0.5938,
-    "reads": 1217,
-    "readHit": 0.665,
+    "n": 1837,
+    "correct": 1123,
+    "hit": 0.6113,
+    "expected": 0.5939,
+    "reads": 1221,
+    "readHit": 0.6647,
     "expectedRead": 0.6447,
-    "drawnOut": 402
+    "drawnOut": 403
    },
    {
     "name": "No read",
     "k": 0,
     "min": 0.0,
-    "n": 14499,
-    "correct": 6772,
-    "hit": 0.4671,
+    "n": 14547,
+    "correct": 6798,
+    "hit": 0.4673,
     "expected": 0.4437,
-    "reads": 9759,
-    "readHit": 0.6731,
+    "reads": 9795,
+    "readHit": 0.6733,
     "expectedRead": 0.6624,
-    "drawnOut": 3703
+    "drawnOut": 3715
    }
   ],
   "bands": [
    {
     "from": 0.0,
     "to": 0.4,
-    "n": 4205,
-    "hit": 0.3902,
-    "won": 1641,
+    "n": 4217,
+    "hit": 0.3906,
+    "won": 1647,
     "expected": 0.3751,
-    "reads": 2786,
-    "readHit": 0.6625,
-    "expectedRead": 0.6545
+    "reads": 2795,
+    "readHit": 0.6628,
+    "expectedRead": 0.6546
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 7311,
-    "hit": 0.4768,
-    "won": 3486,
+    "n": 7342,
+    "hit": 0.477,
+    "won": 3502,
     "expected": 0.4458,
-    "reads": 4992,
-    "readHit": 0.6828,
-    "expectedRead": 0.6685
+    "reads": 5015,
+    "readHit": 0.6831,
+    "expectedRead": 0.6684
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 4017,
-    "hit": 0.5609,
-    "won": 2253,
+    "n": 4024,
+    "hit": 0.5611,
+    "won": 2258,
     "expected": 0.544,
-    "reads": 2686,
+    "reads": 2691,
     "readHit": 0.6687,
     "expectedRead": 0.6581
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 1711,
-    "hit": 0.6674,
-    "won": 1142,
-    "expected": 0.6427,
-    "reads": 1143,
-    "readHit": 0.668,
-    "expectedRead": 0.6441
+    "n": 1722,
+    "hit": 0.6678,
+    "won": 1150,
+    "expected": 0.6428,
+    "reads": 1151,
+    "readHit": 0.6684,
+    "expectedRead": 0.6442
    },
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 978,
-    "hit": 0.7883,
-    "won": 771,
+    "n": 982,
+    "hit": 0.7882,
+    "won": 774,
     "expected": 0.7733,
-    "reads": 772,
-    "readHit": 0.7894,
+    "reads": 775,
+    "readHit": 0.7892,
     "expectedRead": 0.7734
    }
   ],
   "days": [
    {
     "date": "2026-12-08",
-    "acc": 0.5,
-    "n": 2
+    "acc": 0.5821,
+    "n": 67
    },
    {
     "date": "2026-12-07",
