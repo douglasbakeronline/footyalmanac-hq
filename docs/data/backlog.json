@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T14:43+00:00",
+ "generated": "2026-12-08T04:42+00:00",
  "window": 28,
- "since": "2026-11-09",
+ "since": "2026-11-10",
  "objectives": {
   "card": {
    "groups": 48,
@@ -15,25 +15,25 @@
     "quoted": 0.3778,
     "landed": 0.25
    },
-   "emptyDays": 11,
+   "emptyDays": 12,
    "closingMovePct": 0.85
   },
   "list": {
    "football": {
-    "n": 95,
-    "won": 77,
-    "expected": 78.4,
-    "z": -0.4,
-    "quoted": 0.8257,
-    "landed": 0.8105
+    "n": 96,
+    "won": 78,
+    "expected": 79.3,
+    "z": -0.36,
+    "quoted": 0.8263,
+    "landed": 0.8125
    },
    "tennis": {
-    "n": 35,
-    "won": 32,
-    "expected": 29.3,
-    "z": 1.24,
-    "quoted": 0.8377,
-    "landed": 0.9143
+    "n": 33,
+    "won": 30,
+    "expected": 27.7,
+    "z": 1.12,
+    "quoted": 0.8382,
+    "landed": 0.9091
    },
    "nba": {
     "n": 12,
@@ -69,26 +69,26 @@
    }
   },
   "listAll": {
-   "n": 362,
-   "won": 317,
-   "expected": 320.1,
-   "z": -0.52,
-   "quoted": 0.8843,
-   "landed": 0.8757
+   "n": 361,
+   "won": 316,
+   "expected": 319.3,
+   "z": -0.56,
+   "quoted": 0.8846,
+   "landed": 0.8753
   },
   "honesty": {
    "worstBand": {
-    "n": 1060,
-    "won": 597,
-    "expected": 557.1,
-    "z": 2.45,
+    "n": 1063,
+    "won": 598,
+    "expected": 558.7,
+    "z": 2.42,
     "quoted": 0.5256,
-    "landed": 0.5632,
+    "landed": 0.5626,
     "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1408,
+   "fixtures": 1368,
    "unrated": 0
   }
  },
@@ -112,14 +112,14 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "11 of 35 Card days had no full-rule group",
-   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-03. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "title": "12 of 36 Card days had no full-rule group",
+   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-03, 2026-12-07. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 35,
+    "n": 36,
     "won": 24,
-    "expected": 35.0,
+    "expected": 36.0,
     "quoted": 1.0,
-    "landed": 0.686,
+    "landed": 0.667,
     "z": -4.0
    },
    "metric": "card",
@@ -193,17 +193,17 @@
    "key": "hq-band-50",
    "owner": "calib",
    "title": "Football 50-55% band lands over its quote",
-   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 50-55%: 597 of 1060 landed (56%) against 557.1 expected (53% quoted), z +2.5. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 50-55%: 598 of 1063 landed (56%) against 558.7 expected (53% quoted), z +2.4. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 1060,
-    "won": 597,
-    "expected": 557.1,
-    "z": 2.45,
+    "n": 1063,
+    "won": 598,
+    "expected": 558.7,
+    "z": 2.42,
     "quoted": 0.5256,
-    "landed": 0.5632
+    "landed": 0.5626
    },
    "metric": "honesty",
-   "score": 4.9
+   "score": 4.84
   },
   {
    "key": "hq-list-ncaab",
