@@ -1,46 +1,25 @@
 {
- "time": "2026-12-09T13:50:49.443356+00:00",
+ "time": "2026-12-09T17:40:05.624828+00:00",
  "date": "2026-12-09",
  "stage": "refresh",
  "pricing": {
-  "priced": 18,
-  "total": 19,
+  "priced": 15,
+  "total": 16,
   "site": true,
-  "generated": "2026-12-09T11:15:43Z"
+  "generated": "2026-12-09T17:00:48Z"
  },
  "review": {
-  "dropped": [],
+  "dropped": [
+   "Multiplier"
+  ],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 76,
-  "list": 4,
+  "today": 52,
+  "list": 3,
   "tomorrow": 101
  },
  "impactful": [
-  {
-   "sport": "tennis",
-   "event": "Jan Kumstat v Rei Sakamoto",
-   "comp": "Next Gen ATP Finals Group Stage",
-   "tour": "ATP",
-   "when": "2026-12-09T14:30:00Z",
-   "date": "2026-12-09",
-   "selection": "Rei Sakamoto",
-   "opp": "Jan Kumstat",
-   "p": 0.8279,
-   "modelPick": "Rei Sakamoto",
-   "tierName": "Strong",
-   "list": true,
-   "hit": null,
-   "hitN": null,
-   "id": "187759",
-   "rank": [
-    139,
-    null
-   ],
-   "status": "pending",
-   "why": "83% Rei Sakamoto"
-  },
   {
    "sport": "ncaab",
    "event": "Georgetown Hoyas v Rider Broncs",
@@ -167,6 +146,30 @@
    ],
    "status": "pending",
    "why": "61% Martin Landaluce, calls at this level won 61% (96)"
+  },
+  {
+   "sport": "ncaab",
+   "event": "Kansas City Roos v Eastern Illinois Panthers",
+   "comp": "NCAA",
+   "when": "2026-12-09T23:30Z",
+   "date": "2026-12-09",
+   "selection": "Kansas City Roos",
+   "opp": "Eastern Illinois Panthers",
+   "p": 0.8234,
+   "modelPick": "Kansas City Roos",
+   "tierName": "Strong",
+   "list": false,
+   "hit": 0.7818,
+   "hitN": 600,
+   "id": "401921013",
+   "elo": [
+    1590,
+    1480
+   ],
+   "homeSide": true,
+   "form": "LWWWL",
+   "status": "pending",
+   "why": "82% Kansas City Roos, rating 1590 v 1480, form LWWWL, at home, calls at this level won 78% (600)"
   }
  ],
  "tomorrow": [
@@ -548,5 +551,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/84",
  "issue": 84,
- "text": "Good afternoon Douglas. Wednesday 09 December, 13:50 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (18 of today's 19 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Wednesday 09 December, 17:40 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (15 of today's 16 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
