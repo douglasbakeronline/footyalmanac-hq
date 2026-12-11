@@ -1,5 +1,948 @@
 [
  {
+  "id": 1797033332642,
+  "time": "2026-12-11T23:55:32.642290+00:00",
+  "period": "day",
+  "objectives": [
+   {
+    "owner": "curator",
+    "name": "Daily List hit rate",
+    "actual": 0.8761,
+    "target": 0.8,
+    "fmt": "pct",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "chief",
+    "name": "List landed minus quoted",
+    "actual": -0.01100000000000001,
+    "target": -0.02,
+    "fmt": "pt",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "ratings",
+    "name": "Strong tier hit rate",
+    "actual": 0.7872,
+    "target": 0.8,
+    "fmt": "pct",
+    "higher": true,
+    "status": "at risk"
+   },
+   {
+    "owner": "calib",
+    "name": "Largest calibration gap",
+    "actual": 0.031200000000000006,
+    "target": 0.05,
+    "fmt": "pct",
+    "higher": false,
+    "status": "on track"
+   },
+   {
+    "owner": "scout",
+    "name": "Competitions covered today",
+    "actual": 186,
+    "target": 150,
+    "fmt": "num",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "quality",
+    "name": "Unrated fixtures",
+    "actual": 0,
+    "target": 0,
+    "fmt": "num",
+    "higher": false,
+    "status": "on track"
+   },
+   {
+    "owner": "source",
+    "name": "Clean data pulls (last 10)",
+    "actual": 1.0,
+    "target": 0.95,
+    "fmt": "pct",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "engineer",
+    "name": "Builds green (last 10)",
+    "actual": 1.0,
+    "target": 1.0,
+    "fmt": "pct",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "sports",
+    "name": "Tennis hit vs expected",
+    "actual": -0.0007000000000000339,
+    "target": 0.0,
+    "fmt": "pt",
+    "higher": true,
+    "status": "behind"
+   },
+   {
+    "owner": "experiment",
+    "name": "Weekly retune passed",
+    "actual": 0,
+    "target": 1,
+    "fmt": "bool",
+    "higher": true,
+    "status": "behind"
+   },
+   {
+    "owner": "auditor",
+    "name": "Graded days in record",
+    "actual": 14,
+    "target": 14,
+    "fmt": "num",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "h1",
+    "name": "England Championship hit rate",
+    "actual": 0.4389,
+    "target": 0.5,
+    "fmt": "pct",
+    "higher": true,
+    "status": "behind"
+   },
+   {
+    "owner": "h2",
+    "name": "Legs with a live price",
+    "actual": 0.9,
+    "target": 0.6,
+    "fmt": "pct",
+    "higher": true,
+    "status": "on track"
+   },
+   {
+    "owner": "h3",
+    "name": "Groups won minus expected",
+    "actual": -0.038125735294117634,
+    "target": 0.0,
+    "fmt": "pt",
+    "higher": true,
+    "status": "behind"
+   },
+   {
+    "owner": "h4",
+    "name": "Legs landed minus quoted",
+    "actual": -0.02545788113695091,
+    "target": -0.02,
+    "fmt": "pt",
+    "higher": true,
+    "status": "at risk"
+   },
+   {
+    "owner": "h5",
+    "name": "Average leg chance",
+    "actual": 0.7344810126582278,
+    "target": 0.75,
+    "fmt": "pct",
+    "higher": true,
+    "status": "at risk"
+   },
+   {
+    "owner": "h6",
+    "name": "CFB hit rate",
+    "actual": 0.6978131212723658,
+    "target": 0.55,
+    "fmt": "pct",
+    "higher": true,
+    "status": "on track"
+   }
+  ],
+  "star": "h2",
+  "wins": [],
+  "lessons": [
+   "Daily List miss: Pistoiese v Coriano (76%, finished 0-0)",
+   "Calibration: 40%-50% band won 48% vs 45% expected",
+   "Weakest league: Italy Serie D - Girone C at 33% over 90 games"
+  ],
+  "dev": [
+   {
+    "n": 741,
+    "title": "[chief] Write the office review and next week's priorities",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/741",
+    "owner": "chief",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-10T23:58:37Z",
+    "merged": "2026-12-11T00:03:47Z",
+    "closed": "2026-12-11T00:03:47Z",
+    "objective": "office-review",
+    "outcome": "evidence"
+   },
+   {
+    "n": 740,
+    "title": "[auditor] Audit the grading of recent results",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/740",
+    "owner": "auditor",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-10T23:47:02Z",
+    "merged": "2026-12-10T23:52:12Z",
+    "closed": "2026-12-10T23:52:12Z",
+    "objective": "grading-audit",
+    "outcome": "evidence"
+   },
+   {
+    "n": 739,
+    "title": "[champ] Find why the Championship misses",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/739",
+    "owner": "champ",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-10T23:33:15Z",
+    "merged": "2026-12-11T04:47:24Z",
+    "closed": "2026-12-11T04:47:24Z",
+    "objective": "championship-deep-dive",
+    "outcome": "evidence"
+   },
+   {
+    "n": 738,
+    "title": "[legs] Card tennis legs: 8/17 against 13 expected",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/738",
+    "owner": "legs",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-10T23:21:34Z",
+    "merged": "2026-12-10T23:27:16Z",
+    "closed": "2026-12-10T23:27:16Z",
+    "objective": "hq-card-legs-tennis",
+    "outcome": "evidence"
+   },
+   {
+    "n": 732,
+    "title": "[legs] Card legs with the opposition priced 6 to 9 land below their chance",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/732",
+    "owner": "legs",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-10T07:58:56Z",
+    "merged": "2026-12-10T08:05:10Z",
+    "closed": "2026-12-10T08:05:10Z",
+    "objective": "hq-card-opp-6",
+    "outcome": "evidence"
+   },
+   {
+    "n": 728,
+    "title": "[legs] Card football legs: 39/61 against 43 expected",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/728",
+    "owner": "legs",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-09T21:49:20Z",
+    "merged": "2026-12-09T21:55:35Z",
+    "closed": "2026-12-09T21:55:35Z",
+    "objective": "hq-card-legs-football",
+    "outcome": "evidence"
+   },
+   {
+    "n": 727,
+    "title": "[value] Card legs priced 1.0-1.3 land below their chance",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/727",
+    "owner": "value",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-09T21:39:01Z",
+    "merged": "2026-12-10T04:47:59Z",
+    "closed": "2026-12-10T04:47:59Z",
+    "objective": "hq-card-price-1.0",
+    "outcome": "evidence"
+   },
+   {
+    "n": 719,
+    "title": "[sports] Lift the weakest of the other sports",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/719",
+    "owner": "sports",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-09T04:12:39Z",
+    "merged": "2026-12-09T04:17:17Z",
+    "closed": "2026-12-09T04:17:17Z",
+    "objective": "other-sports",
+    "outcome": "evidence"
+   },
+   {
+    "n": 718,
+    "title": "[calib] Football 50-55% band lands over its quote",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/718",
+    "owner": "calib",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-09T04:00:47Z",
+    "merged": "2026-12-09T04:05:57Z",
+    "closed": "2026-12-09T04:05:57Z",
+    "objective": "hq-band-50",
+    "outcome": "evidence"
+   },
+   {
+    "n": 715,
+    "title": "[legs] Find which legs land at or above their quote",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/715",
+    "owner": "legs",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-08T19:12:19Z",
+    "merged": "2026-12-08T19:18:34Z",
+    "closed": "2026-12-08T19:18:34Z",
+    "objective": "firm-legs",
+    "outcome": "evidence"
+   },
+   {
+    "n": 714,
+    "title": "[value] Test whether the model has any edge over bookmaker prices",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/714",
+    "owner": "value",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-08T19:01:06Z",
+    "merged": "2026-12-08T19:06:48Z",
+    "closed": "2026-12-08T19:06:48Z",
+    "objective": "value-edge",
+    "outcome": "evidence"
+   },
+   {
+    "n": 706,
+    "title": "[legs] Card nba legs: 38/57 against 42 expected",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/706",
+    "owner": "legs",
+    "platform": "office",
+    "status": "shipped",
+    "opened": "2026-12-07T20:28:13Z",
+    "merged": "2026-12-07T20:33:54Z",
+    "closed": "2026-12-07T20:33:54Z",
+    "objective": "hq-card-legs-nba",
+    "outcome": "evidence"
+   }
+  ],
+  "shipped": [
+   "PR #741 Write the office review and next week's priorities (shipped, evidence only) by Luke",
+   "PR #740 Audit the grading of recent results (shipped, evidence only) by Susie",
+   "PR #739 Find why the Championship misses (shipped, evidence only) by champ",
+   "PR #738 Card tennis legs: 8/17 against 13 expected (shipped, evidence only) by legs",
+   "PR #732 Card legs with the opposition priced 6 to 9 land below their chance (shipped, evidence only) by legs",
+   "PR #728 Card football legs: 39/61 against 43 expected (shipped, evidence only) by legs"
+  ],
+  "standups": 1,
+  "trend": [
+   {
+    "time": "2026-12-11T04:33:00.695048+00:00",
+    "listAcc": 0.8075,
+    "overallAcc": 0.5098
+   }
+  ],
+  "chats": [
+   {
+    "time": "2026-12-11T23:55:31.908825+00:00",
+    "spot": "the canteen",
+    "lines": [
+     {
+      "a": "chief",
+      "t": "We've got 7 objectives not yet on track."
+     },
+     {
+      "a": "ratings",
+      "t": "I own 'Strong tier hit rate'. A second pair of eyes on yesterday's misses would help."
+     },
+     {
+      "a": "auditor",
+      "t": "I'm on it after the 13:00 grading."
+     }
+    ]
+   },
+   {
+    "time": "2026-12-11T04:33:00.741752+00:00",
+    "spot": "the water cooler by Validation",
+    "lines": [
+     {
+      "a": "scout",
+      "t": "180 competitions swept and zero unrated fixtures."
+     },
+     {
+      "a": "ratings",
+      "t": "Great sweep, that makes my job much easier."
+     }
+    ]
+   },
+   {
+    "time": "2026-12-11T04:33:00.741769+00:00",
+    "spot": "the coffee bar",
+    "lines": [
+     {
+      "a": "sports",
+      "t": "Tennis is a different beast, surface matters so much."
+     },
+     {
+      "a": "experiment",
+      "t": "Agreed. Surface Elo is the next thing I want to test."
+     }
+    ]
+   },
+   {
+    "time": "2026-12-11T04:32:58.801200+00:00",
+    "spot": "the coffee bar",
+    "lines": [
+     {
+      "a": "chief",
+      "t": "How's the first stretch going, Priya?"
+     },
+     {
+      "a": "h1",
+      "t": "Good. My KPI is 'England Championship hit rate' and it's behind today."
+     },
+     {
+      "a": "auditor",
+      "t": "Shout if you need the graded misses, I keep them all."
+     }
+    ]
+   },
+   {
+    "time": "2026-12-11T04:32:58.706211+00:00",
+    "spot": "the canteen water cooler",
+    "lines": [
+     {
+      "a": "calib",
+      "t": "Lean tier is winning 61% vs 59% expected."
+     },
+     {
+      "a": "ratings",
+      "t": "So we're under-confident there. Could promote some Leans to Firm."
+     },
+     {
+      "a": "experiment",
+      "t": "Worth an experiment. I'll draft it for Friday."
+     }
+    ]
+   }
+  ],
+  "stats": {
+   "fixtures": 1344,
+   "competitions": 186,
+   "listPicks": 20,
+   "overallAcc": 0.51,
+   "listAcc": 0.8075,
+   "listN": 265,
+   "graded": 18528,
+   "logLoss": 1.0063,
+   "dayAcc": 0.5417,
+   "dayDate": "2026-12-11",
+   "tennisAcc": 0.6412,
+   "runsOk": 10,
+   "runsTotal": 10,
+   "tiers": [
+    {
+     "name": "Strong",
+     "k": 3,
+     "min": 0.7,
+     "n": 780,
+     "correct": 614,
+     "hit": 0.7872,
+     "expected": 0.774,
+     "reads": 615,
+     "readHit": 0.7885,
+     "expectedRead": 0.7742,
+     "drawnOut": 88
+    },
+    {
+     "name": "Firm",
+     "k": 2,
+     "min": 0.62,
+     "n": 1151,
+     "correct": 814,
+     "hit": 0.7072,
+     "expected": 0.6783,
+     "reads": 814,
+     "readHit": 0.7072,
+     "expectedRead": 0.6784,
+     "drawnOut": 194
+    },
+    {
+     "name": "Lean",
+     "k": 1,
+     "min": 0.55,
+     "n": 1870,
+     "correct": 1140,
+     "hit": 0.6096,
+     "expected": 0.594,
+     "reads": 1241,
+     "readHit": 0.6636,
+     "expectedRead": 0.6454,
+     "drawnOut": 413
+    },
+    {
+     "name": "No read",
+     "k": 0,
+     "min": 0.0,
+     "n": 14727,
+     "correct": 6881,
+     "hit": 0.4672,
+     "expected": 0.4436,
+     "reads": 9911,
+     "readHit": 0.673,
+     "expectedRead": 0.6624,
+     "drawnOut": 3755
+    }
+   ],
+   "bands": [
+    {
+     "from": 0.0,
+     "to": 0.4,
+     "n": 4281,
+     "hit": 0.3908,
+     "won": 1673,
+     "expected": 0.3751,
+     "reads": 2834,
+     "readHit": 0.662,
+     "expectedRead": 0.6543
+    },
+    {
+     "from": 0.4,
+     "to": 0.5,
+     "n": 7425,
+     "hit": 0.477,
+     "won": 3542,
+     "expected": 0.4458,
+     "reads": 5071,
+     "readHit": 0.683,
+     "expectedRead": 0.6685
+    },
+    {
+     "from": 0.5,
+     "to": 0.6,
+     "n": 4076,
+     "hit": 0.5601,
+     "won": 2283,
+     "expected": 0.5441,
+     "reads": 2723,
+     "readHit": 0.6681,
+     "expectedRead": 0.6583
+    },
+    {
+     "from": 0.6,
+     "to": 0.7,
+     "n": 1752,
+     "hit": 0.6678,
+     "won": 1170,
+     "expected": 0.6429,
+     "reads": 1171,
+     "readHit": 0.6684,
+     "expectedRead": 0.6446
+    },
+    {
+     "from": 0.7,
+     "to": 1.0,
+     "n": 994,
+     "hit": 0.7857,
+     "won": 781,
+     "expected": 0.7731,
+     "reads": 782,
+     "readHit": 0.7867,
+     "expectedRead": 0.7732
+    }
+   ],
+   "days": [
+    {
+     "date": "2026-12-11",
+     "acc": 0.5417,
+     "n": 72
+    },
+    {
+     "date": "2026-12-10",
+     "acc": 0.4839,
+     "n": 62
+    },
+    {
+     "date": "2026-12-09",
+     "acc": 0.4507,
+     "n": 71
+    },
+    {
+     "date": "2026-12-08",
+     "acc": 0.5437,
+     "n": 103
+    },
+    {
+     "date": "2026-12-07",
+     "acc": 0.5758,
+     "n": 66
+    },
+    {
+     "date": "2026-12-06",
+     "acc": 0.4929,
+     "n": 493
+    },
+    {
+     "date": "2026-12-05",
+     "acc": 0.519,
+     "n": 499
+    },
+    {
+     "date": "2026-12-04",
+     "acc": 0.4861,
+     "n": 144
+    },
+    {
+     "date": "2026-12-03",
+     "acc": 0.6667,
+     "n": 87
+    },
+    {
+     "date": "2026-12-02",
+     "acc": 0.4921,
+     "n": 126
+    },
+    {
+     "date": "2026-12-01",
+     "acc": 0.5347,
+     "n": 101
+    },
+    {
+     "date": "2026-11-30",
+     "acc": 0.4493,
+     "n": 69
+    },
+    {
+     "date": "2026-11-29",
+     "acc": 0.5347,
+     "n": 490
+    },
+    {
+     "date": "2026-11-28",
+     "acc": 0.5277,
+     "n": 578
+    }
+   ],
+   "weak": [
+    {
+     "name": "Italy Serie D - Girone C",
+     "acc": 0.3333,
+     "n": 90
+    },
+    {
+     "name": "Colombia Primera B",
+     "acc": 0.3429,
+     "n": 70
+    },
+    {
+     "name": "Ecuador Liga Pro",
+     "acc": 0.3649,
+     "n": 74
+    },
+    {
+     "name": "China League Two",
+     "acc": 0.3662,
+     "n": 71
+    },
+    {
+     "name": "Venezuela Primera Divisi\u00f3n",
+     "acc": 0.3721,
+     "n": 43
+    }
+   ],
+   "top": [
+    {
+     "m": "Struga v Bashkimi Kumanovo",
+     "c": 0.9141,
+     "lg": "af.371"
+    },
+    {
+     "m": "Benfica v Tondela",
+     "c": 0.9059,
+     "lg": "pt.cup"
+    },
+    {
+     "m": "Lijabatho v Machokha",
+     "c": 0.9044,
+     "lg": "af.962"
+    },
+    {
+     "m": "Al Kuwait v Al Fahaheel",
+     "c": 0.9012,
+     "lg": "af.330"
+    },
+    {
+     "m": "Al Qadsiah v Al Fateh",
+     "c": 0.8382,
+     "lg": "sa.1"
+    },
+    {
+     "m": "FC Porto v CF Estrela da Amadora",
+     "c": 0.8382,
+     "lg": "pt.1"
+    },
+    {
+     "m": "PSV v Telstar 1963",
+     "c": 0.8378,
+     "lg": "nl.1"
+    },
+    {
+     "m": "Tre Penne v Libertas",
+     "c": 0.8321,
+     "lg": "af.404"
+    }
+   ]
+  },
+  "outcomes": {
+   "days": 7,
+   "merged": 22,
+   "count": {
+    "model": 1,
+    "data": 0,
+    "tests": 0,
+    "evidence": 21
+   },
+   "items": [
+    {
+     "n": 741,
+     "title": "Write the office review and next week's priorities",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/741",
+     "owner": "chief",
+     "outcome": "evidence"
+    },
+    {
+     "n": 740,
+     "title": "Audit the grading of recent results",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/740",
+     "owner": "auditor",
+     "outcome": "evidence"
+    },
+    {
+     "n": 739,
+     "title": "Find why the Championship misses",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/739",
+     "owner": "champ",
+     "outcome": "evidence"
+    },
+    {
+     "n": 738,
+     "title": "Card tennis legs: 8/17 against 13 expected",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/738",
+     "owner": "legs",
+     "outcome": "evidence"
+    },
+    {
+     "n": 732,
+     "title": "Card legs with the opposition priced 6 to 9 land below their chance",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/732",
+     "owner": "legs",
+     "outcome": "evidence"
+    },
+    {
+     "n": 728,
+     "title": "Card football legs: 39/61 against 43 expected",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/728",
+     "owner": "legs",
+     "outcome": "evidence"
+    },
+    {
+     "n": 727,
+     "title": "Card legs priced 1.0-1.3 land below their chance",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/727",
+     "owner": "value",
+     "outcome": "evidence"
+    },
+    {
+     "n": 719,
+     "title": "Lift the weakest of the other sports",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/719",
+     "owner": "sports",
+     "outcome": "evidence"
+    },
+    {
+     "n": 718,
+     "title": "Football 50-55% band lands over its quote",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/718",
+     "owner": "calib",
+     "outcome": "evidence"
+    },
+    {
+     "n": 715,
+     "title": "Find which legs land at or above their quote",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/715",
+     "owner": "legs",
+     "outcome": "evidence"
+    },
+    {
+     "n": 714,
+     "title": "Test whether the model has any edge over bookmaker prices",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/714",
+     "owner": "value",
+     "outcome": "evidence"
+    },
+    {
+     "n": 706,
+     "title": "Card nba legs: 38/57 against 42 expected",
+     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/706",
+     "owner": "legs",
+     "outcome": "evidence"
+    }
+   ]
+  },
+  "backlog": [
+   {
+    "key": "hq-card-legs-tennis",
+    "owner": "legs",
+    "title": "Card tennis legs: 8/17 against 13 expected",
+    "score": 8.85,
+    "metric": "card"
+   },
+   {
+    "key": "hq-card-return",
+    "owner": "accas",
+    "title": "The Card returns 0.592 a unit over 49 groups",
+    "score": 8.08,
+    "metric": "card"
+   },
+   {
+    "key": "hq-card-empty-days",
+    "owner": "accas",
+    "title": "14 of 39 Card days had no full-rule group",
+    "score": 8.0,
+    "metric": "card"
+   },
+   {
+    "key": "hq-card-price-1.3",
+    "owner": "value",
+    "title": "Card legs priced 1.3-1.6 land below their chance",
+    "score": 5.22,
+    "metric": "card"
+   },
+   {
+    "key": "hq-reserve-other-sports",
+    "owner": "curator",
+    "title": "Reserve (other sports) landing below its quotes",
+    "score": 5.08,
+    "metric": "honesty"
+   },
+   {
+    "key": "hq-card-opp-0",
+    "owner": "legs",
+    "title": "Card legs with the opposition priced under 6 land below their chance",
+    "score": 4.97,
+    "metric": "card"
+   },
+   {
+    "key": "hq-band-50",
+    "owner": "calib",
+    "title": "Football 50-55% band lands over its quote",
+    "score": 4.82,
+    "metric": "honesty"
+   },
+   {
+    "key": "hq-card-legs-nba",
+    "owner": "legs",
+    "title": "Card nba legs: 38/57 against 42 expected",
+    "score": 3.36,
+    "metric": "card"
+   }
+  ],
+  "siteObjectives": {
+   "card": {
+    "groups": 49,
+    "won": 12,
+    "return": 0.592,
+    "gap": {
+     "n": 49,
+     "won": 12,
+     "expected": 18.5,
+     "z": -1.93,
+     "quoted": 0.3771,
+     "landed": 0.2449
+    },
+    "emptyDays": 14,
+    "closingMovePct": 0.85
+   },
+   "list": {
+    "football": {
+     "n": 95,
+     "won": 76,
+     "expected": 78.5,
+     "z": -0.67,
+     "quoted": 0.8258,
+     "landed": 0.8
+    },
+    "tennis": {
+     "n": 31,
+     "won": 27,
+     "expected": 26.0,
+     "z": 0.5,
+     "quoted": 0.8386,
+     "landed": 0.871
+    },
+    "nba": {
+     "n": 9,
+     "won": 7,
+     "expected": 7.5,
+     "z": -0.41,
+     "quoted": 0.8296,
+     "landed": 0.7778
+    },
+    "ncaab": {
+     "n": 205,
+     "won": 187,
+     "expected": 189.8,
+     "z": -0.74,
+     "quoted": 0.9257,
+     "landed": 0.9122
+    },
+    "nfl": {
+     "n": 3,
+     "won": 3,
+     "expected": 2.6,
+     "z": 0.7,
+     "quoted": 0.8629,
+     "landed": 1.0
+    },
+    "rugby": {
+     "n": 4,
+     "won": 4,
+     "expected": 3.6,
+     "z": 0.71,
+     "quoted": 0.8912,
+     "landed": 1.0
+    }
+   },
+   "listAll": {
+    "n": 347,
+    "won": 304,
+    "expected": 307.8,
+    "z": -0.66,
+    "quoted": 0.8871,
+    "landed": 0.8761
+   },
+   "honesty": {
+    "worstBand": {
+     "n": 1074,
+     "won": 604,
+     "expected": 564.5,
+     "z": 2.41,
+     "quoted": 0.5256,
+     "landed": 0.5624,
+     "band": "50-55%"
+    }
+   },
+   "coverage": {
+    "fixtures": 1318,
+    "unrated": 0
+   }
+  },
+  "next": [
+   "Card tennis legs: 8/17 against 13 expected \u00b7 legs",
+   "The Card returns 0.592 a unit over 49 groups \u00b7 accas",
+   "14 of 39 Card days had no full-rule group \u00b7 accas",
+   "Strong tier hit rate \u00b7 ratings",
+   "Tennis hit vs expected \u00b7 sports"
+  ]
+ },
+ {
   "id": 1796774136913,
   "time": "2026-12-08T23:55:36.913397+00:00",
   "period": "day",
