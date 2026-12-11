@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T13:51+00:00",
+ "generated": "2026-12-11T04:33+00:00",
  "window": 28,
- "since": "2026-11-11",
+ "since": "2026-11-13",
  "objectives": {
   "card": {
    "groups": 49,
@@ -15,25 +15,25 @@
     "quoted": 0.3771,
     "landed": 0.2449
    },
-   "emptyDays": 13,
+   "emptyDays": 14,
    "closingMovePct": 0.85
   },
   "list": {
    "football": {
-    "n": 98,
-    "won": 80,
-    "expected": 81.1,
-    "z": -0.3,
-    "quoted": 0.8276,
-    "landed": 0.8163
+    "n": 95,
+    "won": 76,
+    "expected": 78.5,
+    "z": -0.67,
+    "quoted": 0.8258,
+    "landed": 0.8
    },
    "tennis": {
-    "n": 30,
+    "n": 31,
     "won": 27,
-    "expected": 25.2,
-    "z": 0.92,
-    "quoted": 0.8387,
-    "landed": 0.9
+    "expected": 26.0,
+    "z": 0.5,
+    "quoted": 0.8386,
+    "landed": 0.871
    },
    "nba": {
     "n": 9,
@@ -44,12 +44,12 @@
     "landed": 0.7778
    },
    "ncaab": {
-    "n": 198,
-    "won": 179,
-    "expected": 183.2,
-    "z": -1.16,
-    "quoted": 0.9254,
-    "landed": 0.904
+    "n": 205,
+    "won": 187,
+    "expected": 189.8,
+    "z": -0.74,
+    "quoted": 0.9257,
+    "landed": 0.9122
    },
    "nfl": {
     "n": 3,
@@ -69,26 +69,26 @@
    }
   },
   "listAll": {
-   "n": 342,
-   "won": 300,
-   "expected": 303.1,
-   "z": -0.54,
-   "quoted": 0.8863,
-   "landed": 0.8772
+   "n": 347,
+   "won": 304,
+   "expected": 307.8,
+   "z": -0.66,
+   "quoted": 0.8871,
+   "landed": 0.8761
   },
   "honesty": {
    "worstBand": {
-    "n": 1067,
-    "won": 600,
-    "expected": 560.8,
+    "n": 1074,
+    "won": 604,
+    "expected": 564.5,
     "z": 2.41,
     "quoted": 0.5256,
-    "landed": 0.5623,
+    "landed": 0.5624,
     "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1333,
+   "fixtures": 1318,
    "unrated": 0
   }
  },
@@ -128,14 +128,14 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "13 of 38 Card days had no full-rule group",
-   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-03, 2026-12-07, 2026-12-09. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "title": "14 of 39 Card days had no full-rule group",
+   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-03, 2026-12-07, 2026-12-09, 2026-12-10. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 38,
+    "n": 39,
     "won": 25,
-    "expected": 38.0,
+    "expected": 39.0,
     "quoted": 1.0,
-    "landed": 0.658,
+    "landed": 0.641,
     "z": -4.0
    },
    "metric": "card",
@@ -158,6 +158,22 @@
    "score": 5.22
   },
   {
+   "key": "hq-reserve-other-sports",
+   "owner": "curator",
+   "title": "Reserve (other sports) landing below its quotes",
+   "brief": "Other Sports reserve picks over the last 28 days: 235 of 360 landed (65%) against 263.2 expected (73% quoted), z -3.4. Find which bands or competitions carry the gap and whether the reserve should exclude them.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "evidence": {
+    "n": 360,
+    "won": 235,
+    "expected": 263.2,
+    "z": -3.39,
+    "quoted": 0.731,
+    "landed": 0.6528
+   },
+   "metric": "honesty",
+   "score": 5.08
+  },
+  {
    "key": "hq-card-opp-0",
    "owner": "legs",
    "title": "Card legs with the opposition priced under 6 land below their chance",
@@ -177,49 +193,17 @@
    "key": "hq-band-50",
    "owner": "calib",
    "title": "Football 50-55% band lands over its quote",
-   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 50-55%: 600 of 1067 landed (56%) against 560.8 expected (53% quoted), z +2.4. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 50-55%: 604 of 1074 landed (56%) against 564.5 expected (53% quoted), z +2.4. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 1067,
-    "won": 600,
-    "expected": 560.8,
+    "n": 1074,
+    "won": 604,
+    "expected": 564.5,
     "z": 2.41,
     "quoted": 0.5256,
-    "landed": 0.5623
+    "landed": 0.5624
    },
    "metric": "honesty",
    "score": 4.82
-  },
-  {
-   "key": "hq-reserve-other-sports",
-   "owner": "curator",
-   "title": "Reserve (other sports) landing below its quotes",
-   "brief": "Other Sports reserve picks over the last 28 days: 264 of 395 landed (67%) against 289.0 expected (73% quoted), z -2.9. Find which bands or competitions carry the gap and whether the reserve should exclude them.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
-   "evidence": {
-    "n": 395,
-    "won": 264,
-    "expected": 289.0,
-    "z": -2.88,
-    "quoted": 0.7317,
-    "landed": 0.6684
-   },
-   "metric": "honesty",
-   "score": 4.32
-  },
-  {
-   "key": "hq-list-ncaab",
-   "owner": "sports",
-   "title": "Daily List college basketball: 179/198 against 183 expected",
-   "brief": "Over the last 28 days the college basketball Daily List picks: 179 of 198 landed (90%) against 183.2 expected (93% quoted), z -1.2. The List promises at least 80% and quotes that match what lands. Find where the shortfall sits (league or tournament, 5-point band, home or away pick, Celtic's Law, early season) and whether the bar or the quote is wrong. Suspects from the site README: the cumulative tested rate shown on rows (own-band rates are stricter), and tier-2 leagues at a 75% bar. If a stricter admission rule would have landed 80% on history, ship it.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
-   "evidence": {
-    "n": 198,
-    "won": 179,
-    "expected": 183.2,
-    "z": -1.16,
-    "quoted": 0.9254,
-    "landed": 0.904
-   },
-   "metric": "list",
-   "score": 3.48
   },
   {
    "key": "hq-card-legs-nba",
@@ -270,6 +254,22 @@
    "score": 3.08
   },
   {
+   "key": "hq-legs-tennis",
+   "owner": "legs",
+   "title": "Tennis legs: 44/70 against 51 expected",
+   "brief": "Tennis legs in the Odds tab's groups since 2026-10-19: 44 of 70 landed (63%) against 51.4 expected (73% quoted), z -2.0. Find which kind of tennis leg falls short (competition tier, tested band, home or away, price) and replay a selection rule that leaves it out.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "evidence": {
+    "n": 70,
+    "won": 44,
+    "expected": 51.4,
+    "z": -2.04,
+    "quoted": 0.7346,
+    "landed": 0.6286
+   },
+   "metric": "groups",
+   "score": 3.06
+  },
+  {
    "key": "hq-card-legs-football",
    "owner": "legs",
    "title": "Card football legs: 39/61 against 43 expected",
@@ -300,22 +300,6 @@
    },
    "metric": "card",
    "score": 2.97
-  },
-  {
-   "key": "hq-legs-tennis",
-   "owner": "legs",
-   "title": "Tennis legs: 43/68 against 50 expected",
-   "brief": "Tennis legs in the Odds tab's groups since 2026-10-19: 43 of 68 landed (63%) against 50.0 expected (74% quoted), z -2.0. Find which kind of tennis leg falls short (competition tier, tested band, home or away, price) and replay a selection rule that leaves it out.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
-   "evidence": {
-    "n": 68,
-    "won": 43,
-    "expected": 50.0,
-    "z": -1.96,
-    "quoted": 0.7358,
-    "landed": 0.6324
-   },
-   "metric": "groups",
-   "score": 2.94
   },
   {
    "key": "hq-price-1.3",
