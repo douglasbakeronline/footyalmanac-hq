@@ -651,8 +651,20 @@
    "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-12T04:23:48.737704+00:00",
+ "fetched": "2026-12-12T05:02:15.567658+00:00",
  "commits": [
+  {
+   "sha": "6fa7430",
+   "msg": "Card: the maximin builder read and left out (note only) (#754)",
+   "date": "2026-12-12T05:01:13Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/6fa7430568df65ffa6acc9095828a3c94a1966c6"
+  },
+  {
+   "sha": "081883e",
+   "msg": "Archive predictions and record for 2026-12-12 [skip ci]",
+   "date": "2026-12-12T04:40:35Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/081883e2bcbcab01b00c067a828c06115f469f18"
+  },
   {
    "sha": "264c94f",
    "msg": "Archive predictions and record for 2026-12-12 [skip ci]",
@@ -760,80 +772,68 @@
    "msg": "Archive predictions and record for 2026-12-11 [skip ci]",
    "date": "2026-12-11T09:14:29Z",
    "url": "https://github.com/douglasbakeronline/footyalmanac/commit/3d1f414f2f3b6ab2c91fd06bd07362de44e66dd7"
-  },
-  {
-   "sha": "bc1f209",
-   "msg": "Every emailed pick and slip tracked from the first send (#745)",
-   "date": "2026-12-11T09:06:45Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/bc1f209a44edda3d8fcfac2542da0b97a5f72d4a"
-  },
-  {
-   "sha": "23dc229",
-   "msg": "Archive predictions and record for 2026-12-11 [skip ci]",
-   "date": "2026-12-11T08:25:04Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/23dc2299936f08f2256ff0c45dcf60e2a6047e94"
   }
  ],
  "runs": [
   {
-   "conclusion": "",
-   "createdAt": "2026-12-12T04:18:38Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48929998940"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-12T04:07:02Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48928907090"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-12T03:13:15Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48923813264"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-12T02:36:41Z",
-   "name": "Card review",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48920219308"
-  },
-  {
    "conclusion": "skipped",
-   "createdAt": "2026-12-12T02:21:45Z",
-   "name": "CEO",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48918697668"
-  },
-  {
-   "conclusion": "skipped",
-   "createdAt": "2026-12-12T02:21:45Z",
+   "createdAt": "2026-12-12T05:01:24Z",
    "name": "Claude",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48918697645"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-12T02:20:24Z",
-   "name": "Office merge window",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48918553335"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-12T01:02:36Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48910109566"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933918405"
   },
   {
    "conclusion": "skipped",
-   "createdAt": "2026-12-12T00:55:47Z",
+   "createdAt": "2026-12-12T05:01:24Z",
    "name": "CEO",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48909299733"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933918299"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T05:01:16Z",
+   "name": "Release tags",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933904973"
   },
   {
    "conclusion": "skipped",
-   "createdAt": "2026-12-12T00:55:47Z",
+   "createdAt": "2026-12-12T04:54:24Z",
+   "name": "CEO",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933291203"
+  },
+  {
+   "conclusion": "skipped",
+   "createdAt": "2026-12-12T04:54:24Z",
    "name": "Claude",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48909299525"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933291140"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T04:54:23Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933289307"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T04:54:23Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933289261"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T04:54:20Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48933284934"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T04:45:46Z",
+   "name": "Card legs history",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48932507678"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-12T04:45:46Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/48932507659"
   }
  ]
 }
