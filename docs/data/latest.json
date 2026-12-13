@@ -1,36 +1,36 @@
 {
- "id": 1797133981507,
- "time": "2026-12-13T03:53:01.507578+00:00",
- "trigger": "work",
+ "id": 1797138265600,
+ "time": "2026-12-13T05:04:25.600083+00:00",
+ "trigger": "scheduled 04:00",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 287 of 329 landed against 292 expected (87% landed, 89% quoted); widest football band gap 50-55%: 56% landed v 53% quoted (z +2.5); 1,278 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 298 of 339 landed against 302 expected (88% landed, 89% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.6); 1,214 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 8/17 against 13 expected. Dev work: PR #741 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "scout",
-   "yesterday": "Swept 1213 football fixtures across 172 competitions for 2026-12-13, plus 361 other-sport and 16 tennis matches.",
+   "yesterday": "Swept 1214 football fixtures across 173 competitions for 2026-12-13, plus 361 other-sport and 16 tennis matches.",
    "today": "Next sweep at 13:00 for late-added fixtures and kick-off changes. Dev work: PR #759 Add a free data source for an uncovered league (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "quality",
-   "yesterday": "0 unrated fixtures in today's slate; 172 competitions matched to a rated team pool.",
+   "yesterday": "0 unrated fixtures in today's slate; 173 competitions matched to a rated team pool.",
    "today": "Recheck club-name matching for new API-Football leagues. Dev work: PR #757 Check today's fixtures for duplicates, wrong dates and doubtful name matches (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "source",
-   "yesterday": "Coverage is API-Football plus free sources; 10/10 recent builds pulled data cleanly.",
+   "yesterday": "Coverage is API-Football plus free sources; 9/10 recent builds pulled data cleanly.",
    "today": "Watch API rate limits during the 03:00 and 13:00 sweeps. Dev work: PR #758 Make one data source fail more gracefully (shipped, fixed data or grading).",
    "blockers": "None."
   },
   {
    "agent": "ratings",
    "yesterday": "Calibration refit 2026-11-23: log loss 1.006 vs shipped 1.0069 (delta -0.0009).",
-   "today": "Rate today's 1213 fixtures; overall log loss is 1.0052. Dev work: PR #767 Test one ratings improvement (checking).",
+   "today": "Rate today's 1214 fixtures; overall log loss is 1.0052. Dev work: PR #767 Test one ratings improvement (checking).",
    "blockers": "None."
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "agent": "sports",
-   "yesterday": "Other sports: NFL 92/147, MLB 27/40, NBA 229/359, RUGBY 92/127, CFB 352/504, NCAAB 1419/1894, WNBA 9/11. Tennis 64% over 1589 matches (expected 64%).",
+   "yesterday": "Other sports: NFL 92/147, MLB 27/40, NBA 232/363, RUGBY 92/127, CFB 352/504, NCAAB 1422/1898, WNBA 9/11. Tennis 64% over 1589 matches (expected 64%).",
    "today": "Build up NBA and rugby graded history before they go on the board. Dev work: PR #750 Baseball (MLB) landing above its quotes (shipped, evidence only).",
    "blockers": "None."
   },
@@ -65,7 +65,7 @@
   },
   {
    "agent": "engineer",
-   "yesterday": "10/10 recent 'Rebuild and publish' runs green.",
+   "yesterday": "9/10 recent 'Rebuild and publish' runs green.",
    "today": "Keep the build ahead of the 03:00 sweep. Dev work: PR #756 Add tests for the least-tested module (shipped, tests only).",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.8723,
+   "actual": 0.8791,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": -0.014700000000000046,
+   "actual": -0.012600000000000056,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -153,7 +153,7 @@
   {
    "owner": "scout",
    "name": "Competitions covered today",
-   "actual": 172,
+   "actual": 173,
    "target": 150,
    "fmt": "num",
    "higher": true,
@@ -171,20 +171,20 @@
   {
    "owner": "source",
    "name": "Clean data pulls (last 10)",
-   "actual": 1.0,
+   "actual": 0.9,
    "target": 0.95,
    "fmt": "pct",
    "higher": true,
-   "status": "on track"
+   "status": "at risk"
   },
   {
    "owner": "engineer",
    "name": "Builds green (last 10)",
-   "actual": 1.0,
+   "actual": 0.9,
    "target": 1.0,
    "fmt": "pct",
    "higher": true,
-   "status": "on track"
+   "status": "behind"
   },
   {
    "owner": "sports",
@@ -294,15 +294,15 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "15 of 40 Card days had no full-rule group",
+   "title": "16 of 41 Card days had no full-rule group",
    "score": 8.0,
    "metric": "card"
   },
   {
-   "key": "hq-reserve-other-sports",
-   "owner": "curator",
-   "title": "Reserve (other sports) landing below its quotes",
-   "score": 5.38,
+   "key": "hq-band-65",
+   "owner": "calib",
+   "title": "Football 65-70% band lands over its quote",
+   "score": 5.24,
    "metric": "honesty"
   },
   {
@@ -313,18 +313,18 @@
    "metric": "card"
   },
   {
-   "key": "hq-band-50",
-   "owner": "calib",
-   "title": "Football 50-55% band lands over its quote",
-   "score": 4.98,
-   "metric": "honesty"
-  },
-  {
    "key": "hq-card-opp-0",
    "owner": "legs",
    "title": "Card legs with the opposition priced under 6 land below their chance",
    "score": 4.97,
    "metric": "card"
+  },
+  {
+   "key": "hq-reserve-other-sports",
+   "owner": "curator",
+   "title": "Reserve (other sports) landing below its quotes",
+   "score": 4.88,
+   "metric": "honesty"
   },
   {
    "key": "hq-card-legs-nba",
@@ -347,80 +347,80 @@
     "quoted": 0.3771,
     "landed": 0.2449
    },
-   "emptyDays": 15,
+   "emptyDays": 16,
    "closingMovePct": 0.85
   },
   "list": {
    "football": {
-    "n": 93,
+    "n": 92,
     "won": 74,
-    "expected": 76.8,
-    "z": -0.77,
-    "quoted": 0.8255,
-    "landed": 0.7957
+    "expected": 76.0,
+    "z": -0.57,
+    "quoted": 0.8264,
+    "landed": 0.8043
    },
    "tennis": {
-    "n": 30,
-    "won": 26,
-    "expected": 25.2,
-    "z": 0.39,
-    "quoted": 0.8406,
-    "landed": 0.8667
+    "n": 29,
+    "won": 25,
+    "expected": 24.5,
+    "z": 0.28,
+    "quoted": 0.8436,
+    "landed": 0.8621
    },
    "nba": {
-    "n": 10,
-    "won": 6,
-    "expected": 8.3,
-    "z": -1.93,
-    "quoted": 0.8293,
-    "landed": 0.6
+    "n": 9,
+    "won": 5,
+    "expected": 7.5,
+    "z": -2.19,
+    "quoted": 0.8294,
+    "landed": 0.5556
    },
    "ncaab": {
-    "n": 190,
-    "won": 175,
-    "expected": 176.2,
-    "z": -0.35,
-    "quoted": 0.9275,
-    "landed": 0.9211
+    "n": 201,
+    "won": 187,
+    "expected": 187.0,
+    "z": -0.01,
+    "quoted": 0.9306,
+    "landed": 0.9303
    },
    "nfl": {
-    "n": 3,
-    "won": 3,
-    "expected": 2.6,
-    "z": 0.7,
-    "quoted": 0.8629,
+    "n": 1,
+    "won": 1,
+    "expected": 0.9,
+    "z": 0.38,
+    "quoted": 0.8764,
     "landed": 1.0
    },
    "rugby": {
-    "n": 3,
-    "won": 3,
-    "expected": 2.7,
-    "z": 0.53,
-    "quoted": 0.9139,
-    "landed": 1.0
+    "n": 7,
+    "won": 6,
+    "expected": 6.4,
+    "z": -0.56,
+    "quoted": 0.9155,
+    "landed": 0.8571
    }
   },
   "listAll": {
-   "n": 329,
-   "won": 287,
-   "expected": 291.8,
-   "z": -0.86,
-   "quoted": 0.887,
-   "landed": 0.8723
+   "n": 339,
+   "won": 298,
+   "expected": 302.3,
+   "z": -0.77,
+   "quoted": 0.8917,
+   "landed": 0.8791
   },
   "honesty": {
    "worstBand": {
-    "n": 1079,
-    "won": 608,
-    "expected": 567.1,
-    "z": 2.49,
-    "quoted": 0.5256,
-    "landed": 0.5635,
-    "band": "50-55%"
+    "n": 5204,
+    "won": 3605,
+    "expected": 3516.5,
+    "z": 2.62,
+    "quoted": 0.6757,
+    "landed": 0.6927,
+    "band": "65-70%"
    }
   },
   "coverage": {
-   "fixtures": 1278,
+   "fixtures": 1214,
    "unrated": 0
   }
  },
@@ -691,8 +691,8 @@
   "Weakest league: Italy Serie D - Girone C at 33% over 90 games"
  ],
  "stats": {
-  "fixtures": 1213,
-  "competitions": 172,
+  "fixtures": 1214,
+  "competitions": 173,
   "listPicks": 17,
   "overallAcc": 0.5112,
   "listAcc": 0.8125,
@@ -702,7 +702,7 @@
   "dayAcc": 0.5474,
   "dayDate": "2026-12-12",
   "tennisAcc": 0.64,
-  "runsOk": 10,
+  "runsOk": 9,
   "runsTotal": 10,
   "tiers": [
    {
