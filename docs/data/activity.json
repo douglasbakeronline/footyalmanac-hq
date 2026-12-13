@@ -1,6 +1,19 @@
 {
  "prs": [
   {
+   "n": 779,
+   "title": "[value] Legs priced 1.3-1.6 land below their chance",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/779",
+   "owner": "value",
+   "platform": "office",
+   "status": "checking",
+   "opened": "2026-12-13T22:09:50Z",
+   "merged": null,
+   "closed": null,
+   "objective": "hq-price-1.3",
+   "outcome": null
+  },
+  {
    "n": 773,
    "title": "[calib] Football 65-70% band lands over its quote",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/773",
@@ -636,22 +649,9 @@
    "closed": "2026-12-01T08:51:54Z",
    "objective": "value-edge",
    "outcome": "evidence"
-  },
-  {
-   "n": 615,
-   "title": "[experiment] Italy Serie D - Girone C lands below its quotes",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/615",
-   "owner": "experiment",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-11-30T19:50:19Z",
-   "merged": "2026-11-30T19:54:29Z",
-   "closed": "2026-11-30T19:54:29Z",
-   "objective": "hq-league-af.428",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-13T22:00:19.443734+00:00",
+ "fetched": "2026-12-13T22:16:02.433920+00:00",
  "commits": [
   {
    "sha": "c6a1b9b",
@@ -776,6 +776,24 @@
  ],
  "runs": [
   {
+   "conclusion": "success",
+   "createdAt": "2026-12-13T22:09:53Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49170632469"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-13T22:09:53Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49170632421"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-13T22:09:47Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49170621877"
+  },
+  {
    "conclusion": "",
    "createdAt": "2026-12-13T22:00:05Z",
    "name": "Office agents",
@@ -816,24 +834,6 @@
    "createdAt": "2026-12-13T20:50:32Z",
    "name": "Claude",
    "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49162155970"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-13T20:50:20Z",
-   "name": "Release tags",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49162132625"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-13T20:50:20Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49162132623"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-13T20:43:18Z",
-   "name": "Evaluation",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49161390336"
   }
  ]
 }
