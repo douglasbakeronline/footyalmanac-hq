@@ -1,11 +1,11 @@
 {
- "id": 1797217861478,
- "time": "2026-12-14T03:11:01.478242+00:00",
- "trigger": "work",
+ "id": 1797221366593,
+ "time": "2026-12-14T04:09:26.593317+00:00",
+ "trigger": "scheduled 04:00",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 298 of 339 landed against 302 expected (88% landed, 89% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.6); 1,214 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 311 of 352 landed against 314 expected (88% landed, 89% quoted); widest football band gap 50-55%: 57% landed v 53% quoted (z +2.7); 1,119 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 8/17 against 13 expected. Dev work: PR #741 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
@@ -107,17 +107,17 @@
   },
   {
    "agent": "chief",
-   "yesterday": "Shout-out: Oscar for 'Legs with a live price', ahead of target.",
+   "yesterday": "Shout-out: Luke for 'List landed minus quoted', ahead of target.",
    "today": "Keep encouraging each other: every objective owner posts one learning in the playback.",
    "blockers": "None.",
-   "kudos": "h2"
+   "kudos": "chief"
   }
  ],
  "objectives": [
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.8791,
+   "actual": 0.8835,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": -0.012600000000000056,
+   "actual": -0.009300000000000086,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -268,7 +268,7 @@
    "status": "on track"
   }
  ],
- "star": "h2",
+ "star": "chief",
  "wins": [
   "Lijabatho v Machokha (91%) finished 3-1",
   "PSV v Telstar 1963 (84%) finished 4-1",
@@ -285,79 +285,79 @@
    "metric": "card"
   },
   {
-   "key": "hq-card-return",
-   "owner": "accas",
-   "title": "The Card returns 0.592 a unit over 49 groups",
-   "score": 8.08,
-   "metric": "card"
-  },
-  {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "16 of 41 Card days had no full-rule group",
+   "title": "16 of 42 Card days had no full-rule group",
    "score": 8.0,
    "metric": "card"
   },
   {
-   "key": "hq-band-65",
+   "key": "hq-card-return",
+   "owner": "accas",
+   "title": "The Card returns 0.645 a unit over 50 groups",
+   "score": 7.55,
+   "metric": "card"
+  },
+  {
+   "key": "hq-band-50",
    "owner": "calib",
-   "title": "Football 65-70% band lands over its quote",
-   "score": 5.24,
+   "title": "Football 50-55% band lands over its quote",
+   "score": 5.34,
+   "metric": "honesty"
+  },
+  {
+   "key": "hq-reserve-other-sports",
+   "owner": "curator",
+   "title": "Reserve (other sports) landing below its quotes",
+   "score": 5.13,
    "metric": "honesty"
   },
   {
    "key": "hq-card-price-1.3",
    "owner": "value",
    "title": "Card legs priced 1.3-1.6 land below their chance",
-   "score": 5.22,
+   "score": 4.62,
    "metric": "card"
   },
   {
    "key": "hq-card-opp-0",
    "owner": "legs",
    "title": "Card legs with the opposition priced under 6 land below their chance",
-   "score": 4.97,
+   "score": 4.25,
    "metric": "card"
-  },
-  {
-   "key": "hq-reserve-other-sports",
-   "owner": "curator",
-   "title": "Reserve (other sports) landing below its quotes",
-   "score": 4.88,
-   "metric": "honesty"
   },
   {
    "key": "hq-card-legs-nba",
    "owner": "legs",
-   "title": "Card nba legs: 38/57 against 42 expected",
-   "score": 3.36,
+   "title": "Card nba legs: 39/58 against 42 expected",
+   "score": 3.12,
    "metric": "card"
   }
  ],
  "siteObjectives": {
   "card": {
-   "groups": 49,
-   "won": 12,
-   "return": 0.592,
+   "groups": 50,
+   "won": 13,
+   "return": 0.645,
    "gap": {
-    "n": 49,
-    "won": 12,
-    "expected": 18.5,
-    "z": -1.93,
-    "quoted": 0.3771,
-    "landed": 0.2449
+    "n": 50,
+    "won": 13,
+    "expected": 18.8,
+    "z": -1.71,
+    "quoted": 0.3763,
+    "landed": 0.26
    },
    "emptyDays": 16,
-   "closingMovePct": 0.85
+   "closingMovePct": 0.8
   },
   "list": {
    "football": {
-    "n": 92,
-    "won": 74,
-    "expected": 76.0,
-    "z": -0.57,
-    "quoted": 0.8264,
-    "landed": 0.8043
+    "n": 93,
+    "won": 75,
+    "expected": 76.8,
+    "z": -0.51,
+    "quoted": 0.8262,
+    "landed": 0.8065
    },
    "tennis": {
     "n": 29,
@@ -368,59 +368,59 @@
     "landed": 0.8621
    },
    "nba": {
-    "n": 9,
-    "won": 5,
-    "expected": 7.5,
-    "z": -2.19,
-    "quoted": 0.8294,
-    "landed": 0.5556
+    "n": 8,
+    "won": 4,
+    "expected": 6.6,
+    "z": -2.5,
+    "quoted": 0.8307,
+    "landed": 0.5
    },
    "ncaab": {
-    "n": 201,
-    "won": 187,
-    "expected": 187.0,
-    "z": -0.01,
-    "quoted": 0.9306,
-    "landed": 0.9303
+    "n": 211,
+    "won": 197,
+    "expected": 196.4,
+    "z": 0.16,
+    "quoted": 0.9308,
+    "landed": 0.9336
    },
    "nfl": {
-    "n": 1,
-    "won": 1,
-    "expected": 0.9,
-    "z": 0.38,
-    "quoted": 0.8764,
+    "n": 3,
+    "won": 3,
+    "expected": 2.6,
+    "z": 0.66,
+    "quoted": 0.8746,
     "landed": 1.0
    },
    "rugby": {
-    "n": 7,
-    "won": 6,
-    "expected": 6.4,
-    "z": -0.56,
-    "quoted": 0.9155,
-    "landed": 0.8571
+    "n": 8,
+    "won": 7,
+    "expected": 7.3,
+    "z": -0.37,
+    "quoted": 0.9119,
+    "landed": 0.875
    }
   },
   "listAll": {
-   "n": 339,
-   "won": 298,
-   "expected": 302.3,
-   "z": -0.77,
-   "quoted": 0.8917,
-   "landed": 0.8791
+   "n": 352,
+   "won": 311,
+   "expected": 314.3,
+   "z": -0.58,
+   "quoted": 0.8928,
+   "landed": 0.8835
   },
   "honesty": {
    "worstBand": {
-    "n": 5204,
-    "won": 3605,
-    "expected": 3516.5,
-    "z": 2.62,
-    "quoted": 0.6757,
-    "landed": 0.6927,
-    "band": "65-70%"
+    "n": 1143,
+    "won": 646,
+    "expected": 600.9,
+    "z": 2.67,
+    "quoted": 0.5257,
+    "landed": 0.5652,
+    "band": "50-55%"
    }
   },
   "coverage": {
-   "fixtures": 1214,
+   "fixtures": 1119,
    "unrated": 0
   }
  },
