@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T02:48:19",
- "fetched": "2026-12-14T04:09:33.306265+00:00",
+ "generated": "2026-12-14T05:27:54",
+ "fetched": "2026-12-14T05:58:23.223573+00:00",
  "bar": 0.8,
  "days": [
   {
    "date": "2026-12-14",
-   "count": 70,
+   "count": 72,
    "games": [
     {
      "t": "15:00",
@@ -83,9 +83,9 @@
      "list": true,
      "reserve": false,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "111-106"
     },
     {
      "t": "16:30",
@@ -134,9 +134,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "78-91"
     },
     {
      "t": "12:00",
@@ -385,9 +385,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "37-40"
     },
     {
      "t": "18:30",
@@ -1310,6 +1310,35 @@
      "unrated": false
     },
     {
+     "t": "18:00",
+     "ko": "2026-12-14T18:00:00Z",
+     "lg": "pol.1",
+     "lgName": "Ekstraklasa",
+     "country": "Poland",
+     "h": "Piast Gliwice",
+     "a": "Zaglebie",
+     "side": "h",
+     "pick": "Piast Gliwice",
+     "c": 0.4351,
+     "p": {
+      "h": 0.4351,
+      "d": 0.2904,
+      "a": 0.2745
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5178,
+     "o25": 0.484,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2026-12-14T13:00:00Z",
      "lg": "af.828",
@@ -1861,6 +1890,35 @@
      "unrated": false
     },
     {
+     "t": "17:30",
+     "ko": "2026-12-14T17:30:00Z",
+     "lg": "rou.1",
+     "lgName": "Liga I",
+     "country": "Romania",
+     "h": "Otelul",
+     "a": "Petrolul",
+     "side": "h",
+     "pick": "Otelul",
+     "c": 0.3768,
+     "p": {
+      "h": 0.3768,
+      "d": 0.304,
+      "a": 0.3192
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5102,
+     "o25": 0.4704,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "11:00",
      "ko": "2026-12-14T11:00:00Z",
      "lg": "ukr.1",
@@ -1922,26 +1980,26 @@
    "pinned": {
     "list": {
      "n": 7,
-     "won": 0,
+     "won": 1,
      "lost": 0,
      "void": 0,
-     "started": 1,
+     "started": 0,
      "upcoming": 6
     },
     "reserve": {
      "n": 7,
-     "won": 2,
+     "won": 4,
      "lost": 0,
      "void": 0,
-     "started": 2,
+     "started": 0,
      "upcoming": 3
     },
     "groupA": {
      "n": 4,
-     "won": 0,
+     "won": 1,
      "lost": 0,
      "void": 0,
-     "started": 1,
+     "started": 0,
      "upcoming": 3
     },
     "groupB": {
@@ -2064,7 +2122,7 @@
      "a": "New Orleans Pelicans",
      "side": "h",
      "pick": "Los Angeles Lakers",
-     "c": 0.8313,
+     "c": 0.8206,
      "hit": 0.854,
      "hitN": 89,
      "list": true,
@@ -4563,7 +4621,7 @@
      "a": "San Antonio Spurs",
      "side": "a",
      "pick": "San Antonio Spurs",
-     "c": 0.7501,
+     "c": 0.7533,
      "hit": 0.7668,
      "hitN": 133,
      "list": false,
@@ -6611,7 +6669,7 @@
      "a": "Sacramento Kings",
      "side": "h",
      "pick": "Oklahoma City Thunder",
-     "c": 0.8251,
+     "c": 0.8356,
      "hit": 0.854,
      "hitN": 89,
      "list": true,
@@ -6842,25 +6900,9 @@
      "a": "San Antonio Spurs",
      "side": "a",
      "pick": "San Antonio Spurs",
-     "c": 0.7083,
+     "c": 0.7118,
      "hit": 0.7741,
      "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "01:00",
-     "ko": "2026-12-17T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "New Orleans Pelicans",
-     "a": "New York Knicks",
-     "side": "a",
-     "pick": "New York Knicks",
-     "c": 0.6946,
-     "hit": 0.6776,
-     "hitN": 183,
      "list": false,
      "reserve": true
     },
@@ -6906,6 +6948,22 @@
      "c": 0.681,
      "hit": 0.6334,
      "hitN": 622,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-17T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "New Orleans Pelicans",
+     "a": "New York Knicks",
+     "side": "a",
+     "pick": "New York Knicks",
+     "c": 0.6786,
+     "hit": 0.6776,
+     "hitN": 183,
      "list": false,
      "reserve": true
     },
@@ -11480,7 +11538,7 @@
      "a": "Quinnipiac Bobcats",
      "side": "h",
      "pick": "UCLA Bruins",
-     "c": 0.9845,
+     "c": 0.986,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -12217,7 +12275,7 @@
      "a": "Chicago Bulls",
      "side": "h",
      "pick": "San Antonio Spurs",
-     "c": 0.8177,
+     "c": 0.8202,
      "hit": 0.854,
      "hitN": 89,
      "list": true,
@@ -12422,7 +12480,7 @@
      "a": "LA Clippers",
      "side": "h",
      "pick": "Miami Heat",
-     "c": 0.7778,
+     "c": 0.7807,
      "hit": 0.7668,
      "hitN": 133,
      "list": false,
@@ -13485,6 +13543,22 @@
     {
      "t": "01:00",
      "ko": "2026-12-19T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "New Orleans Pelicans",
+     "a": "Sacramento Kings",
+     "side": "h",
+     "pick": "New Orleans Pelicans",
+     "c": 0.6807,
+     "hit": 0.6776,
+     "hitN": 183,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-19T01:00Z",
      "lg": "ncaab",
      "lgName": "NCAA",
      "sport": "ncaab",
@@ -14021,22 +14095,6 @@
      "list": false,
      "reserve": false,
      "unrated": false
-    },
-    {
-     "t": "01:00",
-     "ko": "2026-12-19T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "New Orleans Pelicans",
-     "a": "Sacramento Kings",
-     "side": "h",
-     "pick": "New Orleans Pelicans",
-     "c": 0.6476,
-     "hit": 0.6496,
-     "hitN": 197,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "17:30",
@@ -25333,6 +25391,22 @@
      "unrated": false
     },
     {
+     "t": "23:00",
+     "ko": "2026-12-20T23:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Miami Heat",
+     "a": "Sacramento Kings",
+     "side": "h",
+     "pick": "Miami Heat",
+     "c": 0.8698,
+     "hit": 0.8816,
+     "hitN": 76,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "17:00",
      "ko": "2026-12-20T17:00Z",
      "lg": "ncaab",
@@ -25376,22 +25450,6 @@
      "list": true,
      "reserve": false,
      "unrated": false
-    },
-    {
-     "t": "23:00",
-     "ko": "2026-12-20T23:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Miami Heat",
-     "a": "Sacramento Kings",
-     "side": "h",
-     "pick": "Miami Heat",
-     "c": 0.8612,
-     "hit": 0.8816,
-     "hitN": 76,
-     "list": true,
-     "reserve": false
     },
     {
      "t": "15:00",
@@ -25464,7 +25522,7 @@
      "a": "Miami Dolphins",
      "side": "h",
      "pick": "Green Bay Packers",
-     "c": 0.8389,
+     "c": 0.8316,
      "hit": 0.8065,
      "hitN": 31,
      "list": true,
@@ -36957,7 +37015,7 @@
      "a": "San Antonio Spurs",
      "side": "a",
      "pick": "San Antonio Spurs",
-     "c": 0.8195,
+     "c": 0.8109,
      "hit": 0.854,
      "hitN": 89,
      "list": true,
