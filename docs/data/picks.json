@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T19:34:38",
- "fetched": "2026-12-15T20:56:50.522067+00:00",
+ "generated": "2026-12-15T21:14:30",
+ "fetched": "2026-12-15T22:47:51.328537+00:00",
  "bar": 0.8,
  "days": [
   {
    "date": "2026-12-15",
-   "count": 50,
+   "count": 49,
    "games": [
     {
      "t": "00:00",
@@ -281,8 +281,8 @@
     },
     {
      "t": "22:00",
-     "ko": "2026-12-15T22:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-15T22:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Monmouth Hawks",
@@ -290,10 +290,15 @@
      "side": "a",
      "pick": "Siena Saints",
      "c": 0.7236,
+     "p": null,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "20:00",
@@ -470,9 +475,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "Anna Lena Friedsam won"
     },
     {
      "t": "13:30",
@@ -520,9 +525,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "2-2"
     },
     {
      "t": "17:00",
@@ -618,8 +623,8 @@
     },
     {
      "t": "22:30",
-     "ko": "2026-12-15T22:30Z",
-     "lg": "cfb",
+     "ko": "2026-12-15T22:30:00Z",
+     "lg": "NCAA FBS",
      "lgName": "NCAA FBS",
      "sport": "cfb",
      "h": "Tulsa Golden Hurricane",
@@ -627,10 +632,15 @@
      "side": "h",
      "pick": "Tulsa Golden Hurricane",
      "c": 0.6324,
+     "p": null,
      "hit": 0.6642,
      "hitN": 140,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "19:45",
@@ -798,35 +808,6 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "18:30",
-     "ko": "2026-12-15T18:30:00Z",
-     "lg": "afc.814",
-     "lgName": "Reykjavik Cup",
-     "country": "Iceland",
-     "h": "Fram Reykjavik",
-     "a": "Fjolnir",
-     "side": "h",
-     "pick": "Fram Reykjavik",
-     "c": 0.5626,
-     "p": {
-      "h": 0.5626,
-      "d": 0.2286,
-      "a": 0.2088
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.594,
-     "o25": 0.6203,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -1279,10 +1260,10 @@
     "reserve": {
      "n": 19,
      "won": 4,
-     "lost": 5,
+     "lost": 7,
      "void": 0,
-     "started": 4,
-     "upcoming": 6
+     "started": 6,
+     "upcoming": 2
     },
     "groupA": {
      "n": 5,
@@ -1483,16 +1464,16 @@
      "reserve": false
     },
     {
-     "t": "01:00",
-     "ko": "2026-12-16T01:00Z",
+     "t": "00:00",
+     "ko": "2026-12-16T00:00Z",
      "lg": "ncaab",
      "lgName": "NCAA",
      "sport": "ncaab",
-     "h": "Tulsa Golden Hurricane",
-     "a": "Jackson State Tigers",
+     "h": "VCU Rams",
+     "a": "Central Connecticut Blue Devils",
      "side": "h",
-     "pick": "Tulsa Golden Hurricane",
-     "c": 0.9638,
+     "pick": "VCU Rams",
+     "c": 0.961,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -1515,6 +1496,22 @@
      "reserve": false
     },
     {
+     "t": "01:00",
+     "ko": "2026-12-16T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Tulsa Golden Hurricane",
+     "a": "Jackson State Tigers",
+     "side": "h",
+     "pick": "Tulsa Golden Hurricane",
+     "c": 0.9593,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "23:00",
      "ko": "2026-12-16T23:00Z",
      "lg": "ncaab",
@@ -1525,22 +1522,6 @@
      "side": "h",
      "pick": "Georgia Bulldogs",
      "c": 0.9565,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-16T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "VCU Rams",
-     "a": "Central Connecticut Blue Devils",
-     "side": "h",
-     "pick": "VCU Rams",
-     "c": 0.9557,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -7271,35 +7252,6 @@
      "unrated": false
     },
     {
-     "t": "14:15",
-     "ko": "2026-12-18T14:15:00Z",
-     "lg": "af.186",
-     "lgName": "Ligue 1",
-     "country": "Algeria",
-     "h": "Olympique Akbou",
-     "a": "ES Setif",
-     "side": "h",
-     "pick": "Olympique Akbou",
-     "c": 0.5324,
-     "p": {
-      "h": 0.5324,
-      "d": 0.2726,
-      "a": 0.195
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.503,
-     "o25": 0.4828,
-     "hit": 0.5376,
-     "hitN": 6805,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "12:30",
      "ko": "2026-12-18T12:30:00Z",
      "lg": "af.887",
@@ -7352,6 +7304,35 @@
      "o25": 0.6018,
      "hit": 0.4896,
      "hitN": 194,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "14:15",
+     "ko": "2026-12-18T14:15:00Z",
+     "lg": "af.186",
+     "lgName": "Ligue 1",
+     "country": "Algeria",
+     "h": "Olympique Akbou",
+     "a": "ES Setif",
+     "side": "h",
+     "pick": "Olympique Akbou",
+     "c": 0.5296,
+     "p": {
+      "h": 0.5296,
+      "d": 0.275,
+      "a": 0.1954
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.5007,
+     "o25": 0.4797,
+     "hit": 0.5376,
+     "hitN": 6805,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -8779,35 +8760,6 @@
      "unrated": false
     },
     {
-     "t": "16:00",
-     "ko": "2026-12-18T16:00:00Z",
-     "lg": "af.186",
-     "lgName": "Ligue 1",
-     "country": "Algeria",
-     "h": "JS Saoura",
-     "a": "T\u00e9mouchent",
-     "side": "h",
-     "pick": "JS Saoura",
-     "c": 0.3798,
-     "p": {
-      "h": 0.3798,
-      "d": 0.3353,
-      "a": 0.2848
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4726,
-     "o25": 0.4272,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "12:30",
      "ko": "2026-12-18T12:30:00Z",
      "lg": "af.887",
@@ -8832,6 +8784,35 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "16:00",
+     "ko": "2026-12-18T16:00:00Z",
+     "lg": "af.186",
+     "lgName": "Ligue 1",
+     "country": "Algeria",
+     "h": "JS Saoura",
+     "a": "T\u00e9mouchent",
+     "side": "h",
+     "pick": "JS Saoura",
+     "c": 0.3789,
+     "p": {
+      "h": 0.3789,
+      "d": 0.3372,
+      "a": 0.2839
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4707,
+     "o25": 0.425,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -8933,18 +8914,18 @@
      "a": "MC Oran",
      "side": "h",
      "pick": "CS Constantine",
-     "c": 0.3629,
+     "c": 0.3623,
      "p": {
-      "h": 0.3629,
-      "d": 0.2954,
-      "a": 0.3417
+      "h": 0.3623,
+      "d": 0.2973,
+      "a": 0.3404
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5225,
-     "o25": 0.485,
+     "btts": 0.52,
+     "o25": 0.4818,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -11984,35 +11965,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-19T13:00:00Z",
-     "lg": "af.186",
-     "lgName": "Ligue 1",
-     "country": "Algeria",
-     "h": "JS El Biar",
-     "a": "US Biskra",
-     "side": "h",
-     "pick": "JS El Biar",
-     "c": 0.6334,
-     "p": {
-      "h": 0.6334,
-      "d": 0.2324,
-      "a": 0.1342
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4973,
-     "o25": 0.5027,
-     "hit": 0.646,
-     "hitN": 3240,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "23:00",
      "ko": "2026-12-19T23:00Z",
      "lg": "ncaab",
@@ -12043,6 +11995,35 @@
      "hitN": 659,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-19T13:00:00Z",
+     "lg": "af.186",
+     "lgName": "Ligue 1",
+     "country": "Algeria",
+     "h": "JS El Biar",
+     "a": "US Biskra",
+     "side": "h",
+     "pick": "JS El Biar",
+     "c": 0.6294,
+     "p": {
+      "h": 0.6294,
+      "d": 0.2354,
+      "a": 0.1352
+     },
+     "score": [
+      1,
+      0
+     ],
+     "btts": 0.4951,
+     "o25": 0.4991,
+     "hit": 0.646,
+     "hitN": 3240,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "15:15",
@@ -22404,35 +22385,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-19T13:00:00Z",
-     "lg": "af.186",
-     "lgName": "Ligue 1",
-     "country": "Algeria",
-     "h": "Khenchela",
-     "a": "MB Rouisset",
-     "side": "a",
-     "pick": "MB Rouisset",
-     "c": 0.3552,
-     "p": {
-      "h": 0.3114,
-      "d": 0.3334,
-      "a": 0.3552
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4773,
-     "o25": 0.4311,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:30",
      "ko": "2026-12-19T15:30:00Z",
      "lg": "af.875",
@@ -22486,6 +22438,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "13:00",
+     "ko": "2026-12-19T13:00:00Z",
+     "lg": "af.186",
+     "lgName": "Ligue 1",
+     "country": "Algeria",
+     "h": "Khenchela",
+     "a": "MB Rouisset",
+     "side": "a",
+     "pick": "MB Rouisset",
+     "c": 0.3533,
+     "p": {
+      "h": 0.3113,
+      "d": 0.3354,
+      "a": 0.3533
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4753,
+     "o25": 0.4288,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
