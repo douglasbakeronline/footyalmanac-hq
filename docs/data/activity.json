@@ -1,6 +1,32 @@
 {
  "prs": [
   {
+   "n": 793,
+   "title": "[legs] Card nba legs: 39/58 against 42 expected",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/793",
+   "owner": "legs",
+   "platform": "office",
+   "status": "checking",
+   "opened": "2026-12-15T02:40:54Z",
+   "merged": null,
+   "closed": null,
+   "objective": "hq-card-legs-nba",
+   "outcome": null
+  },
+  {
+   "n": 792,
+   "title": "[value] Card legs priced 1.3-1.6 land below their chance",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/792",
+   "owner": "value",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-15T02:27:37Z",
+   "merged": "2026-12-15T02:33:19Z",
+   "closed": "2026-12-15T02:33:19Z",
+   "objective": "hq-card-price-1.3",
+   "outcome": "evidence"
+  },
+  {
    "n": 790,
    "title": "[curator] Test the Daily List bar",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/790",
@@ -623,36 +649,34 @@
    "closed": "2026-12-03T08:08:26Z",
    "objective": "weak-league-af.240",
    "outcome": "evidence"
-  },
-  {
-   "n": 637,
-   "title": "[experiment] Lift accuracy in Italy Serie D - Girone C",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/637",
-   "owner": "experiment",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-02T15:21:44Z",
-   "merged": "2026-12-02T15:26:58Z",
-   "closed": "2026-12-02T15:26:58Z",
-   "objective": "weak-league-af.428",
-   "outcome": "evidence"
-  },
-  {
-   "n": 632,
-   "title": "[sports] Lift the weakest of the other sports",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/632",
-   "owner": "sports",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-02T03:25:57Z",
-   "merged": "2026-12-02T03:31:09Z",
-   "closed": "2026-12-02T03:31:09Z",
-   "objective": "other-sports",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-14T20:27:35.327881+00:00",
+ "fetched": "2026-12-15T02:42:54.957510+00:00",
  "commits": [
+  {
+   "sha": "e5800e8",
+   "msg": "Office agent (value): Card legs priced 1.3-1.6 land below their chance (#792)",
+   "date": "2026-12-15T02:33:18Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/e5800e81a92cbd69e5b79020ecf080f0e012ae1a"
+  },
+  {
+   "sha": "38baf39",
+   "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
+   "date": "2026-12-14T22:42:42Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/38baf3963c1bf612073b567abc0e75910f7e6899"
+  },
+  {
+   "sha": "fab0c10",
+   "msg": "Weekly retune 2026-12-14 [skip ci]",
+   "date": "2026-12-14T21:54:47Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/fab0c10eef2d16f04cb4ca94fafc5522609d4e2c"
+  },
+  {
+   "sha": "6af99a9",
+   "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
+   "date": "2026-12-14T21:10:31Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/6af99a9ee8a852aeb85447ac73c93a67382eb9ca"
+  },
   {
    "sha": "98f7a5f",
    "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
@@ -748,92 +772,68 @@
    "msg": "Read football-data's next-round file as comma-separated (#787)",
    "date": "2026-12-14T05:21:08Z",
    "url": "https://github.com/douglasbakeronline/footyalmanac/commit/75ea7611ec406593588dcf7c2da4e5795ed75f99"
-  },
-  {
-   "sha": "9ec30fe",
-   "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
-   "date": "2026-12-14T05:03:32Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/9ec30fe81b6ac46048231b45146f90d4716c66b1"
-  },
-  {
-   "sha": "7d3a549",
-   "msg": "football-data next round named in the build log (#786)",
-   "date": "2026-12-14T04:59:11Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/7d3a5499a8b0b026cd37850f9f4ef918efcd65dd"
-  },
-  {
-   "sha": "045fe6e",
-   "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
-   "date": "2026-12-14T02:46:24Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/045fe6ed298751f7f3d5b51dd48b690f508665ef"
-  },
-  {
-   "sha": "8b2f5eb",
-   "msg": "Archive predictions and record for 2026-12-14 [skip ci]",
-   "date": "2026-12-14T02:31:33Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/8b2f5eb431b129e6b9628638ae05c78d1ce0aa50"
   }
  ],
  "runs": [
   {
+   "conclusion": "",
+   "createdAt": "2026-12-15T02:40:57Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49448773284"
+  },
+  {
    "conclusion": "success",
-   "createdAt": "2026-12-14T20:00:13Z",
-   "name": "Card review",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49379391879"
+   "createdAt": "2026-12-15T02:40:57Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49448773172"
   },
   {
    "conclusion": "",
-   "createdAt": "2026-12-14T16:14:00Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49332009522"
+   "createdAt": "2026-12-15T02:40:48Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49448753644"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-14T16:05:02Z",
+   "createdAt": "2026-12-15T02:27:40Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49446916624"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-15T02:27:40Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49446916139"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-15T02:27:33Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49446900290"
+  },
+  {
+   "conclusion": "",
+   "createdAt": "2026-12-15T02:21:04Z",
+   "name": "Office agents",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49445995137"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-15T01:21:59Z",
+   "name": "Briefing watch",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49437573295"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-14T22:45:48Z",
+   "name": "Briefing watch",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49412148336"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-14T22:36:34Z",
    "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49330053524"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T14:03:16Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49304077254"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T13:53:11Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49302086768"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T11:11:39Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49272857135"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T11:05:02Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49271673004"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T10:04:28Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49260987114"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-14T09:58:16Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49259851296"
-  },
-  {
-   "conclusion": "cancelled",
-   "createdAt": "2026-12-14T09:36:56Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49256048284"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/49410467286"
   }
  ]
 }
