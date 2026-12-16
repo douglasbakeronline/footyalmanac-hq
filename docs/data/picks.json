@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T09:57:10",
- "fetched": "2026-12-16T10:13:53.249606+00:00",
+ "generated": "2026-12-16T11:47:42",
+ "fetched": "2026-12-16T12:57:09.289835+00:00",
  "bar": 0.8,
  "days": [
   {
    "date": "2026-12-16",
-   "count": 103,
+   "count": 102,
    "games": [
     {
      "t": "00:00",
@@ -748,26 +748,32 @@
      "a": "UT Martin Skyhawks",
      "side": "h",
      "pick": "Penn State Nittany Lions",
-     "c": 0.7419,
+     "c": 0.748,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
      "reserve": true
     },
     {
-     "t": "10:30",
+     "t": "11:50",
+     "ko": "2026-12-16T11:50:00Z",
      "lg": "WTA",
-     "lgName": "WTA \u00b7 Open BLS de Limoges",
+     "lgName": "WTA \u00b7 Open BLS de Limoges \u00b7 Round 1",
      "sport": "tennis",
      "h": "Julia Avdeeva",
      "a": "Shuai Zhang",
      "side": "a",
      "pick": "Shuai Zhang",
      "c": 0.7363,
+     "p": null,
      "hit": 0.6667,
      "hitN": 96,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "18:00",
@@ -885,8 +891,8 @@
      "t": "12:30",
      "ko": "2026-12-16T12:30:00Z",
      "lg": "af.291",
-     "lgName": "Azadegan League",
-     "country": "Iran",
+     "lgName": "Iran Azadegan League",
+     "sport": "football",
      "h": "Pars Jonoubi JAM",
      "a": "Niroye Zamini",
      "side": "h",
@@ -897,18 +903,14 @@
       "d": 0.2299,
       "a": 0.0729
      },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4267,
-     "o25": 0.4514,
      "hit": 0.6793,
      "hitN": 2254,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "01:45",
@@ -2010,35 +2012,6 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2026-12-16T13:00:00Z",
-     "lg": "af.400",
-     "lgName": "Super League",
-     "country": "Zambia",
-     "h": "Mutondo Stars",
-     "a": "Green Buffaloes",
-     "side": "a",
-     "pick": "Green Buffaloes",
-     "c": 0.3985,
-     "p": {
-      "h": 0.2791,
-      "d": 0.3224,
-      "a": 0.3985
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.4843,
-     "o25": 0.4415,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "16:00",
      "ko": "2026-12-16T16:00:00Z",
      "lg": "af.287",
@@ -2633,8 +2606,8 @@
      "won": 6,
      "lost": 1,
      "void": 0,
-     "started": 1,
-     "upcoming": 12
+     "started": 2,
+     "upcoming": 11
     },
     "groupA": {
      "n": 5,
@@ -2899,6 +2872,22 @@
      "reserve": false
     },
     {
+     "t": "01:00",
+     "ko": "2026-12-17T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Northwestern Wildcats",
+     "a": "Mercyhurst Lakers",
+     "side": "h",
+     "pick": "Northwestern Wildcats",
+     "c": 0.9164,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "02:00",
      "ko": "2026-12-17T02:00Z",
      "lg": "ncaab",
@@ -2909,22 +2898,6 @@
      "side": "h",
      "pick": "Boise State Broncos",
      "c": 0.9134,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "01:00",
-     "ko": "2026-12-17T01:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Northwestern Wildcats",
-     "a": "Mercyhurst Lakers",
-     "side": "h",
-     "pick": "Northwestern Wildcats",
-     "c": 0.9068,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -22543,7 +22516,7 @@
   },
   {
    "date": "2026-12-20",
-   "count": 400,
+   "count": 396,
    "games": [
     {
      "t": "19:00",
@@ -22963,35 +22936,6 @@
      "reserve": true
     },
     {
-     "t": null,
-     "ko": null,
-     "lg": "pt.1",
-     "lgName": "Primeira Liga",
-     "country": "Portugal",
-     "h": "Sporting Clube de Portugal",
-     "a": "GD Estoril Praia",
-     "side": "h",
-     "pick": "Sporting Clube de Portugal",
-     "c": 0.8381,
-     "p": {
-      "h": 0.8381,
-      "d": 0.1122,
-      "a": 0.0497
-     },
-     "score": [
-      3,
-      0
-     ],
-     "btts": 0.511,
-     "o25": 0.5999,
-     "hit": 0.8397,
-     "hitN": 131,
-     "celtic": false,
-     "list": true,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "18:00",
      "ko": "2026-12-20T18:00Z",
      "lg": "nfl",
@@ -23096,35 +23040,6 @@
      "hitN": 600,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": null,
-     "ko": null,
-     "lg": "pt.1",
-     "lgName": "Primeira Liga",
-     "country": "Portugal",
-     "h": "Rio Ave",
-     "a": "Sport Lisboa e Benfica",
-     "side": "a",
-     "pick": "Sport Lisboa e Benfica",
-     "c": 0.7941,
-     "p": {
-      "h": 0.0709,
-      "d": 0.135,
-      "a": 0.7941
-     },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5286,
-     "o25": 0.5947,
-     "hit": 0.7298,
-     "hitN": 111,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
     },
     {
      "t": "17:00",
@@ -25138,35 +25053,6 @@
      "unrated": false
     },
     {
-     "t": null,
-     "ko": null,
-     "lg": "pt.1",
-     "lgName": "Primeira Liga",
-     "country": "Portugal",
-     "h": "FC Famalic\u00e3o",
-     "a": "FC Porto",
-     "side": "a",
-     "pick": "FC Porto",
-     "c": 0.5779,
-     "p": {
-      "h": 0.1758,
-      "d": 0.2463,
-      "a": 0.5779
-     },
-     "score": [
-      0,
-      1
-     ],
-     "btts": 0.5187,
-     "o25": 0.5113,
-     "hit": 0.5352,
-     "hitN": 99,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "10:45",
      "ko": "2026-12-20T10:45:00Z",
      "lg": "af.441",
@@ -26815,35 +26701,6 @@
      "hit": 0.5376,
      "hitN": 6805,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": null,
-     "ko": null,
-     "lg": "pt.1",
-     "lgName": "Primeira Liga",
-     "country": "Portugal",
-     "h": "Sporting Clube de Braga",
-     "a": "Acad\u00e9mico de Viseu",
-     "side": "h",
-     "pick": "Sporting Clube de Braga",
-     "c": 0.5213,
-     "p": {
-      "h": 0.5213,
-      "d": 0.259,
-      "a": 0.2197
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5323,
-     "o25": 0.5146,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -33551,7 +33408,7 @@
   },
   {
    "date": "2026-12-21",
-   "count": 63,
+   "count": 65,
    "games": [
     {
      "t": "22:00",
@@ -33916,6 +33773,35 @@
      "reserve": false
     },
     {
+     "t": "18:45",
+     "ko": "2026-12-21T18:45:00Z",
+     "lg": "pt.1",
+     "lgName": "Primeira Liga",
+     "country": "Portugal",
+     "h": "Rio Ave",
+     "a": "Sport Lisboa e Benfica",
+     "side": "a",
+     "pick": "Sport Lisboa e Benfica",
+     "c": 0.7941,
+     "p": {
+      "h": 0.0709,
+      "d": 0.135,
+      "a": 0.7941
+     },
+     "score": [
+      0,
+      2
+     ],
+     "btts": 0.5286,
+     "o25": 0.5947,
+     "hit": 0.7298,
+     "hitN": 111,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
      "t": "23:30",
      "ko": "2026-12-21T23:30Z",
      "lg": "ncaab",
@@ -34154,6 +34040,35 @@
      "o25": 0.65,
      "hit": 0.5868,
      "hitN": 4716,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "20:45",
+     "ko": "2026-12-21T20:45:00Z",
+     "lg": "pt.1",
+     "lgName": "Primeira Liga",
+     "country": "Portugal",
+     "h": "FC Famalic\u00e3o",
+     "a": "FC Porto",
+     "side": "a",
+     "pick": "FC Porto",
+     "c": 0.5779,
+     "p": {
+      "h": 0.1758,
+      "d": 0.2463,
+      "a": 0.5779
+     },
+     "score": [
+      0,
+      1
+     ],
+     "btts": 0.5187,
+     "o25": 0.5113,
+     "hit": 0.5352,
+     "hitN": 99,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -35033,7 +34948,7 @@
   },
   {
    "date": "2026-12-22",
-   "count": 93,
+   "count": 95,
    "games": [
     {
      "t": "00:00",
@@ -35658,6 +35573,35 @@
      "hitN": 600,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "20:45",
+     "ko": "2026-12-22T20:45:00Z",
+     "lg": "pt.1",
+     "lgName": "Primeira Liga",
+     "country": "Portugal",
+     "h": "Sporting Clube de Portugal",
+     "a": "GD Estoril Praia",
+     "side": "h",
+     "pick": "Sporting Clube de Portugal",
+     "c": 0.8381,
+     "p": {
+      "h": 0.8381,
+      "d": 0.1122,
+      "a": 0.0497
+     },
+     "score": [
+      3,
+      0
+     ],
+     "btts": 0.511,
+     "o25": 0.5999,
+     "hit": 0.8397,
+     "hitN": 131,
+     "celtic": false,
+     "list": true,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "00:00",
@@ -36364,6 +36308,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "18:45",
+     "ko": "2026-12-22T18:45:00Z",
+     "lg": "pt.1",
+     "lgName": "Primeira Liga",
+     "country": "Portugal",
+     "h": "Sporting Clube de Braga",
+     "a": "Acad\u00e9mico de Viseu",
+     "side": "h",
+     "pick": "Sporting Clube de Braga",
+     "c": 0.5213,
+     "p": {
+      "h": 0.5213,
+      "d": 0.259,
+      "a": 0.2197
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5323,
+     "o25": 0.5146,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
