@@ -1,21 +1,21 @@
 {
- "time": "2026-12-17T13:46:08.267063+00:00",
+ "time": "2026-12-17T17:37:00.829342+00:00",
  "date": "2026-12-17",
  "stage": "refresh",
  "pricing": {
-  "priced": 15,
-  "total": 16,
+  "priced": 4,
+  "total": 5,
   "site": true,
-  "generated": "2026-12-17T12:58:59Z"
+  "generated": "2026-12-17T17:25:21Z"
  },
  "review": {
   "dropped": [],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 59,
+  "today": 33,
   "list": 3,
-  "tomorrow": 122
+  "tomorrow": 124
  },
  "impactful": [
   {
@@ -83,29 +83,6 @@
    "rankA": null,
    "status": "pending",
    "why": "87% Real Madrid, likely 0-3, xG 0.7 v 3.4"
-  },
-  {
-   "sport": "tennis",
-   "event": "Mia Ristic v Ekaterina Alexandrova",
-   "comp": "Open BLS de Limoges Round 2",
-   "tour": "WTA",
-   "when": "2026-12-17T15:30:00Z",
-   "date": "2026-12-17",
-   "selection": "Ekaterina Alexandrova",
-   "opp": "Mia Ristic",
-   "p": 0.8319,
-   "modelPick": "Ekaterina Alexandrova",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.7826,
-   "hitN": 46,
-   "id": "187613",
-   "rank": [
-    32,
-    null
-   ],
-   "status": "pending",
-   "why": "83% Ekaterina Alexandrova, calls at this level won 78% (46)"
   },
   {
    "sport": "football",
@@ -205,6 +182,39 @@
    "rankA": null,
    "status": "pending",
    "why": "63% Braga, likely 1-0, xG 1.9 v 0.7"
+  },
+  {
+   "sport": "football",
+   "event": "Benfica v Tondela",
+   "comp": "Taça de Portugal",
+   "lg": "pt.cup",
+   "country": "Portugal",
+   "tier": 1,
+   "when": "2026-12-17T20:45:00Z",
+   "date": "2026-12-17",
+   "selection": "Benfica",
+   "opp": "Tondela",
+   "side": "h",
+   "home": "Benfica",
+   "away": "Tondela",
+   "p": 0.9031,
+   "modelPick": "Benfica",
+   "list": true,
+   "reserve": false,
+   "hit": null,
+   "hitN": null,
+   "score": [
+    3,
+    0
+   ],
+   "xg": [
+    3.44,
+    0.5
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "90% Benfica, likely 3-0, xG 3.4 v 0.5"
   }
  ],
  "tomorrow": [
@@ -281,6 +291,29 @@
    "why": "88% Ulster, rating 1560 v 1370, form WWLLD, at home, calls at this level won 88% (138)"
   },
   {
+   "sport": "tennis",
+   "event": "Jenny Lim v Shuai Zhang",
+   "comp": "Open BLS de Limoges Quarterfinal",
+   "tour": "WTA",
+   "when": "2026-12-18T13:00:00Z",
+   "date": "2026-12-18",
+   "selection": "Shuai Zhang",
+   "opp": "Jenny Lim",
+   "p": 0.8,
+   "modelPick": "Shuai Zhang",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.7872,
+   "hitN": 47,
+   "id": "187611",
+   "rank": [
+    95,
+    null
+   ],
+   "status": "pending",
+   "why": "80% Shuai Zhang, calls at this level won 79% (47)"
+  },
+  {
    "sport": "football",
    "event": "FC Bayern München v SV Werder Bremen",
    "comp": "Bundesliga",
@@ -312,30 +345,6 @@
    "rankA": null,
    "status": "pending",
    "why": "77% FC Bayern München, likely 2-0, xG 2.9 v 0.9, calls at this level won 73% (111)"
-  },
-  {
-   "sport": "ncaab",
-   "event": "Vanderbilt Commodores v Southern Indiana Screaming Eagles",
-   "comp": "NCAA",
-   "when": "2026-12-18T22:00Z",
-   "date": "2026-12-18",
-   "selection": "Vanderbilt Commodores",
-   "opp": "Southern Indiana Screaming Eagles",
-   "p": 0.9933,
-   "modelPick": "Vanderbilt Commodores",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.9254,
-   "hitN": 1395,
-   "id": "401921828",
-   "elo": [
-    2160,
-    1486
-   ],
-   "homeSide": true,
-   "form": "WWWWW",
-   "status": "pending",
-   "why": "99% Vanderbilt Commodores, rating 2160 v 1486, form WWWWW, at home, calls at this level won 93% (1395)"
   }
  ],
  "groups": [],
@@ -651,5 +660,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/94",
  "issue": 94,
- "text": "Good afternoon Douglas. Thursday 17 December, 13:46 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (15 of today's 16 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Thursday 17 December, 17:37 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (4 of today's 5 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
