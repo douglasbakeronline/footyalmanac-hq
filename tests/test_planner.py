@@ -119,7 +119,7 @@ class CardFirst(unittest.TestCase):
         import planner as P
         days = [{"date": f"2026-11-{d:02d}", "groups": [
             {"name": "Card 2x", "status": "won" if d % 4 == 0 else "lost", "p": 0.34, "odds": 2.4, "stake": 2,
-             "legs": [{"event": f"e{d}", "sport": "football", "status": "won", "p": 0.7, "odds": 1.3, "opp": 10.0}]}]} for d in range(1, 25)]
+             "legs": [{"event": f"e{d}", "sport": "football", "status": "won", "p": 0.7, "odds": 1.3}]}]} for d in range(1, 25)]
         b = P.plan({"groupings-record.json": {"days": days}, "record-graded.json": {"graded": []},
                     "tennis-record.json": {}, "sports-record.json": {}, "record.json": {}, "predictions": []}, today=P.date(2026, 11, 25))
         self.assertEqual(b["tasks"][0]["key"], "hq-card-return")
