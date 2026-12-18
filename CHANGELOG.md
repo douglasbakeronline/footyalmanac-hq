@@ -1,3 +1,10 @@
+# The planner reads Card legs at the sport's live floor - December 17, 2026 (Claude)
+
+- **Changed: Card legs by sport are judged on the legs the sport's floor admits.** `card_floors` reads footyalmanac's `groupings-record.json` `cardLegsBySport.<sport>.floor` (tennis 75% under rule 14), and the Card and desk legs-by-sport tasks count only legs at or above it, as the site's own tripwire does (`atFloor`). Sports without a floor are unchanged. From #74 (28 Nov), rebased onto main; supersedes #60, #72 and #74.
+- On the 16 Dec record the tennis task drops from first (9/18, every leg, score 8.37) to third (9/15 at 75%+ v 12 expected, score 5.58); the Card's empty days and return now lead. The task stays because the legs at the floor are still under quote; the site's tripwire (50 legs at the floor, z -2) still decides any action.
+- Fixed: `test_losing_card_tops_the_backlog` had failed on main since November (its fixture's legs, all won with the opposition at 10.0, raised an opposition task above the return task); the fixture's legs no longer carry an opposition price.
+- Tests: 47 OK. HQ has no CI on pull requests.
+
 # The planner remembers a month of finished work - November 24, 2026 (Claude)
 
 - **Fixed: finished roadmap tasks came back after a week.** The planner rests an `hq-` task for 30 days once a pull request for it merges, but `office.py` read only the newest 50 pull requests on footyalmanac, about three days of them at today's pace (office and session PRs together). So `hq-tennis-surface`, merged as #376 on 17 Nov, was back in the 23 Nov backlog and re-run as #516 on 24 Nov with the same "nothing to ship" answer; each such re-run takes a sprint place.
