@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18T17:05:45",
- "fetched": "2026-12-18T17:58:59.883276+00:00",
+ "fetched": "2026-12-18T20:13:11.972820+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -209,8 +209,8 @@
     },
     {
      "t": "19:45",
-     "ko": "2026-12-18T19:45Z",
-     "lg": "rugby",
+     "ko": "2026-12-18T19:45:00Z",
+     "lg": "URC",
      "lgName": "URC",
      "sport": "rugby",
      "h": "Munster",
@@ -218,10 +218,15 @@
      "side": "h",
      "pick": "Munster",
      "c": 0.9082,
+     "p": null,
      "hit": 0.8768,
      "hitN": 138,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "09:30",
@@ -250,8 +255,8 @@
     },
     {
      "t": "19:45",
-     "ko": "2026-12-18T19:45Z",
-     "lg": "rugby",
+     "ko": "2026-12-18T19:45:00Z",
+     "lg": "URC",
      "lgName": "URC",
      "sport": "rugby",
      "h": "Ulster",
@@ -259,10 +264,15 @@
      "side": "h",
      "pick": "Ulster",
      "c": 0.8765,
+     "p": null,
      "hit": 0.8768,
      "hitN": 138,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "17:00",
@@ -303,8 +313,8 @@
     },
     {
      "t": "19:30",
-     "ko": "2026-12-18T19:30Z",
-     "lg": "cfb",
+     "ko": "2026-12-18T19:30:00Z",
+     "lg": "NCAA FBS",
      "lgName": "NCAA FBS",
      "sport": "cfb",
      "h": "Alabama Crimson Tide",
@@ -312,10 +322,15 @@
      "side": "h",
      "pick": "Alabama Crimson Tide",
      "c": 0.8454,
+     "p": null,
      "hit": 0.8969,
      "hitN": 97,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "23:00",
@@ -356,8 +371,8 @@
     },
     {
      "t": "19:45",
-     "ko": "2026-12-18T19:45Z",
-     "lg": "rugby",
+     "ko": "2026-12-18T19:45:00Z",
+     "lg": "Premiership",
      "lgName": "Premiership",
      "sport": "rugby",
      "h": "Newcastle Falcons",
@@ -365,10 +380,15 @@
      "side": "a",
      "pick": "Bath Rugby",
      "c": 0.8087,
+     "p": null,
      "hit": 0.793,
      "hitN": 87,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "13:00",
@@ -432,8 +452,8 @@
      "t": "19:30",
      "ko": "2026-12-18T19:30:00Z",
      "lg": "de.1",
-     "lgName": "Bundesliga",
-     "country": "Germany",
+     "lgName": "Germany Bundesliga",
+     "sport": "football",
      "h": "FC Bayern M\u00fcnchen",
      "a": "SV Werder Bremen",
      "side": "h",
@@ -444,18 +464,14 @@
       "d": 0.1437,
       "a": 0.0893
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5526,
-     "o25": 0.6061,
      "hit": 0.7298,
      "hitN": 111,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "14:30",
@@ -586,8 +602,8 @@
      "t": "19:45",
      "ko": "2026-12-18T19:45:00Z",
      "lg": "it.1",
-     "lgName": "Serie A",
-     "country": "Italy",
+     "lgName": "Italy Serie A",
+     "sport": "football",
      "h": "US Lecce",
      "a": "FC Internazionale Milano",
      "side": "a",
@@ -598,18 +614,14 @@
       "d": 0.2021,
       "a": 0.6658
      },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5309,
-     "o25": 0.5496,
      "hit": 0.8148,
      "hitN": 54,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "02:00",
@@ -752,8 +764,8 @@
      "t": "18:30",
      "ko": "2026-12-18T18:30:00Z",
      "lg": "af.208",
-     "lgName": "Challenge League",
-     "country": "Switzerland",
+     "lgName": "Switzerland Challenge League",
+     "sport": "football",
      "h": "Stade Nyonnais",
      "a": "Yverdon Sport",
      "side": "a",
@@ -764,25 +776,21 @@
       "d": 0.2134,
       "a": 0.6294
      },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5427,
-     "o25": 0.5519,
      "hit": 0.646,
      "hitN": 3240,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "19:45",
      "ko": "2026-12-18T19:45:00Z",
      "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
+     "lgName": "England Isthmian League Premier",
+     "sport": "football",
      "h": "Welling United",
      "a": "Brentwood Town",
      "side": "h",
@@ -793,18 +801,14 @@
       "d": 0.2084,
       "a": 0.1624
      },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5543,
-     "o25": 0.5648,
      "hit": 0.5574,
      "hitN": 131,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "10:30",
