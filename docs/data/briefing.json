@@ -1,12 +1,12 @@
 {
- "time": "2026-12-18T13:22:23.548568+00:00",
+ "time": "2026-12-18T17:20:54.864395+00:00",
  "date": "2026-12-18",
  "stage": "refresh",
  "pricing": {
-  "priced": 40,
-  "total": 44,
+  "priced": 24,
+  "total": 28,
   "site": true,
-  "generated": "2026-12-18T12:53:54Z"
+  "generated": "2026-12-18T17:02:33Z"
  },
  "review": {
   "dropped": [
@@ -15,9 +15,9 @@
   "haircut": 0.0719
  },
  "counts": {
-  "today": 106,
-  "list": 8,
-  "tomorrow": 589
+  "today": 79,
+  "list": 7,
+  "tomorrow": 592
  },
  "impactful": [
   {
@@ -67,29 +67,6 @@
    "form": "WWLLD",
    "status": "pending",
    "why": "88% Ulster, rating 1560 v 1370, form WWLLD, at home, calls at this level won 88% (138)"
-  },
-  {
-   "sport": "tennis",
-   "event": "Jenny Lim v Shuai Zhang",
-   "comp": "Open BLS de Limoges Quarterfinal",
-   "tour": "WTA",
-   "when": "2026-12-18T14:00:00Z",
-   "date": "2026-12-18",
-   "selection": "Shuai Zhang",
-   "opp": "Jenny Lim",
-   "p": 0.8,
-   "modelPick": "Shuai Zhang",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.7872,
-   "hitN": 47,
-   "id": "187611",
-   "rank": [
-    95,
-    null
-   ],
-   "status": "pending",
-   "why": "80% Shuai Zhang, calls at this level won 79% (47)"
   },
   {
    "sport": "football",
@@ -180,6 +157,30 @@
    "rankA": null,
    "status": "pending",
    "why": "67% FC Internazionale Milano, likely 0-2, xG 0.9 v 2.2, calls at this level won 81% (54)"
+  },
+  {
+   "sport": "ncaab",
+   "event": "Stony Brook Seawolves v New Haven Chargers",
+   "comp": "NCAA",
+   "when": "2026-12-18T23:30Z",
+   "date": "2026-12-18",
+   "selection": "Stony Brook Seawolves",
+   "opp": "New Haven Chargers",
+   "p": 0.9102,
+   "modelPick": "Stony Brook Seawolves",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.9254,
+   "hitN": 1395,
+   "id": "401926837",
+   "elo": [
+    1762,
+    1550
+   ],
+   "homeSide": true,
+   "form": "LWWWW",
+   "status": "pending",
+   "why": "91% Stony Brook Seawolves, rating 1762 v 1550, form LWWWW, at home, calls at this level won 93% (1395)"
   }
  ],
  "tomorrow": [
@@ -460,5 +461,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/95",
  "issue": 95,
- "text": "Good afternoon Douglas. Friday 18 December, 13:22 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (40 of today's 44 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Friday 18 December, 17:20 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (24 of today's 28 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
