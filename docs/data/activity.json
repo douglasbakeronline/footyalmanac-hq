@@ -1,6 +1,58 @@
 {
  "prs": [
   {
+   "n": 848,
+   "title": "[accas] Backtest the Odds tab group rules",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/848",
+   "owner": "accas",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-19T21:59:04Z",
+   "merged": "2026-12-19T22:01:37Z",
+   "closed": "2026-12-19T22:01:37Z",
+   "objective": "group-rules",
+   "outcome": "evidence"
+  },
+  {
+   "n": 847,
+   "title": "[source] Make one data source fail more gracefully",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/847",
+   "owner": "source",
+   "platform": "office",
+   "status": "checking",
+   "opened": "2026-12-19T21:52:35Z",
+   "merged": null,
+   "closed": null,
+   "objective": "source-resilience",
+   "outcome": null
+  },
+  {
+   "n": 846,
+   "title": "[scout] Add a free data source for an uncovered league",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/846",
+   "owner": "scout",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-19T21:45:59Z",
+   "merged": "2026-12-19T21:48:30Z",
+   "closed": "2026-12-19T21:48:30Z",
+   "objective": "coverage",
+   "outcome": "evidence"
+  },
+  {
+   "n": 845,
+   "title": "[experiment] Lift accuracy in Italy Serie D - Girone C",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/845",
+   "owner": "experiment",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-19T21:40:13Z",
+   "merged": "2026-12-19T21:42:47Z",
+   "closed": "2026-12-19T21:42:47Z",
+   "objective": "weak-league-af.428",
+   "outcome": "evidence"
+  },
+  {
    "n": 841,
    "title": "[quality] Check today's fixtures for duplicates, wrong dates and doubtful name matches",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/841",
@@ -597,62 +649,94 @@
    "closed": "2026-12-07T20:21:27Z",
    "objective": "hq-list-ncaab",
    "outcome": "evidence"
-  },
-  {
-   "n": 704,
-   "title": "[value] Card legs priced 1.3-1.6 land below their chance",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/704",
-   "owner": "value",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-07T20:06:28Z",
-   "merged": "2026-12-07T20:11:39Z",
-   "closed": "2026-12-07T20:11:39Z",
-   "objective": "hq-card-price-1.3",
-   "outcome": "evidence"
-  },
-  {
-   "n": 696,
-   "title": "[curator] Test the Daily List bar",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/696",
-   "owner": "curator",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-07T00:57:05Z",
-   "merged": "2026-12-07T08:56:03Z",
-   "closed": "2026-12-07T08:56:03Z",
-   "objective": "list-bar",
-   "outcome": "evidence"
-  },
-  {
-   "n": 694,
-   "title": "[calib] Check calibration by sport and confidence band",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/694",
-   "owner": "calib",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-07T00:44:07Z",
-   "merged": "2026-12-07T00:49:51Z",
-   "closed": "2026-12-07T00:49:51Z",
-   "objective": "calibration-check",
-   "outcome": "evidence"
-  },
-  {
-   "n": 688,
-   "title": "[value] Legs priced 1.3-1.6 land below their chance",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/688",
-   "owner": "value",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-06T15:56:16Z",
-   "merged": "2026-12-06T16:01:57Z",
-   "closed": "2026-12-06T16:01:57Z",
-   "objective": "hq-price-1.3",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-19T19:25:00.772802+00:00",
+ "fetched": "2026-12-20T01:13:24.136624+00:00",
  "commits": [
+  {
+   "sha": "9125cd8",
+   "msg": "Archive predictions and record for 2026-12-20 [skip ci]",
+   "date": "2026-12-20T01:07:40Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/9125cd8ecca2176471d5d5786dfc34958ec403ea"
+  },
+  {
+   "sha": "0c3959c",
+   "msg": "Archive predictions and record for 2026-12-20 [skip ci]",
+   "date": "2026-12-20T00:59:30Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/0c3959c3a0489e8471b04ebb7118ce93765121be"
+  },
+  {
+   "sha": "2612e4b",
+   "msg": "SportsGameOdds spends a day's share, the Card's NBA first (#849)",
+   "date": "2026-12-20T00:49:20Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/2612e4b45d373fc5e430868e09dde5afde1d446d"
+  },
+  {
+   "sha": "86b71fd",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T23:55:53Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/86b71fdaa15c5bb2efec5f43c4a5e7901cb11d77"
+  },
+  {
+   "sha": "7969c57",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T22:31:30Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/7969c575921bdf7686f04fe02c809e49709656dd"
+  },
+  {
+   "sha": "8da28db",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T22:07:16Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/8da28db81a6ede9151a1a98c0db7ccf5bce518cc"
+  },
+  {
+   "sha": "eacc844",
+   "msg": "Office agent (accas): Backtest the Odds tab group rules (#848)",
+   "date": "2026-12-19T22:01:36Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/eacc844d6afc903a765c0995858c7260b9ea7453"
+  },
+  {
+   "sha": "b215265",
+   "msg": "Office agent (scout): Add a free data source for an uncovered league (#846)",
+   "date": "2026-12-19T21:48:30Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/b215265d3404a83b9d5f55245dc740a1619215dd"
+  },
+  {
+   "sha": "75d56be",
+   "msg": "Office agent (experiment): Lift accuracy in Italy Serie D - Girone C (#845)",
+   "date": "2026-12-19T21:42:46Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/75d56be156e8261ba2db36625b743d45f76e4da4"
+  },
+  {
+   "sha": "aa7f024",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T21:11:17Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/aa7f024e1d23c4b609f11e9c77160fa2f029526c"
+  },
+  {
+   "sha": "3791c80",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T20:50:51Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/3791c80627bc454c27e390369ad343d281210869"
+  },
+  {
+   "sha": "9355337",
+   "msg": "Unrated why line explains API-Football cups (#844)",
+   "date": "2026-12-19T20:45:58Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/9355337609fe7384ad2c045acac2890bd6d1788f"
+  },
+  {
+   "sha": "15d4ffa",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T20:06:48Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/15d4ffa60254308dc6ec6da54ce6e47f5bc4a53e"
+  },
+  {
+   "sha": "c573071",
+   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
+   "date": "2026-12-19T19:52:08Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/c573071b7d0268c77fa5712c61bbe77cbe7b3f04"
+  },
   {
    "sha": "d71e221",
    "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
@@ -688,152 +772,68 @@
    "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
    "date": "2026-12-19T15:58:39Z",
    "url": "https://github.com/douglasbakeronline/footyalmanac/commit/7af578642b5d6a42d17b8af30bbfda1621b267ec"
-  },
-  {
-   "sha": "e77854b",
-   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T14:20:22Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/e77854bf2c5908ee0251ed7cf1bf6e51a6cbeaaa"
-  },
-  {
-   "sha": "21d8553",
-   "msg": "Merge pull request #842 from douglasbakeronline/edge-filter",
-   "date": "2026-12-19T14:15:30Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/21d85533f19f4cb70cd5a091eebbba953e0e36c2"
-  },
-  {
-   "sha": "7bddc1e",
-   "msg": "Edge filter on the Daily List: flagged football games, board ones marked Board",
-   "date": "2026-12-19T14:13:02Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/7bddc1e9f4958431988e08807e1a9a4bc9126cb7"
-  },
-  {
-   "sha": "4e990e9",
-   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T13:38:11Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/4e990e9149043b03c6f31aee999ce635d317aa88"
-  },
-  {
-   "sha": "ea982f7",
-   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T13:19:59Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/ea982f72951ea4687c8232342e3432152e6ec7c0"
-  },
-  {
-   "sha": "8721b59",
-   "msg": "Office agent (quality): Check today's fixtures for duplicates, wrong dates and doubtful name matches (#841)",
-   "date": "2026-12-19T13:12:12Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/8721b596fedbf148fbde48a4ddf24c1a07750e59"
-  },
-  {
-   "sha": "831eb3c",
-   "msg": "Office agent (engineer): Add tests for the least-tested module (#840)",
-   "date": "2026-12-19T13:02:09Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/831eb3c499766e03e58a1eb59e500f4ad30cf011"
-  },
-  {
-   "sha": "3cf05c1",
-   "msg": "Office agent (sports): Baseball (MLB) landing above its quotes (#839)",
-   "date": "2026-12-19T12:53:51Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/3cf05c17a9d98accf9d3de1d5199018d7111e82c"
-  },
-  {
-   "sha": "9a2b0bd",
-   "msg": "Office agent (legs): Card legs with the opposition priced under 6 land below their chance (#838)",
-   "date": "2026-12-19T12:48:49Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/9a2b0bd9c956a10ebbe360d0f70fbdb8d955ea21"
-  },
-  {
-   "sha": "df6e348",
-   "msg": "Card review: flatstake no longer named a candidate beating live (stake only) (#836)",
-   "date": "2026-12-19T12:41:16Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/df6e348e223884db3f63d8c2725ec262b1146112"
-  },
-  {
-   "sha": "8525c14",
-   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T11:09:33Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/8525c14b6435a00ece3f9983b92b40bfd007a2da"
-  },
-  {
-   "sha": "5319d15",
-   "msg": "Archive predictions and record for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T10:54:26Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/5319d157ed0604e8e352ae1fa8212f10e308a087"
-  },
-  {
-   "sha": "1adefbf",
-   "msg": "comp3 due on the 19 Dec review, put to Douglas (note only) (#835)",
-   "date": "2026-12-19T08:44:09Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/1adefbfadec9650a574e4475c847648296044ea0"
-  },
-  {
-   "sha": "2402a9c",
-   "msg": "Keep the Daily List email for 2026-12-19 [skip ci]",
-   "date": "2026-12-19T07:13:38Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/2402a9c18c5b52c950fdcec15ff9677eefeaf4c3"
   }
  ],
  "runs": [
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T19:04:04Z",
+   "createdAt": "2026-12-20T01:09:48Z",
    "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50527377827"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50563332831"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T19:02:33Z",
-   "name": "Office merge window",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50527219004"
-  },
-  {
-   "conclusion": "",
-   "createdAt": "2026-12-19T17:02:16Z",
+   "createdAt": "2026-12-20T01:02:57Z",
    "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50514636986"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50562685626"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T16:53:53Z",
-   "name": "Release tags",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513768620"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-19T16:53:50Z",
-   "name": "Release tags",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513764193"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-19T16:53:50Z",
+   "createdAt": "2026-12-20T00:53:56Z",
    "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513763841"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561868916"
+  },
+  {
+   "conclusion": "skipped",
+   "createdAt": "2026-12-20T00:49:25Z",
+   "name": "Claude",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561446489"
+  },
+  {
+   "conclusion": "skipped",
+   "createdAt": "2026-12-20T00:49:25Z",
+   "name": "CEO",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561446437"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T16:49:30Z",
-   "name": "Tests",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513320675"
+   "createdAt": "2026-12-20T00:49:24Z",
+   "name": "Release tags",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561444644"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T16:49:30Z",
+   "createdAt": "2026-12-20T00:49:24Z",
+   "name": "Rebuild and publish",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561444611"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-20T00:45:51Z",
    "name": "Evaluation",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513320638"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561118914"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T16:49:28Z",
+   "createdAt": "2026-12-20T00:45:51Z",
    "name": "Tests",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50513316987"
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561118909"
   },
   {
    "conclusion": "success",
-   "createdAt": "2026-12-19T16:37:14Z",
-   "name": "Evaluation",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50512079340"
+   "createdAt": "2026-12-20T00:45:49Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/50561115529"
   }
  ]
 }
