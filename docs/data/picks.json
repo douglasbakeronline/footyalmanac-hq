@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T16:29:38",
- "fetched": "2026-12-20T16:46:39.633613+00:00",
+ "generated": "2026-12-20T16:55:20",
+ "fetched": "2026-12-20T17:37:25.603392+00:00",
  "bar": 0.8,
  "days": [
   {
    "date": "2026-12-20",
-   "count": 223,
+   "count": 222,
    "games": [
     {
      "t": "19:00",
@@ -57,8 +57,8 @@
     },
     {
      "t": "17:00",
-     "ko": "2026-12-20T17:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-20T17:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Boston College Eagles",
@@ -66,10 +66,15 @@
      "side": "h",
      "pick": "Boston College Eagles",
      "c": 0.9748,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "20:00",
@@ -121,8 +126,8 @@
     },
     {
      "t": "17:00",
-     "ko": "2026-12-20T17:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-20T17:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Rutgers Scarlet Knights",
@@ -130,10 +135,15 @@
      "side": "h",
      "pick": "Rutgers Scarlet Knights",
      "c": 0.9536,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "03:00",
@@ -346,8 +356,8 @@
     },
     {
      "t": "17:00",
-     "ko": "2026-12-20T17:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-20T17:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Mount St. Mary's Mountaineers",
@@ -355,10 +365,15 @@
      "side": "h",
      "pick": "Mount St. Mary's Mountaineers",
      "c": 0.8641,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "15:00",
@@ -1409,35 +1424,6 @@
      "res": "2-1"
     },
     {
-     "t": "15:00",
-     "ko": "2026-12-20T15:00:00Z",
-     "lg": "be.1",
-     "lgName": "Pro League",
-     "country": "Belgium",
-     "h": "STVV",
-     "a": "KV Kortrijk",
-     "side": "h",
-     "pick": "STVV",
-     "c": 0.6449,
-     "p": {
-      "h": 0.6449,
-      "d": 0.2171,
-      "a": 0.138
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5186,
-     "o25": 0.5296,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "00:30",
      "ko": "2026-12-20T00:30:00Z",
      "lg": "NCAA FBS",
@@ -1478,6 +1464,27 @@
      "status": "won",
      "score": null,
      "res": "78-48"
+    },
+    {
+     "t": "17:00",
+     "ko": "2026-12-20T17:00:00Z",
+     "lg": "NCAA",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Colgate Raiders",
+     "a": "Siena Saints",
+     "side": "a",
+     "pick": "Siena Saints",
+     "c": 0.6347,
+     "p": null,
+     "hit": 0.6027,
+     "hitN": 659,
+     "list": false,
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "02:00",
@@ -1526,11 +1533,11 @@
      "res": null
     },
     {
-     "t": "19:30",
+     "t": "17:30",
      "ko": "2026-12-20T17:30:00Z",
      "lg": "gr.1",
-     "lgName": "Super League",
-     "country": "Greece",
+     "lgName": "Greece Super League",
+     "sport": "football",
      "h": "Aris Thessaloniki",
      "a": "AEK",
      "side": "a",
@@ -1541,18 +1548,14 @@
       "d": 0.2304,
       "a": 0.6259
      },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.509,
-     "o25": 0.5133,
      "hit": 0.7052,
      "hitN": 78,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "16:00",
@@ -1578,22 +1581,6 @@
      "status": "started",
      "score": null,
      "res": null
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-20T17:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Colgate Raiders",
-     "a": "Siena Saints",
-     "side": "a",
-     "pick": "Siena Saints",
-     "c": 0.6247,
-     "hit": 0.6027,
-     "hitN": 659,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "15:00",
@@ -2384,18 +2371,18 @@
      "a": "Club Brugge",
      "side": "h",
      "pick": "Royale Union Saint-Gilloise",
-     "c": 0.5494,
+     "c": 0.5478,
      "p": {
-      "h": 0.5494,
-      "d": 0.2528,
-      "a": 0.1978
+      "h": 0.5478,
+      "d": 0.2541,
+      "a": 0.1981
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5266,
-     "o25": 0.5137,
+     "btts": 0.5254,
+     "o25": 0.5119,
      "hit": 0.4896,
      "hitN": 194,
      "celtic": false,
@@ -4240,18 +4227,18 @@
      "a": "KAA Gent",
      "side": "a",
      "pick": "KAA Gent",
-     "c": 0.4324,
+     "c": 0.4312,
      "p": {
-      "h": 0.2989,
-      "d": 0.2687,
-      "a": 0.4324
+      "h": 0.299,
+      "d": 0.2698,
+      "a": 0.4312
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5508,
-     "o25": 0.5243,
+     "btts": 0.5493,
+     "o25": 0.5224,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -5869,8 +5856,8 @@
      "won": 15,
      "lost": 4,
      "void": 0,
-     "started": 7,
-     "upcoming": 18
+     "started": 8,
+     "upcoming": 17
     },
     "groupA": {
      "n": 5,
@@ -6299,22 +6286,6 @@
      "unrated": false
     },
     {
-     "t": "01:30",
-     "ko": "2026-12-21T01:30Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Loyola Chicago Ramblers",
-     "a": "Nevada Wolf Pack",
-     "side": "a",
-     "pick": "Nevada Wolf Pack",
-     "c": 0.7413,
-     "hit": 0.6884,
-     "hitN": 600,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "20:00",
      "ko": "2026-12-21T20:00Z",
      "lg": "ncaab",
@@ -6341,6 +6312,22 @@
      "side": "h",
      "pick": "UTEP Miners",
      "c": 0.7252,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "01:30",
+     "ko": "2026-12-21T01:30Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Loyola Chicago Ramblers",
+     "a": "Nevada Wolf Pack",
+     "side": "a",
+     "pick": "Nevada Wolf Pack",
+     "c": 0.7245,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
@@ -15857,35 +15844,6 @@
      "unrated": false
     },
     {
-     "t": "12:30",
-     "ko": "2026-12-26T12:30:00Z",
-     "lg": "be.1",
-     "lgName": "Pro League",
-     "country": "Belgium",
-     "h": "Club Brugge",
-     "a": "Sporting Charleroi",
-     "side": "h",
-     "pick": "Club Brugge",
-     "c": 0.6203,
-     "p": {
-      "h": 0.6203,
-      "d": 0.2149,
-      "a": 0.1648
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5479,
-     "o25": 0.5553,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-26T15:00:00Z",
      "lg": "en.6n",
@@ -15907,6 +15865,35 @@
      ],
      "btts": 0.5517,
      "o25": 0.5593,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "12:30",
+     "ko": "2026-12-26T12:30:00Z",
+     "lg": "be.1",
+     "lgName": "Pro League",
+     "country": "Belgium",
+     "h": "Club Brugge",
+     "a": "Sporting Charleroi",
+     "side": "h",
+     "pick": "Club Brugge",
+     "c": 0.6187,
+     "p": {
+      "h": 0.6187,
+      "d": 0.2162,
+      "a": 0.1651
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5465,
+     "o25": 0.5533,
      "hit": 0.7052,
      "hitN": 78,
      "celtic": false,
@@ -16330,18 +16317,18 @@
      "a": "Royale Union Saint-Gilloise",
      "side": "a",
      "pick": "Royale Union Saint-Gilloise",
-     "c": 0.5785,
+     "c": 0.5765,
      "p": {
-      "h": 0.1683,
-      "d": 0.2531,
-      "a": 0.5785
+      "h": 0.1688,
+      "d": 0.2547,
+      "a": 0.5765
      },
      "score": [
       0,
       1
      ],
-     "btts": 0.5054,
-     "o25": 0.4964,
+     "btts": 0.5041,
+     "o25": 0.4944,
      "hit": 0.5352,
      "hitN": 99,
      "celtic": false,
@@ -18273,18 +18260,18 @@
      "a": "KVC Westerlo",
      "side": "h",
      "pick": "OH Leuven",
-     "c": 0.4364,
+     "c": 0.4354,
      "p": {
-      "h": 0.4364,
-      "d": 0.2716,
-      "a": 0.2921
+      "h": 0.4354,
+      "d": 0.2727,
+      "a": 0.2918
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5453,
-     "o25": 0.5179,
+     "btts": 0.5438,
+     "o25": 0.5159,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -18575,6 +18562,35 @@
      ],
      "btts": 0.5696,
      "o25": 0.547,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2026-12-26T15:00:00Z",
+     "lg": "be.1",
+     "lgName": "Pro League",
+     "country": "Belgium",
+     "h": "KV Kortrijk",
+     "a": "Cercle Brugge",
+     "side": "a",
+     "pick": "Cercle Brugge",
+     "c": 0.4151,
+     "p": {
+      "h": 0.2953,
+      "d": 0.2896,
+      "a": 0.4151
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5236,
+     "o25": 0.4891,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -19068,35 +19084,6 @@
      ],
      "btts": 0.5255,
      "o25": 0.4901,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-26T15:00:00Z",
-     "lg": "be.1",
-     "lgName": "Pro League",
-     "country": "Belgium",
-     "h": "KV Kortrijk",
-     "a": "Cercle Brugge",
-     "side": "a",
-     "pick": "Cercle Brugge",
-     "c": 0.3934,
-     "p": {
-      "h": 0.3109,
-      "d": 0.2957,
-      "a": 0.3934
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5191,
-     "o25": 0.482,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -19607,18 +19594,18 @@
      "a": "SK Beveren",
      "side": "h",
      "pick": "RAAL La Louvi\u00e8re",
-     "c": 0.364,
+     "c": 0.3634,
      "p": {
-      "h": 0.364,
-      "d": 0.2916,
-      "a": 0.3443
+      "h": 0.3634,
+      "d": 0.2928,
+      "a": 0.3438
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5273,
-     "o25": 0.4911,
+     "btts": 0.5258,
+     "o25": 0.4891,
      "hit": null,
      "hitN": null,
      "celtic": true,
