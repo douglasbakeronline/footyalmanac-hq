@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T16:12:17",
- "fetched": "2026-12-20T16:15:46.709868+00:00",
+ "generated": "2026-12-20T16:29:38",
+ "fetched": "2026-12-20T16:46:39.633613+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -882,8 +882,8 @@
      "t": "16:30",
      "ko": "2026-12-20T16:30:00Z",
      "lg": "en.1",
-     "lgName": "Premier League",
-     "country": "England",
+     "lgName": "England Premier League",
+     "sport": "football",
      "h": "Arsenal",
      "a": "Manchester United",
      "side": "h",
@@ -894,18 +894,14 @@
       "d": 0.178,
       "a": 0.1013
      },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5213,
-     "o25": 0.558,
      "hit": 0.718,
      "hitN": 39,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "18:00",
@@ -1582,6 +1578,22 @@
      "status": "started",
      "score": null,
      "res": null
+    },
+    {
+     "t": "17:00",
+     "ko": "2026-12-20T17:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Colgate Raiders",
+     "a": "Siena Saints",
+     "side": "a",
+     "pick": "Siena Saints",
+     "c": 0.6247,
+     "hit": 0.6027,
+     "hitN": 659,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "15:00",
@@ -4973,35 +4985,6 @@
      "unrated": false
     },
     {
-     "t": "14:30",
-     "ko": "2026-12-20T14:30:00Z",
-     "lg": "en.w1",
-     "lgName": "Women's Super League",
-     "country": "England",
-     "h": "Manchester United",
-     "a": "Tottenham Hotspur",
-     "side": "h",
-     "pick": "Manchester United",
-     "c": 0.391,
-     "p": {
-      "h": 0.391,
-      "d": 0.2738,
-      "a": 0.3353
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5503,
-     "o25": 0.5209,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "15:30",
      "ko": "2026-12-20T15:30:00Z",
      "lg": "af.876",
@@ -5882,11 +5865,11 @@
      "upcoming": 18
     },
     "reserve": {
-     "n": 43,
+     "n": 44,
      "won": 15,
      "lost": 4,
      "void": 0,
-     "started": 6,
+     "started": 7,
      "upcoming": 18
     },
     "groupA": {
