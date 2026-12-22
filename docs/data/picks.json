@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:02:24",
- "fetched": "2026-12-22T18:04:51.026410+00:00",
+ "generated": "2026-12-22T18:29:07",
+ "fetched": "2026-12-22T18:43:10.053507+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -1029,8 +1029,8 @@
     },
     {
      "t": "18:30",
-     "ko": "2026-12-22T18:30Z",
-     "lg": "cfb",
+     "ko": "2026-12-22T18:30:00Z",
+     "lg": "NCAA FBS",
      "lgName": "NCAA FBS",
      "sport": "cfb",
      "h": "Miami (OH) RedHawks",
@@ -1038,10 +1038,15 @@
      "side": "h",
      "pick": "Miami (OH) RedHawks",
      "c": 0.6783,
+     "p": null,
      "hit": 0.7194,
      "hitN": 121,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "00:30",
@@ -1575,6 +1580,22 @@
      "reserve": false
     },
     {
+     "t": "00:00",
+     "ko": "2026-12-23T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Boston College Eagles",
+     "a": "Stonehill Skyhawks",
+     "side": "h",
+     "pick": "Boston College Eagles",
+     "c": 0.9703,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "02:00",
      "ko": "2026-12-23T02:00Z",
      "lg": "ncaab",
@@ -1585,22 +1606,6 @@
      "side": "h",
      "pick": "BYU Cougars",
      "c": 0.9694,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-23T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Boston College Eagles",
-     "a": "Stonehill Skyhawks",
-     "side": "h",
-     "pick": "Boston College Eagles",
-     "c": 0.9674,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -1946,9 +1951,9 @@
      "a": "St. Thomas Tommies",
      "side": "h",
      "pick": "Stanford Cardinal",
-     "c": 0.8082,
-     "hit": 0.7818,
-     "hitN": 600,
+     "c": 0.7987,
+     "hit": 0.7521,
+     "hitN": 585,
      "list": false,
      "reserve": true
     },
