@@ -1,17 +1,17 @@
 {
- "id": 1798083090226,
- "time": "2026-12-24T03:31:30.226416+00:00",
- "trigger": "work",
+ "id": 1798122126032,
+ "time": "2026-12-24T14:22:06.032245+00:00",
+ "trigger": "scheduled 13:30",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 359 of 392 landed against 354 expected (92% landed, 90% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.8); 522 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 345 of 378 landed against 341 expected (91% landed, 90% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.9); 495 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 9/18 against 14 expected. Dev work: PR #827 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "scout",
-   "yesterday": "Swept 492 football fixtures across 50 competitions for 2026-12-24, plus 215 other-sport and 0 tennis matches.",
+   "yesterday": "Swept 495 football fixtures across 50 competitions for 2026-12-24, plus 215 other-sport and 0 tennis matches.",
    "today": "Next sweep at 13:00 for late-added fixtures and kick-off changes. Dev work: PR #846 Add a free data source for an uncovered league (shipped, evidence only).",
    "blockers": "None."
   },
@@ -30,7 +30,7 @@
   {
    "agent": "ratings",
    "yesterday": "Calibration refit 2026-11-23: log loss 1.006 vs shipped 1.0069 (delta -0.0009).",
-   "today": "Rate today's 492 fixtures; overall log loss is 1.0045. Dev work: PR #855 Test one ratings improvement (checking).",
+   "today": "Rate today's 495 fixtures; overall log loss is 1.0045. Dev work: PR #855 Test one ratings improvement (checking).",
    "blockers": "None."
   },
   {
@@ -41,19 +41,19 @@
   },
   {
    "agent": "sports",
-   "yesterday": "Other sports: NFL 109/176, MLB 27/40, NBA 285/446, RUGBY 107/152, CFB 364/521, NCAAB 1779/2335, WNBA 9/11. Tennis 64% over 1622 matches (expected 64%).",
+   "yesterday": "Other sports: NFL 109/176, MLB 27/40, NBA 289/453, RUGBY 107/152, CFB 366/523, NCAAB 1780/2336, WNBA 9/11. Tennis 64% over 1622 matches (expected 64%).",
    "today": "Build up NBA and rugby graded history before they go on the board. Dev work: PR #881 WTA landing below its quotes (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "auditor",
-   "yesterday": "Graded 2026-12-24: 1/1 correct (100%). Daily List misses: Al Hussein v Shabab Al Ordon (79%, finished 1-4).",
+   "yesterday": "Graded 2026-12-24: 4/4 correct (100%). Daily List misses: Al Hussein v Shabab Al Ordon (79%, finished 1-4).",
    "today": "Grade early kick-offs at 13:00 and the full day at 23:30. Dev work: PR #826 Audit the grading of recent results (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "calib",
-   "yesterday": "Biggest calibration gap: picks at 40%-50% won 48% vs 45% expected (8285 games).",
+   "yesterday": "Biggest calibration gap: picks at 40%-50% won 48% vs 45% expected (8288 games).",
    "today": "Track tiers: Strong 79% vs 77%, Firm 71% vs 68%, Lean 61% vs 59%. Dev work: PR #869 Football 65-70% band lands over its quote (shipped, evidence only).",
    "blockers": "None."
   },
@@ -77,7 +77,7 @@
   },
   {
    "agent": "h2",
-   "yesterday": "94% of today's picks carry a live bookmaker price (target 60%).",
+   "yesterday": "88% of today's picks carry a live bookmaker price (target 60%).",
    "today": "Price every candidate leg before the 07:45 briefing and flag anything still on an estimate.",
    "blockers": "None."
   },
@@ -89,7 +89,7 @@
   },
   {
    "agent": "h4",
-   "yesterday": "Legs since 2026-10-19: 72% landed against 74% quoted over 446.",
+   "yesterday": "Legs since 2026-10-19: 72% landed against 74% quoted over 447.",
    "today": "Compare each settled leg's quote with the bookmaker's fair chance, by price range.",
    "blockers": "None."
   },
@@ -101,7 +101,7 @@
   },
   {
    "agent": "h6",
-   "yesterday": "CFB: 364/521 correct (70%, target 55%).",
+   "yesterday": "CFB: 366/523 correct (70%, target 55%).",
    "today": "Grow graded history before the sport goes on the board.",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.9158,
+   "actual": 0.9127,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": 0.012599999999999945,
+   "actual": 0.010199999999999987,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -144,7 +144,7 @@
   {
    "owner": "calib",
    "name": "Largest calibration gap",
-   "actual": 0.032200000000000006,
+   "actual": 0.032399999999999984,
    "target": 0.05,
    "fmt": "pct",
    "higher": false,
@@ -225,7 +225,7 @@
   {
    "owner": "h2",
    "name": "Legs with a live price",
-   "actual": 0.9375,
+   "actual": 0.875,
    "target": 0.6,
    "fmt": "pct",
    "higher": true,
@@ -243,7 +243,7 @@
   {
    "owner": "h4",
    "name": "Legs landed minus quoted",
-   "actual": -0.01847443946188343,
+   "actual": -0.01790559284116333,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -261,7 +261,7 @@
   {
    "owner": "h6",
    "name": "CFB hit rate",
-   "actual": 0.6986564299424184,
+   "actual": 0.6998087954110899,
    "target": 0.55,
    "fmt": "pct",
    "higher": true,
@@ -281,7 +281,7 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "20 of 51 Card days had no full-rule group",
+   "title": "21 of 52 Card days had no full-rule group",
    "score": 8.0,
    "metric": "card"
   },
@@ -296,7 +296,7 @@
    "key": "hq-band-65",
    "owner": "calib",
    "title": "Football 65-70% band lands over its quote",
-   "score": 5.66,
+   "score": 5.74,
    "metric": "honesty"
   },
   {
@@ -341,25 +341,25 @@
     "quoted": 0.3853,
     "landed": 0.2586
    },
-   "emptyDays": 20,
+   "emptyDays": 21,
    "closingMovePct": 0.62
   },
   "list": {
    "football": {
-    "n": 88,
-    "won": 73,
-    "expected": 73.1,
-    "z": -0.02,
-    "quoted": 0.8304,
-    "landed": 0.8295
+    "n": 87,
+    "won": 71,
+    "expected": 72.2,
+    "z": -0.35,
+    "quoted": 0.83,
+    "landed": 0.8161
    },
    "tennis": {
-    "n": 29,
-    "won": 23,
-    "expected": 24.6,
-    "z": -0.84,
-    "quoted": 0.8481,
-    "landed": 0.7931
+    "n": 28,
+    "won": 22,
+    "expected": 23.7,
+    "z": -0.93,
+    "quoted": 0.8478,
+    "landed": 0.7857
    },
    "nba": {
     "n": 14,
@@ -370,12 +370,12 @@
     "landed": 0.7857
    },
    "ncaab": {
-    "n": 246,
-    "won": 240,
-    "expected": 231.2,
-    "z": 2.4,
-    "quoted": 0.9398,
-    "landed": 0.9756
+    "n": 234,
+    "won": 229,
+    "expected": 220.0,
+    "z": 2.52,
+    "quoted": 0.9402,
+    "landed": 0.9786
    },
    "nfl": {
     "n": 4,
@@ -395,39 +395,46 @@
    }
   },
   "listAll": {
-   "n": 392,
-   "won": 359,
-   "expected": 354.0,
-   "z": 0.87,
-   "quoted": 0.9032,
-   "landed": 0.9158
+   "n": 378,
+   "won": 345,
+   "expected": 341.1,
+   "z": 0.69,
+   "quoted": 0.9025,
+   "landed": 0.9127
   },
   "honesty": {
    "worstBand": {
-    "n": 5626,
-    "won": 3901,
-    "expected": 3801.6,
-    "z": 2.83,
+    "n": 5640,
+    "won": 3912,
+    "expected": 3811.1,
+    "z": 2.87,
     "quoted": 0.6757,
-    "landed": 0.6934,
+    "landed": 0.6936,
     "band": "65-70%"
    }
   },
   "coverage": {
-   "fixtures": 522,
+   "fixtures": 495,
    "unrated": 0
   }
  },
  "outcomes": {
   "days": 7,
-  "merged": 33,
+  "merged": 34,
   "count": {
    "model": 2,
    "data": 0,
    "tests": 2,
-   "evidence": 29
+   "evidence": 30
   },
   "items": [
+   {
+    "n": 891,
+    "title": "Card legs priced 1.0-1.3 land below their chance",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/891",
+    "owner": "value",
+    "outcome": "evidence"
+   },
    {
     "n": 881,
     "title": "WTA landing below its quotes",
@@ -504,17 +511,23 @@
     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/870",
     "owner": "value",
     "outcome": "evidence"
-   },
-   {
-    "n": 869,
-    "title": "Football 65-70% band lands over its quote",
-    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/869",
-    "owner": "calib",
-    "outcome": "evidence"
    }
   ]
  },
  "dev": [
+  {
+   "n": 891,
+   "title": "[value] Card legs priced 1.0-1.3 land below their chance",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/891",
+   "owner": "value",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-24T14:16:54Z",
+   "merged": "2026-12-24T14:19:31Z",
+   "closed": "2026-12-24T14:19:31Z",
+   "objective": "hq-card-price-1.0",
+   "outcome": "evidence"
+  },
   {
    "n": 881,
    "title": "[sports] WTA landing below its quotes",
@@ -657,28 +670,15 @@
    "closed": "2026-12-22T23:39:35Z",
    "objective": "hq-card-price-1.3",
    "outcome": "evidence"
-  },
-  {
-   "n": 869,
-   "title": "[calib] Football 65-70% band lands over its quote",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/869",
-   "owner": "calib",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-22T23:31:04Z",
-   "merged": "2026-12-22T23:33:38Z",
-   "closed": "2026-12-22T23:33:39Z",
-   "objective": "hq-band-65",
-   "outcome": "evidence"
   }
  ],
  "shipped": [
+  "PR #891 Card legs priced 1.0-1.3 land below their chance (shipped, evidence only) by value",
   "PR #881 WTA landing below its quotes (shipped, evidence only) by Theo",
   "PR #880 Legs priced 1.6-2.2 land below their chance (shipped, evidence only) by value",
   "PR #879 Tennis legs: 49/76 against 56 expected (shipped, evidence only) by legs",
   "PR #878 When to take the Card's prices (shipped, evidence only) by odds",
-  "PR #877 England Southern League Premier Central lands below its quotes (shipped, evidence only) by Mia",
-  "PR #876 Stake size and bankroll for the Card (shipped, evidence only) by value"
+  "PR #877 England Southern League Premier Central lands below its quotes (shipped, evidence only) by Mia"
  ],
  "lessons": [
   "Daily List miss: Al Hussein v Shabab Al Ordon (79%, finished 1-4)",
@@ -686,13 +686,13 @@
   "Weakest league: Antigua And Barbuda Premier Division at 30% over 30 games"
  ],
  "stats": {
-  "fixtures": 492,
+  "fixtures": 495,
   "competitions": 50,
   "listPicks": 7,
-  "overallAcc": 0.512,
+  "overallAcc": 0.5121,
   "listAcc": 0.8233,
   "listN": 300,
-  "graded": 20767,
+  "graded": 20771,
   "logLoss": 1.0045,
   "dayAcc": 1.0,
   "dayDate": "2026-12-24",
@@ -743,12 +743,12 @@
     "name": "No read",
     "k": 0,
     "min": 0.0,
-    "n": 16467,
-    "correct": 7720,
-    "hit": 0.4688,
+    "n": 16471,
+    "correct": 7724,
+    "hit": 0.4689,
     "expected": 0.444,
-    "reads": 11105,
-    "readHit": 0.6744,
+    "reads": 11109,
+    "readHit": 0.6745,
     "expectedRead": 0.6619,
     "drawnOut": 4219
    }
@@ -757,23 +757,23 @@
    {
     "from": 0.0,
     "to": 0.4,
-    "n": 4761,
-    "hit": 0.3932,
-    "won": 1872,
+    "n": 4762,
+    "hit": 0.3933,
+    "won": 1873,
     "expected": 0.375,
-    "reads": 3160,
-    "readHit": 0.6637,
+    "reads": 3161,
+    "readHit": 0.6638,
     "expectedRead": 0.6537
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 8285,
-    "hit": 0.4781,
-    "won": 3961,
+    "n": 8288,
+    "hit": 0.4783,
+    "won": 3964,
     "expected": 0.4459,
-    "reads": 5662,
-    "readHit": 0.6834,
+    "reads": 5665,
+    "readHit": 0.6835,
     "expectedRead": 0.6679
    },
    {
@@ -814,7 +814,7 @@
    {
     "date": "2026-12-24",
     "acc": 1.0,
-    "n": 1
+    "n": 4
    },
    {
     "date": "2026-12-23",
@@ -823,8 +823,8 @@
    },
    {
     "date": "2026-12-22",
-    "acc": 0.5714,
-    "n": 35
+    "acc": 0.5833,
+    "n": 36
    },
    {
     "date": "2026-12-21",
