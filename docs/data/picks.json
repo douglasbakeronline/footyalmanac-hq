@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T03:24:28",
- "fetched": "2026-12-24T03:31:35.033166+00:00",
+ "generated": "2026-12-24T07:12:31",
+ "fetched": "2026-12-24T07:58:48.912964+00:00",
  "bar": 0.8,
  "days": [
   {
@@ -66,9 +66,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "96-104"
     },
     {
      "t": "00:30",
@@ -129,9 +129,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "111-117"
     },
     {
      "t": "01:00",
@@ -150,9 +150,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "68-75"
     },
     {
      "t": "00:30",
@@ -213,9 +213,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "110-132"
     },
     {
      "t": "01:00",
@@ -234,9 +234,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "98-108"
     },
     {
      "t": "16:45",
@@ -284,9 +284,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "141-104"
     },
     {
      "t": "00:00",
@@ -326,9 +326,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "82-111"
     },
     {
      "t": "16:00",
@@ -1154,10 +1154,10 @@
     },
     "reserve": {
      "n": 12,
-     "won": 2,
-     "lost": 3,
+     "won": 7,
+     "lost": 5,
      "void": 0,
-     "started": 7,
+     "started": 0,
      "upcoming": 0
     },
     "groupA": {
@@ -1210,22 +1210,6 @@
      "list": false,
      "reserve": false,
      "unrated": false
-    },
-    {
-     "t": "22:00",
-     "ko": "2026-12-25T22:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Los Angeles Lakers",
-     "a": "Philadelphia 76ers",
-     "side": "h",
-     "pick": "Los Angeles Lakers",
-     "c": 0.7492,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "12:50",
@@ -1302,22 +1286,6 @@
      "unrated": false
     },
     {
-     "t": "19:30",
-     "ko": "2026-12-25T19:30Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Boston Celtics",
-     "a": "Miami Heat",
-     "side": "h",
-     "pick": "Boston Celtics",
-     "c": 0.7111,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "14:00",
      "ko": "2026-12-25T14:00:00Z",
      "lg": "af.187",
@@ -1392,16 +1360,16 @@
      "unrated": false
     },
     {
-     "t": "17:00",
-     "ko": "2026-12-25T17:00Z",
+     "t": "19:30",
+     "ko": "2026-12-25T19:30Z",
      "lg": "nba",
      "lgName": "NBA",
      "sport": "nba",
-     "h": "New York Knicks",
-     "a": "San Antonio Spurs",
-     "side": "a",
-     "pick": "San Antonio Spurs",
-     "c": 0.6784,
+     "h": "Boston Celtics",
+     "a": "Miami Heat",
+     "side": "h",
+     "pick": "Boston Celtics",
+     "c": 0.6852,
      "hit": 0.6776,
      "hitN": 183,
      "list": false,
@@ -1466,6 +1434,22 @@
      "unrated": false
     },
     {
+     "t": "17:00",
+     "ko": "2026-12-25T17:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "New York Knicks",
+     "a": "San Antonio Spurs",
+     "side": "a",
+     "pick": "San Antonio Spurs",
+     "c": 0.6372,
+     "hit": 0.6496,
+     "hitN": 197,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "01:15",
      "ko": "2026-12-25T01:15Z",
      "lg": "nfl",
@@ -1478,6 +1462,22 @@
      "c": 0.6269,
      "hit": 0.6537,
      "hitN": 52,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "22:00",
+     "ko": "2026-12-25T22:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Los Angeles Lakers",
+     "a": "Philadelphia 76ers",
+     "side": "h",
+     "pick": "Los Angeles Lakers",
+     "c": 0.6269,
+     "hit": 0.6496,
+     "hitN": 197,
      "list": false,
      "reserve": true
     },
@@ -2442,7 +2442,7 @@
   },
   {
    "date": "2026-12-26",
-   "count": 176,
+   "count": 177,
    "games": [
     {
      "t": "15:05",
@@ -2960,6 +2960,22 @@
      "unrated": false
     },
     {
+     "t": "23:00",
+     "ko": "2026-12-26T23:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Brooklyn Nets",
+     "a": "New Orleans Pelicans",
+     "side": "h",
+     "pick": "Brooklyn Nets",
+     "c": 0.6616,
+     "hit": 0.6776,
+     "hitN": 183,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "17:30",
      "ko": "2026-12-26T17:30Z",
      "lg": "rugby",
@@ -3066,22 +3082,6 @@
      "reserve": true
     },
     {
-     "t": "23:00",
-     "ko": "2026-12-26T23:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Brooklyn Nets",
-     "a": "New Orleans Pelicans",
-     "side": "h",
-     "pick": "Brooklyn Nets",
-     "c": 0.6516,
-     "hit": 0.6776,
-     "hitN": 183,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "15:00",
      "ko": "2026-12-26T15:00:00Z",
      "lg": "af.311",
@@ -3111,22 +3111,6 @@
      "unrated": false
     },
     {
-     "t": "01:00",
-     "ko": "2026-12-26T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Minnesota Timberwolves",
-     "a": "Oklahoma City Thunder",
-     "side": "h",
-     "pick": "Minnesota Timberwolves",
-     "c": 0.6416,
-     "hit": 0.6496,
-     "hitN": 197,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "14:30",
      "ko": "2026-12-26T14:30:00Z",
      "lg": "af.968",
@@ -3154,6 +3138,22 @@
      "list": false,
      "reserve": true,
      "unrated": false
+    },
+    {
+     "t": "22:00",
+     "ko": "2026-12-26T22:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Utah Jazz",
+     "a": "Indiana Pacers",
+     "side": "a",
+     "pick": "Indiana Pacers",
+     "c": 0.6344,
+     "hit": 0.6496,
+     "hitN": 197,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "15:00",
@@ -3299,6 +3299,22 @@
      "list": false,
      "reserve": true,
      "unrated": false
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-26T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Minnesota Timberwolves",
+     "a": "Oklahoma City Thunder",
+     "side": "h",
+     "pick": "Minnesota Timberwolves",
+     "c": 0.6204,
+     "hit": 0.6496,
+     "hitN": 197,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "15:00",
@@ -7514,7 +7530,7 @@
      "a": "Milwaukee Bucks",
      "side": "h",
      "pick": "Orlando Magic",
-     "c": 0.7906,
+     "c": 0.7948,
      "hit": 0.7668,
      "hitN": 133,
      "list": false,
@@ -7578,7 +7594,7 @@
      "a": "Oklahoma City Thunder",
      "side": "h",
      "pick": "Houston Rockets",
-     "c": 0.7127,
+     "c": 0.7036,
      "hit": 0.7741,
      "hitN": 177,
      "list": false,
@@ -7594,9 +7610,9 @@
      "a": "Memphis Grizzlies",
      "side": "a",
      "pick": "Memphis Grizzlies",
-     "c": 0.6995,
-     "hit": 0.6776,
-     "hitN": 183,
+     "c": 0.7007,
+     "hit": 0.7741,
+     "hitN": 177,
      "list": false,
      "reserve": true
     },
@@ -7871,6 +7887,22 @@
      "unrated": false
     },
     {
+     "t": "00:00",
+     "ko": "2026-12-27T00:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Orlando Magic",
+     "a": "Toronto Raptors",
+     "side": "h",
+     "pick": "Orlando Magic",
+     "c": 0.6443,
+     "hit": 0.6496,
+     "hitN": 197,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "21:25",
      "ko": "2026-12-27T21:25Z",
      "lg": "nfl",
@@ -7883,22 +7915,6 @@
      "c": 0.6376,
      "hit": 0.6537,
      "hitN": 52,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-27T00:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Orlando Magic",
-     "a": "Toronto Raptors",
-     "side": "h",
-     "pick": "Orlando Magic",
-     "c": 0.6244,
-     "hit": 0.6496,
-     "hitN": 197,
      "list": false,
      "reserve": true
     },
@@ -8454,35 +8470,6 @@
      "unrated": false
     },
     {
-     "t": "02:00",
-     "ko": "2026-12-27T02:00:00Z",
-     "lg": "cr.1",
-     "lgName": "Primera Divisi\u00f3n",
-     "country": "Costa Rica",
-     "h": "Cartagin\u00e9s",
-     "a": "Alajuelense",
-     "side": "h",
-     "pick": "Cartagin\u00e9s",
-     "c": 0.4576,
-     "p": {
-      "h": 0.4576,
-      "d": 0.2699,
-      "a": 0.2725
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5418,
-     "o25": 0.5159,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "14:00",
      "ko": "2026-12-27T14:00:00Z",
      "lg": "it.2",
@@ -8652,6 +8639,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "02:00",
+     "ko": "2026-12-27T02:00:00Z",
+     "lg": "cr.1",
+     "lgName": "Primera Divisi\u00f3n",
+     "country": "Costa Rica",
+     "h": "Cartagin\u00e9s",
+     "a": "Alajuelense",
+     "side": "h",
+     "pick": "Cartagin\u00e9s",
+     "c": 0.4364,
+     "p": {
+      "h": 0.4364,
+      "d": 0.2781,
+      "a": 0.2855
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5354,
+     "o25": 0.5056,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -9381,22 +9397,6 @@
      "reserve": true
     },
     {
-     "t": "02:00",
-     "ko": "2026-12-28T02:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Los Angeles Lakers",
-     "a": "Memphis Grizzlies",
-     "side": "h",
-     "pick": "Los Angeles Lakers",
-     "c": 0.7093,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-28T00:00Z",
      "lg": "nba",
@@ -9463,10 +9463,10 @@
      "lg": "nba",
      "lgName": "NBA",
      "sport": "nba",
-     "h": "LA Clippers",
-     "a": "Philadelphia 76ers",
-     "side": "a",
-     "pick": "Philadelphia 76ers",
+     "h": "Los Angeles Lakers",
+     "a": "Memphis Grizzlies",
+     "side": "h",
+     "pick": "Los Angeles Lakers",
      "c": 0.6553,
      "hit": 0.6776,
      "hitN": 183,
@@ -9483,7 +9483,23 @@
      "a": "Minnesota Timberwolves",
      "side": "a",
      "pick": "Minnesota Timberwolves",
-     "c": 0.6307,
+     "c": 0.6549,
+     "hit": 0.6776,
+     "hitN": 183,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "02:00",
+     "ko": "2026-12-28T02:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "LA Clippers",
+     "a": "Philadelphia 76ers",
+     "side": "a",
+     "pick": "Philadelphia 76ers",
+     "c": 0.6371,
      "hit": 0.6496,
      "hitN": 197,
      "list": false,
@@ -12006,22 +12022,6 @@
      "reserve": true
     },
     {
-     "t": "00:30",
-     "ko": "2026-12-29T00:30Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Toronto Raptors",
-     "a": "New Orleans Pelicans",
-     "side": "h",
-     "pick": "Toronto Raptors",
-     "c": 0.7022,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "13:00",
      "ko": "2026-12-29T13:00:00Z",
      "lg": "af.187",
@@ -12049,6 +12049,22 @@
      "list": false,
      "reserve": false,
      "unrated": false
+    },
+    {
+     "t": "00:30",
+     "ko": "2026-12-29T00:30Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Toronto Raptors",
+     "a": "New Orleans Pelicans",
+     "side": "h",
+     "pick": "Toronto Raptors",
+     "c": 0.6935,
+     "hit": 0.6776,
+     "hitN": 183,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "20:00",
@@ -12208,9 +12224,9 @@
      "a": "Golden State Warriors",
      "side": "h",
      "pick": "Phoenix Suns",
-     "c": 0.6519,
-     "hit": 0.6776,
-     "hitN": 183,
+     "c": 0.637,
+     "hit": 0.6496,
+     "hitN": 197,
      "list": false,
      "reserve": true
     },
@@ -15075,6 +15091,22 @@
      "reserve": true
     },
     {
+     "t": "01:00",
+     "ko": "2026-12-30T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Oklahoma City Thunder",
+     "a": "Milwaukee Bucks",
+     "side": "h",
+     "pick": "Oklahoma City Thunder",
+     "c": 0.8142,
+     "hit": 0.854,
+     "hitN": 89,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "18:00",
      "ko": "2026-12-30T18:00Z",
      "lg": "ncaab",
@@ -15105,22 +15137,6 @@
      "hitN": 600,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "01:00",
-     "ko": "2026-12-30T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Oklahoma City Thunder",
-     "a": "Milwaukee Bucks",
-     "side": "h",
-     "pick": "Oklahoma City Thunder",
-     "c": 0.8034,
-     "hit": 0.854,
-     "hitN": 89,
-     "list": true,
-     "reserve": false
     },
     {
      "t": "00:00",
@@ -15277,6 +15293,38 @@
      "reserve": true
     },
     {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Indiana Pacers",
+     "a": "LA Clippers",
+     "side": "h",
+     "pick": "Indiana Pacers",
+     "c": 0.7357,
+     "hit": 0.7741,
+     "hitN": 177,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "03:00",
+     "ko": "2026-12-30T03:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Sacramento Kings",
+     "a": "Philadelphia 76ers",
+     "side": "a",
+     "pick": "Philadelphia 76ers",
+     "c": 0.7327,
+     "hit": 0.7741,
+     "hitN": 177,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "11:00",
      "ko": "2026-12-30T11:00:00Z",
      "lg": "af.410",
@@ -15335,34 +15383,18 @@
      "unrated": false
     },
     {
-     "t": "03:00",
-     "ko": "2026-12-30T03:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Sacramento Kings",
-     "a": "Philadelphia 76ers",
+     "t": "23:00",
+     "ko": "2026-12-30T23:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Providence Friars",
+     "a": "St. John's Red Storm",
      "side": "a",
-     "pick": "Philadelphia 76ers",
-     "c": 0.7277,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-30T00:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Indiana Pacers",
-     "a": "LA Clippers",
-     "side": "h",
-     "pick": "Indiana Pacers",
-     "c": 0.7229,
-     "hit": 0.7741,
-     "hitN": 177,
+     "pick": "St. John's Red Storm",
+     "c": 0.7203,
+     "hit": 0.6884,
+     "hitN": 600,
      "list": false,
      "reserve": true
     },
@@ -15508,22 +15540,6 @@
      "reserve": true
     },
     {
-     "t": "23:00",
-     "ko": "2026-12-30T23:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Providence Friars",
-     "a": "St. John's Red Storm",
-     "side": "a",
-     "pick": "St. John's Red Storm",
-     "c": 0.6708,
-     "hit": 0.6334,
-     "hitN": 622,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-30T00:00Z",
      "lg": "nba",
@@ -15536,22 +15552,6 @@
      "c": 0.6651,
      "hit": 0.6776,
      "hitN": 183,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "01:00",
-     "ko": "2026-12-30T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Memphis Grizzlies",
-     "a": "San Antonio Spurs",
-     "side": "a",
-     "pick": "San Antonio Spurs",
-     "c": 0.6487,
-     "hit": 0.6496,
-     "hitN": 197,
      "list": false,
      "reserve": true
     },
@@ -15613,6 +15613,22 @@
      "c": 0.6344,
      "hit": 0.6642,
      "hitN": 140,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-30T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Memphis Grizzlies",
+     "a": "San Antonio Spurs",
+     "side": "a",
+     "pick": "San Antonio Spurs",
+     "c": 0.6289,
+     "hit": 0.6496,
+     "hitN": 197,
      "list": false,
      "reserve": true
     },
@@ -16888,11 +16904,11 @@
      "a": "New Orleans Pelicans",
      "side": "h",
      "pick": "Detroit Pistons",
-     "c": 0.8,
-     "hit": 0.7668,
-     "hitN": 133,
-     "list": false,
-     "reserve": true
+     "c": 0.8069,
+     "hit": 0.854,
+     "hitN": 89,
+     "list": true,
+     "reserve": false
     },
     {
      "t": "01:00",
@@ -17023,6 +17039,22 @@
      "reserve": true
     },
     {
+     "t": "03:00",
+     "ko": "2026-12-31T03:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Golden State Warriors",
+     "a": "Houston Rockets",
+     "side": "a",
+     "pick": "Houston Rockets",
+     "c": 0.7194,
+     "hit": 0.7741,
+     "hitN": 177,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "01:00",
      "ko": "2026-12-31T01:00Z",
      "lg": "nba",
@@ -17071,22 +17103,6 @@
      "reserve": true
     },
     {
-     "t": "03:00",
-     "ko": "2026-12-31T03:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Golden State Warriors",
-     "a": "Houston Rockets",
-     "side": "a",
-     "pick": "Houston Rockets",
-     "c": 0.703,
-     "hit": 0.7741,
-     "hitN": 177,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-31T00:00Z",
      "lg": "ncaab",
@@ -17128,7 +17144,7 @@
      "a": "Washington Wizards",
      "side": "h",
      "pick": "Toronto Raptors",
-     "c": 0.6778,
+     "c": 0.6588,
      "hit": 0.6776,
      "hitN": 183,
      "list": false,
