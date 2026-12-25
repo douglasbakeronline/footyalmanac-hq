@@ -1,6 +1,19 @@
 {
  "prs": [
   {
+   "n": 899,
+   "title": "[legs] Card tennis legs: 9/18 against 14 expected",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/899",
+   "owner": "legs",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-25T14:11:44Z",
+   "merged": "2026-12-25T14:14:16Z",
+   "closed": "2026-12-25T14:14:16Z",
+   "objective": "hq-card-legs-tennis",
+   "outcome": "evidence"
+  },
+  {
    "n": 897,
    "title": "[legs] Find which legs land at or above their quote",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/897",
@@ -636,23 +649,22 @@
    "closed": "2026-12-14T08:53:12Z",
    "objective": "list-bar",
    "outcome": "evidence"
-  },
-  {
-   "n": 789,
-   "title": "[calib] Check calibration by sport and confidence band",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/789",
-   "owner": "calib",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-14T08:34:00Z",
-   "merged": "2026-12-15T04:52:24Z",
-   "closed": "2026-12-15T04:52:24Z",
-   "objective": "calibration-check",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-25T11:20:36.037702+00:00",
+ "fetched": "2026-12-25T14:17:54.374791+00:00",
  "commits": [
+  {
+   "sha": "cb1ef9e",
+   "msg": "Office agent (legs): Card tennis legs: 9/18 against 14 expected (#899)",
+   "date": "2026-12-25T14:14:16Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/cb1ef9e91d978090771a71065187978b186679ca"
+  },
+  {
+   "sha": "d6a0206",
+   "msg": "Archive predictions and record for 2026-12-25 [skip ci]",
+   "date": "2026-12-25T12:16:25Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/d6a0206dd35de8ddf55afe37eb205732b319e72c"
+  },
   {
    "sha": "b6021e4",
    "msg": "Archive predictions and record for 2026-12-25 [skip ci]",
@@ -760,21 +772,51 @@
    "msg": "Archive predictions and record for 2026-12-24 [skip ci]",
    "date": "2026-12-24T14:41:11Z",
    "url": "https://github.com/douglasbakeronline/footyalmanac/commit/16e51a0efb1ab706371a909149582533b08a491a"
-  },
-  {
-   "sha": "589ce10",
-   "msg": "Office agent (odds): Log why tennis tournaments miss an Odds API key (#894)",
-   "date": "2026-12-24T14:36:41Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/589ce10d0b9b12131e33c73e29edf223a5933376"
-  },
-  {
-   "sha": "2b6f2e4",
-   "msg": "Office agent (scout): Cover Croatia, Serbia, Ukraine, Hungary, Korea or the UAE (#893)",
-   "date": "2026-12-24T14:31:24Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/2b6f2e474a685f73dcc960a30088b05177752b13"
   }
  ],
  "runs": [
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-25T14:11:48Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51797685308"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-25T14:11:47Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51797685193"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-25T14:11:41Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51797671960"
+  },
+  {
+   "conclusion": "",
+   "createdAt": "2026-12-25T14:07:16Z",
+   "name": "Office agents",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51797123058"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-25T13:31:00Z",
+   "name": "Briefing watch",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51792722666"
+  },
+  {
+   "conclusion": "",
+   "createdAt": "2026-12-25T12:18:57Z",
+   "name": "Briefing watch",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51783934884"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-25T12:11:49Z",
+   "name": "Rebuild and publish",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51783058520"
+  },
   {
    "conclusion": "",
    "createdAt": "2026-12-25T11:14:22Z",
@@ -792,48 +834,6 @@
    "createdAt": "2026-12-25T11:04:56Z",
    "name": "Card review",
    "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51774980958"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T10:07:29Z",
-   "name": "Office merge window",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51767921014"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T07:11:21Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51745281660"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T07:05:02Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51744444503"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T05:56:13Z",
-   "name": "Card review",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51735525651"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T05:56:13Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51735525263"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T05:47:58Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51734506294"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-25T02:39:51Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/51710988446"
   }
  ]
 }
