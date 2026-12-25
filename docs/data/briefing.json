@@ -1,24 +1,26 @@
 {
- "time": "2026-12-24T17:51:31.794611+00:00",
- "date": "2026-12-24",
- "stage": "refresh",
+ "time": "2026-12-25T08:15:48.411692+00:00",
+ "date": "2026-12-25",
+ "stage": "briefing",
  "pricing": {
-  "priced": 3,
-  "total": 4,
+  "priced": 23,
+  "total": 24,
   "site": true,
-  "generated": "2026-12-24T17:44:21Z"
+  "generated": "2026-12-25T07:08:01Z"
  },
  "review": {
-  "dropped": [],
+  "dropped": [
+   "Multiplier",
+   "Multiplier (alternative)"
+  ],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 10,
+  "today": 42,
   "list": 0,
-  "tomorrow": 45
+  "tomorrow": 178
  },
- "impactful": [],
- "tomorrow": [
+ "impactful": [
   {
    "sport": "nfl",
    "event": "Chicago Bears v Green Bay Packers",
@@ -44,54 +46,6 @@
    "why": "73% Chicago Bears, rating 1663 v 1544, form LWWWW, at home, calls at this level won 65% (49)"
   },
   {
-   "sport": "nfl",
-   "event": "Philadelphia Eagles v Houston Texans",
-   "comp": "NFL",
-   "when": "2026-12-25T01:15Z",
-   "date": "2026-12-25",
-   "selection": "Houston Texans",
-   "opp": "Philadelphia Eagles",
-   "p": 0.6269,
-   "modelPick": "Houston Texans",
-   "tierName": "Firm",
-   "list": false,
-   "hit": 0.6537,
-   "hitN": 52,
-   "id": "401873140",
-   "elo": [
-    1502,
-    1362
-   ],
-   "homeSide": false,
-   "form": "LLLWW",
-   "status": "pending",
-   "why": "63% Houston Texans, rating 1502 v 1362, form LLLWW, away, calls at this level won 65% (52)"
-  },
-  {
-   "sport": "cfb",
-   "event": "UNLV Rebels v San Diego State Aztecs",
-   "comp": "NCAA FBS",
-   "when": "2026-12-25T00:00Z",
-   "date": "2026-12-25",
-   "selection": "UNLV Rebels",
-   "opp": "San Diego State Aztecs",
-   "p": 0.69,
-   "modelPick": "UNLV Rebels",
-   "tierName": "Firm",
-   "list": false,
-   "hit": 0.7194,
-   "hitN": 121,
-   "id": "401874416",
-   "elo": [
-    1689,
-    1563
-   ],
-   "homeSide": true,
-   "form": "WWWLW",
-   "status": "pending",
-   "why": "69% UNLV Rebels, rating 1689 v 1563, form WWWLW, at home, calls at this level won 72% (121)"
-  },
-  {
    "sport": "nba",
    "event": "Boston Celtics v Miami Heat",
    "comp": "NBA",
@@ -99,7 +53,7 @@
    "date": "2026-12-25",
    "selection": "Boston Celtics",
    "opp": "Miami Heat",
-   "p": 0.6848,
+   "p": 0.6839,
    "modelPick": "Boston Celtics",
    "tierName": "Firm",
    "list": false,
@@ -123,12 +77,12 @@
    "date": "2026-12-25",
    "selection": "San Antonio Spurs",
    "opp": "New York Knicks",
-   "p": 0.6411,
+   "p": 0.6572,
    "modelPick": "San Antonio Spurs",
    "tierName": "Firm",
    "list": false,
-   "hit": 0.6496,
-   "hitN": 197,
+   "hit": 0.6776,
+   "hitN": 183,
    "id": "401909097",
    "elo": [
     1680,
@@ -137,28 +91,278 @@
    "homeSide": false,
    "form": "WWWLW",
    "status": "pending",
-   "why": "64% San Antonio Spurs, rating 1680 v 1514, form WWWLW, away, calls at this level won 65% (197)"
+   "why": "66% San Antonio Spurs, rating 1680 v 1514, form WWWLW, away, calls at this level won 68% (183)"
+  },
+  {
+   "sport": "football",
+   "event": "GC Mascara v Taghit",
+   "comp": "Ligue 2",
+   "lg": "af.187",
+   "country": "Algeria",
+   "tier": 2,
+   "when": "2026-12-25T14:00:00Z",
+   "date": "2026-12-25",
+   "selection": "GC Mascara",
+   "opp": "Taghit",
+   "side": "h",
+   "home": "GC Mascara",
+   "away": "Taghit",
+   "p": 0.8393,
+   "modelPick": "GC Mascara",
+   "list": false,
+   "reserve": false,
+   "hit": 0.8075,
+   "hitN": 644,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.83,
+    0.53
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "84% GC Mascara, likely 2-0, xG 2.8 v 0.5, calls at this level won 81% (644)"
+  },
+  {
+   "sport": "football",
+   "event": "Al-Jazira v Al-Dhafra",
+   "comp": "Pro League",
+   "lg": "af.301",
+   "country": "United Arab Emirates",
+   "tier": 2,
+   "when": "2026-12-25T12:50:00Z",
+   "date": "2026-12-25",
+   "selection": "Al-Jazira",
+   "opp": "Al-Dhafra",
+   "side": "h",
+   "home": "Al-Jazira",
+   "away": "Al-Dhafra",
+   "p": 0.7429,
+   "modelPick": "Al-Jazira",
+   "list": false,
+   "reserve": true,
+   "hit": 0.7405,
+   "hitN": 1426,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.37,
+    0.66
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "74% Al-Jazira, likely 2-0, xG 2.4 v 0.7, calls at this level won 74% (1426)"
+  },
+  {
+   "sport": "football",
+   "event": "Persepolis v Chadormalu",
+   "comp": "Persian Gulf Pro League",
+   "lg": "af.290",
+   "country": "Iran",
+   "tier": 2,
+   "when": "2026-12-25T12:45:00Z",
+   "date": "2026-12-25",
+   "selection": "Persepolis",
+   "opp": "Chadormalu",
+   "side": "h",
+   "home": "Persepolis",
+   "away": "Chadormalu",
+   "p": 0.7129,
+   "modelPick": "Persepolis",
+   "list": false,
+   "reserve": true,
+   "hit": 0.7405,
+   "hitN": 1426,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.17,
+    0.64
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "71% Persepolis, likely 2-0, xG 2.2 v 0.6, calls at this level won 74% (1426)"
+  }
+ ],
+ "tomorrow": [
+  {
+   "sport": "rugby",
+   "event": "Bristol Rugby v Newcastle Falcons",
+   "comp": "Premiership",
+   "when": "2026-12-26T15:05Z",
+   "date": "2026-12-26",
+   "selection": "Bristol Rugby",
+   "opp": "Newcastle Falcons",
+   "p": 0.9631,
+   "modelPick": "Bristol Rugby",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.8768,
+   "hitN": 138,
+   "id": "604649",
+   "elo": [
+    1630,
+    1213
+   ],
+   "homeSide": true,
+   "form": "WLWLW",
+   "status": "pending",
+   "why": "96% Bristol Rugby, rating 1630 v 1213, form WLWLW, at home, calls at this level won 88% (138)"
+  },
+  {
+   "sport": "football",
+   "event": "Huddersfield Town v Blackpool",
+   "comp": "League One",
+   "lg": "en.3",
+   "country": "England",
+   "tier": 3,
+   "when": "2026-12-26T15:00:00Z",
+   "date": "2026-12-26",
+   "selection": "Huddersfield Town",
+   "opp": "Blackpool",
+   "side": "h",
+   "home": "Huddersfield Town",
+   "away": "Blackpool",
+   "p": 0.7296,
+   "modelPick": "Huddersfield Town",
+   "list": false,
+   "reserve": true,
+   "hit": 0.718,
+   "hitN": 39,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.41,
+    0.74
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "73% Huddersfield Town, likely 2-0, xG 2.4 v 0.7, calls at this level won 72% (39)"
+  },
+  {
+   "sport": "football",
+   "event": "Luton Town v Bromley",
+   "comp": "League One",
+   "lg": "en.3",
+   "country": "England",
+   "tier": 3,
+   "when": "2026-12-26T15:00:00Z",
+   "date": "2026-12-26",
+   "selection": "Luton Town",
+   "opp": "Bromley",
+   "side": "h",
+   "home": "Luton Town",
+   "away": "Bromley",
+   "p": 0.7255,
+   "modelPick": "Luton Town",
+   "list": false,
+   "reserve": false,
+   "hit": 0.718,
+   "hitN": 39,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.63,
+    0.92
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "73% Luton Town, likely 2-0, xG 2.6 v 0.9, calls at this level won 72% (39)"
+  },
+  {
+   "sport": "football",
+   "event": "Celtic v Motherwell",
+   "comp": "Premiership",
+   "lg": "sco.1",
+   "country": "Scotland",
+   "tier": 1,
+   "when": "2026-12-26T15:00:00Z",
+   "date": "2026-12-26",
+   "selection": "Celtic",
+   "opp": "Motherwell",
+   "side": "h",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "p": 0.6787,
+   "modelPick": "Celtic",
+   "list": false,
+   "reserve": true,
+   "hit": 0.8148,
+   "hitN": 54,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.11,
+    0.72
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "68% Celtic, likely 2-0, xG 2.1 v 0.7, calls at this level won 81% (54)"
+  },
+  {
+   "sport": "football",
+   "event": "Leicester City v AFC Wimbledon",
+   "comp": "League One",
+   "lg": "en.3",
+   "country": "England",
+   "tier": 3,
+   "when": "2026-12-26T15:00:00Z",
+   "date": "2026-12-26",
+   "selection": "Leicester City",
+   "opp": "AFC Wimbledon",
+   "side": "h",
+   "home": "Leicester City",
+   "away": "AFC Wimbledon",
+   "p": 0.6233,
+   "modelPick": "Leicester City",
+   "list": false,
+   "reserve": false,
+   "hit": 0.7052,
+   "hitN": 78,
+   "score": [
+    1,
+    0
+   ],
+   "xg": [
+    1.88,
+    0.74
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "62% Leicester City, likely 1-0, xG 1.9 v 0.7, calls at this level won 71% (78)"
   }
  ],
  "groups": [],
  "yesterday": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "football": {
-   "n": 59,
-   "correct": 34,
-   "acc": 0.5763
-  },
-  "list": {
-   "n": 1,
-   "won": 0,
-   "misses": [
-    "Al Hussein v Shabab Al Ordon 1-4"
-   ]
+   "n": 32,
+   "correct": 18,
+   "acc": 0.5625
   },
   "sports": {
-   "n": 51,
-   "correct": 43,
-   "acc": 0.8431
+   "n": 21,
+   "correct": 15,
+   "acc": 0.7143
   },
   "oddsTab": {
    "groups": [
@@ -169,100 +373,40 @@
      "seq": 1,
      "rule": 1,
      "wideRule": null,
-     "odds": 2.87,
-     "p": 0.3693,
-     "status": "lost",
+     "odds": 1.34,
+     "p": 0.6269,
+     "status": "won",
      "stake": 1,
      "wide": false,
      "late": false,
      "locked": true,
-     "lockAt": "2026-12-23T16:00:00Z",
+     "lockAt": "2026-12-25T01:15:00Z",
      "span": null,
      "basis": "model",
-     "paid": 0,
-     "paidBest": 0,
+     "paid": 1.34,
+     "paidBest": 1.34,
      "paidLock": null,
-     "legsWon": 2,
-     "legsLost": 2,
+     "legsWon": 1,
+     "legsLost": 0,
      "legsPending": 0,
      "legs": [
       {
-       "pick": "Al Hussein",
-       "event": "Al Hussein v Shabab Al Ordon",
-       "sport": "football",
-       "comp": "League",
-       "when": "2026-12-23T16:00:00Z",
-       "odds": 1.25,
-       "best": 1.25,
+       "pick": "Houston Texans",
+       "event": "Philadelphia Eagles v Houston Texans",
+       "sport": "nfl",
+       "comp": "NFL",
+       "when": "2026-12-25T01:15Z",
+       "odds": 1.34,
+       "best": 1.34,
        "lastOdds": null,
        "lockOdds": null,
        "lockBest": null,
        "lockBook": null,
        "est": false,
-       "p": 0.7917,
-       "status": "lost",
-       "result": "1-4",
-       "opp": 9.6,
-       "rule12Fault": null,
-       "r12": false
-      },
-      {
-       "pick": "New York Knicks",
-       "event": "New York Knicks v Utah Jazz",
-       "sport": "nba",
-       "comp": "NBA",
-       "when": "2026-12-24T00:30Z",
-       "odds": 1.33,
-       "best": 1.33,
-       "lastOdds": 1.31,
-       "lockOdds": null,
-       "lockBest": null,
-       "lockBook": null,
-       "est": false,
-       "p": 0.7849,
-       "status": "lost",
-       "result": "114-127",
-       "opp": 3.47,
-       "rule12Fault": null,
-       "r12": false
-      },
-      {
-       "pick": "San Antonio Spurs",
-       "event": "Brooklyn Nets v San Antonio Spurs",
-       "sport": "nba",
-       "comp": "NBA",
-       "when": "2026-12-24T00:30Z",
-       "odds": 1.19,
-       "best": 1.19,
-       "lastOdds": 1.2,
-       "lockOdds": null,
-       "lockBest": null,
-       "lockBook": null,
-       "est": false,
-       "p": 0.7776,
+       "p": 0.6269,
        "status": "won",
-       "result": "90-94",
-       "opp": 4.98,
-       "rule12Fault": null,
-       "r12": false
-      },
-      {
-       "pick": "Dallas Mavericks",
-       "event": "Sacramento Kings v Dallas Mavericks",
-       "sport": "nba",
-       "comp": "NBA",
-       "when": "2026-12-24T03:00Z",
-       "odds": 1.45,
-       "best": 1.45,
-       "lastOdds": 1.37,
-       "lockOdds": null,
-       "lockBest": null,
-       "lockBook": null,
-       "est": false,
-       "p": 0.7642,
-       "status": "won",
-       "result": "111-117",
-       "opp": 2.86,
+       "result": "13-17",
+       "opp": 3.37,
        "rule12Fault": null,
        "r12": false
       }
@@ -270,23 +414,23 @@
     }
    ],
    "overall": {
-    "groups": 159,
-    "settled": 159,
+    "groups": 158,
+    "settled": 158,
     "won": 54,
-    "z": -1.26,
-    "lost": 105,
+    "z": -1.28,
+    "lost": 104,
     "pending": 0,
-    "legs": 520,
-    "legsWon": 381,
-    "returned": 133.15,
-    "staked": 159,
-    "returnedBest": 136.9,
+    "legs": 513,
+    "legsWon": 376,
+    "returned": 132.68,
+    "staked": 158,
+    "returnedBest": 136.31,
     "returnedLock": 16.44,
     "stakedLock": 19,
-    "expected": 61.6,
-    "unitsStaked": 212,
-    "unitsReturned": 164.76,
-    "unitsReturnedBest": 168.97,
+    "expected": 61.7,
+    "unitsStaked": 211,
+    "unitsReturned": 164.29,
+    "unitsReturnedBest": 168.38,
     "clv": {
      "n": 295,
      "shortened": 109,
@@ -302,7 +446,7 @@
    "legsWon": 0
   }
  },
- "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/101",
- "issue": 101,
- "text": "Good afternoon Douglas. Thursday 24 December, 17:51 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (3 of today's 4 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/102",
+ "issue": 102,
+ "text": "Good morning Douglas. Friday 25 December, 08:15 UK.\n\n### Yesterday\n**Susie (Auditor):** football overall 56% of 32; other sports 15/21.\n\n**Jade (Accumulator Strategist): yesterday's groups**\n\n| Group | Odds | Result | Legs | Lost on |\n|---|---|---|---|---|\n| Daily 2x | 1.34 | Won | 1 won, 0 lost | – |\n\nRunning record: 54 of 158 groups won (tested chances expected 61.7), legs 376/513, return on 1 unit a group -25.32.\n\n### Today: what matters and why\n- **Chicago Bears v Green Bay Packers** (NFL, 18:00): 73% Chicago Bears, rating 1663 v 1544, form LWWWW, at home, calls at this level won 65% (49)\n- **Boston Celtics v Miami Heat** (NBA, 19:30): 68% Boston Celtics, rating 1683 v 1562, form WWWWW, at home, calls at this level won 68% (183)\n- **New York Knicks v San Antonio Spurs** (NBA, 17:00): 66% San Antonio Spurs, rating 1680 v 1514, form WWWLW, away, calls at this level won 68% (183)\n- **GC Mascara v Taghit** (Ligue 2, 14:00): 84% GC Mascara, likely 2-0, xG 2.8 v 0.5, calls at this level won 81% (644)\n- **Al-Jazira v Al-Dhafra** (Pro League, 12:50): 74% Al-Jazira, likely 2-0, xG 2.4 v 0.7, calls at this level won 74% (1426)\n- **Persepolis v Chadormalu** (Persian Gulf Pro League, 12:45): 71% Persepolis, likely 2-0, xG 2.2 v 0.6, calls at this level won 74% (1426)\n\n**Nina (Daily Board):** 42 games rated by the model today, 0 on the Daily List.\n\n### Tomorrow\n- **Bristol Rugby v Newcastle Falcons** (Premiership, 15:05): 96% Bristol Rugby, rating 1630 v 1213, form WLWLW, at home, calls at this level won 88% (138)\n- **Huddersfield Town v Blackpool** (League One, 15:00): 73% Huddersfield Town, likely 2-0, xG 2.4 v 0.7, calls at this level won 72% (39)\n- **Luton Town v Bromley** (League One, 15:00): 73% Luton Town, likely 2-0, xG 2.6 v 0.9, calls at this level won 72% (39)\n- **Celtic v Motherwell** (Premiership, 15:00): 68% Celtic, likely 2-0, xG 2.1 v 0.7, calls at this level won 81% (54)\n- **Leicester City v AFC Wimbledon** (League One, 15:00): 62% Leicester City, likely 1-0, xG 1.9 v 0.7, calls at this level won 71% (78)\n\n### Three groups of five\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (23 of today's 24 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier, Multiplier (alternative).\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
