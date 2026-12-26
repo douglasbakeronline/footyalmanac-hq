@@ -1,73 +1,26 @@
 {
- "time": "2026-12-25T17:52:40.998590+00:00",
- "date": "2026-12-25",
+ "time": "2026-12-26T13:43:33.745130+00:00",
+ "date": "2026-12-26",
  "stage": "refresh",
  "pricing": {
-  "priced": 4,
-  "total": 4,
+  "priced": 54,
+  "total": 58,
   "site": true,
-  "generated": "2026-12-25T17:44:27Z"
+  "generated": "2026-12-26T11:42:40Z"
  },
  "review": {
-  "dropped": [],
+  "dropped": [
+   "Multiplier",
+   "Multiplier (alternative)"
+  ],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 7,
-  "list": 0,
-  "tomorrow": 180
+  "today": 179,
+  "list": 2,
+  "tomorrow": 89
  },
  "impactful": [
-  {
-   "sport": "nfl",
-   "event": "Chicago Bears v Green Bay Packers",
-   "comp": "NFL",
-   "when": "2026-12-25T18:00Z",
-   "date": "2026-12-25",
-   "selection": "Chicago Bears",
-   "opp": "Green Bay Packers",
-   "p": 0.7252,
-   "modelPick": "Chicago Bears",
-   "tierName": "Strong",
-   "list": false,
-   "hit": 0.653,
-   "hitN": 49,
-   "id": "401873141",
-   "elo": [
-    1663,
-    1544
-   ],
-   "homeSide": true,
-   "form": "LWWWW",
-   "status": "pending",
-   "why": "73% Chicago Bears, rating 1663 v 1544, form LWWWW, at home, calls at this level won 65% (49)"
-  },
-  {
-   "sport": "nba",
-   "event": "Boston Celtics v Miami Heat",
-   "comp": "NBA",
-   "when": "2026-12-25T19:30Z",
-   "date": "2026-12-25",
-   "selection": "Boston Celtics",
-   "opp": "Miami Heat",
-   "p": 0.6846,
-   "modelPick": "Boston Celtics",
-   "tierName": "Firm",
-   "list": false,
-   "hit": 0.6776,
-   "hitN": 183,
-   "id": "401909098",
-   "elo": [
-    1683,
-    1562
-   ],
-   "homeSide": true,
-   "form": "WWWWW",
-   "status": "pending",
-   "why": "68% Boston Celtics, rating 1683 v 1562, form WWWWW, at home, calls at this level won 68% (183)"
-  }
- ],
- "tomorrow": [
   {
    "sport": "rugby",
    "event": "Bristol Rugby v Newcastle Falcons",
@@ -94,39 +47,6 @@
   },
   {
    "sport": "football",
-   "event": "Huddersfield Town v Blackpool",
-   "comp": "League One",
-   "lg": "en.3",
-   "country": "England",
-   "tier": 3,
-   "when": "2026-12-26T15:00:00Z",
-   "date": "2026-12-26",
-   "selection": "Huddersfield Town",
-   "opp": "Blackpool",
-   "side": "h",
-   "home": "Huddersfield Town",
-   "away": "Blackpool",
-   "p": 0.7296,
-   "modelPick": "Huddersfield Town",
-   "list": false,
-   "reserve": true,
-   "hit": 0.718,
-   "hitN": 39,
-   "score": [
-    2,
-    0
-   ],
-   "xg": [
-    2.41,
-    0.74
-   ],
-   "rankH": null,
-   "rankA": null,
-   "status": "pending",
-   "why": "73% Huddersfield Town, likely 2-0, xG 2.4 v 0.7, calls at this level won 72% (39)"
-  },
-  {
-   "sport": "football",
    "event": "Luton Town v Bromley",
    "comp": "League One",
    "lg": "en.3",
@@ -139,24 +59,57 @@
    "side": "h",
    "home": "Luton Town",
    "away": "Bromley",
-   "p": 0.7255,
+   "p": 0.7823,
    "modelPick": "Luton Town",
    "list": false,
    "reserve": false,
-   "hit": 0.718,
-   "hitN": 39,
+   "hit": 0.7879,
+   "hitN": 566,
    "score": [
     2,
     0
    ],
    "xg": [
-    2.63,
-    0.92
+    2.57,
+    0.82
    ],
    "rankH": null,
    "rankA": null,
    "status": "pending",
-   "why": "73% Luton Town, likely 2-0, xG 2.6 v 0.9, calls at this level won 72% (39)"
+   "why": "78% Luton Town, likely 2-0, xG 2.6 v 0.8, calls at this level won 79% (566)"
+  },
+  {
+   "sport": "football",
+   "event": "Huddersfield Town v Blackpool",
+   "comp": "League One",
+   "lg": "en.3",
+   "country": "England",
+   "tier": 3,
+   "when": "2026-12-26T15:00:00Z",
+   "date": "2026-12-26",
+   "selection": "Huddersfield Town",
+   "opp": "Blackpool",
+   "side": "h",
+   "home": "Huddersfield Town",
+   "away": "Blackpool",
+   "p": 0.7802,
+   "modelPick": "Huddersfield Town",
+   "list": false,
+   "reserve": true,
+   "hit": 0.7879,
+   "hitN": 566,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.47,
+    0.76
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "78% Huddersfield Town, likely 2-0, xG 2.5 v 0.8, calls at this level won 79% (566)"
   },
   {
    "sport": "football",
@@ -172,24 +125,24 @@
    "side": "h",
    "home": "Celtic",
    "away": "Motherwell",
-   "p": 0.6787,
+   "p": 0.7561,
    "modelPick": "Celtic",
    "list": false,
    "reserve": true,
-   "hit": 0.8148,
-   "hitN": 54,
+   "hit": 0.7879,
+   "hitN": 566,
    "score": [
     2,
     0
    ],
    "xg": [
-    2.11,
-    0.72
+    2.32,
+    0.74
    ],
    "rankH": null,
    "rankA": null,
    "status": "pending",
-   "why": "68% Celtic, likely 2-0, xG 2.1 v 0.7, calls at this level won 81% (54)"
+   "why": "76% Celtic, likely 2-0, xG 2.3 v 0.7, calls at this level won 79% (566)"
   },
   {
    "sport": "football",
@@ -205,24 +158,206 @@
    "side": "h",
    "home": "Leicester City",
    "away": "AFC Wimbledon",
-   "p": 0.6233,
+   "p": 0.6801,
    "modelPick": "Leicester City",
    "list": false,
    "reserve": false,
-   "hit": 0.7052,
-   "hitN": 78,
+   "hit": 0.6838,
+   "hitN": 1240,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    1.98,
+    0.75
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "68% Leicester City, likely 2-0, xG 2.0 v 0.8, calls at this level won 68% (1240)"
+  },
+  {
+   "sport": "football",
+   "event": "Kilmarnock v Rangers",
+   "comp": "Premiership",
+   "lg": "sco.1",
+   "country": "Scotland",
+   "tier": 1,
+   "when": "2026-12-26T17:45:00Z",
+   "date": "2026-12-26",
+   "selection": "Rangers",
+   "opp": "Kilmarnock",
+   "side": "a",
+   "home": "Kilmarnock",
+   "away": "Rangers",
+   "p": 0.6423,
+   "modelPick": "Rangers",
+   "list": false,
+   "reserve": true,
+   "hit": 0.6207,
+   "hitN": 1811,
+   "score": [
+    0,
+    2
+   ],
+   "xg": [
+    0.95,
+    2.06
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "64% Rangers, likely 0-2, xG 0.9 v 2.1, calls at this level won 62% (1811)"
+  }
+ ],
+ "tomorrow": [
+  {
+   "sport": "rugby",
+   "event": "Benetton Treviso v Zebre",
+   "comp": "URC",
+   "when": "2026-12-27T13:30Z",
+   "date": "2026-12-27",
+   "selection": "Benetton Treviso",
+   "opp": "Zebre",
+   "p": 0.9317,
+   "modelPick": "Benetton Treviso",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.8768,
+   "hitN": 138,
+   "id": "604090",
+   "elo": [
+    1478,
+    1174
+   ],
+   "homeSide": true,
+   "form": "WWDWL",
+   "status": "pending",
+   "why": "93% Benetton Treviso, rating 1478 v 1174, form WWDWL, at home, calls at this level won 88% (138)"
+  },
+  {
+   "sport": "ncaab",
+   "event": "Duquesne Dukes v Cleary University Cougars",
+   "comp": "NCAA",
+   "when": "2026-12-27T19:00Z",
+   "date": "2026-12-27",
+   "selection": "Duquesne Dukes",
+   "opp": "Cleary University Cougars",
+   "p": 0.9466,
+   "modelPick": "Duquesne Dukes",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.9254,
+   "hitN": 1395,
+   "id": "401925784",
+   "elo": [
+    1655,
+    1328
+   ],
+   "homeSide": true,
+   "form": "LLWWL",
+   "status": "pending",
+   "why": "95% Duquesne Dukes, rating 1655 v 1328, form LLWWL, at home, calls at this level won 93% (1395)"
+  },
+  {
+   "sport": "football",
+   "event": "Heart of Midlothian v Hibernian",
+   "comp": "Premiership",
+   "lg": "sco.1",
+   "country": "Scotland",
+   "tier": 1,
+   "when": "2026-12-27T12:00:00Z",
+   "date": "2026-12-27",
+   "selection": "Heart of Midlothian",
+   "opp": "Hibernian",
+   "side": "h",
+   "home": "Heart of Midlothian",
+   "away": "Hibernian",
+   "p": 0.6898,
+   "modelPick": "Heart of Midlothian",
+   "list": false,
+   "reserve": true,
+   "hit": 0.6838,
+   "hitN": 1240,
+   "score": [
+    2,
+    0
+   ],
+   "xg": [
+    2.24,
+    0.93
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "69% Heart of Midlothian, likely 2-0, xG 2.2 v 0.9, calls at this level won 68% (1240)"
+  },
+  {
+   "sport": "football",
+   "event": "Vitória Guimarães v Rio Ave",
+   "comp": "Primeira Liga",
+   "lg": "pt.1",
+   "country": "Portugal",
+   "tier": 1,
+   "when": null,
+   "date": "2026-12-27",
+   "selection": "Vitória Guimarães",
+   "opp": "Rio Ave",
+   "side": "h",
+   "home": "Vitória Guimarães",
+   "away": "Rio Ave",
+   "p": 0.6606,
+   "modelPick": "Vitória Guimarães",
+   "list": false,
+   "reserve": true,
+   "hit": 0.6838,
+   "hitN": 1240,
    "score": [
     1,
     0
    ],
    "xg": [
-    1.88,
-    0.74
+    1.9,
+    0.75
    ],
    "rankH": null,
    "rankA": null,
    "status": "pending",
-   "why": "62% Leicester City, likely 1-0, xG 1.9 v 0.7, calls at this level won 71% (78)"
+   "why": "66% Vitória Guimarães, likely 1-0, xG 1.9 v 0.8, calls at this level won 68% (1240)"
+  },
+  {
+   "sport": "football",
+   "event": "Crystal Palace v Arsenal",
+   "comp": "Premier League",
+   "lg": "en.1",
+   "country": "England",
+   "tier": 1,
+   "when": "2026-12-27T19:00:00Z",
+   "date": "2026-12-27",
+   "selection": "Arsenal",
+   "opp": "Crystal Palace",
+   "side": "a",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "p": 0.6106,
+   "modelPick": "Arsenal",
+   "list": false,
+   "reserve": false,
+   "hit": 0.6207,
+   "hitN": 1811,
+   "score": [
+    1,
+    1
+   ],
+   "xg": [
+    0.94,
+    1.92
+   ],
+   "rankH": null,
+   "rankA": null,
+   "status": "pending",
+   "why": "61% Arsenal, likely 1-1, xG 0.9 v 1.9, calls at this level won 62% (1811)"
   }
  ],
  "groups": [],
@@ -320,7 +455,7 @@
    "legsWon": 0
   }
  },
- "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/102",
- "issue": 102,
- "text": "Good afternoon Douglas. Friday 25 December, 17:52 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (4 of today's 4 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/104",
+ "issue": 104,
+ "text": "Good afternoon Douglas. Saturday 26 December, 13:43 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (54 of today's 58 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier, Multiplier (alternative).\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }

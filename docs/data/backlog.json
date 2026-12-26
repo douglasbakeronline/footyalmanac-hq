@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T14:17+00:00",
+ "generated": "2026-12-26T13:43+00:00",
  "window": 28,
- "since": "2026-11-27",
+ "since": "2026-11-28",
  "objectives": {
   "card": {
    "groups": 58,
@@ -15,17 +15,17 @@
     "quoted": 0.3853,
     "landed": 0.2586
    },
-   "emptyDays": 22,
+   "emptyDays": 23,
    "closingMovePct": 0.62
   },
   "list": {
    "football": {
-    "n": 81,
-    "won": 67,
-    "expected": 67.3,
-    "z": -0.09,
-    "quoted": 0.8308,
-    "landed": 0.8272
+    "n": 79,
+    "won": 65,
+    "expected": 65.5,
+    "z": -0.16,
+    "quoted": 0.8297,
+    "landed": 0.8228
    },
    "tennis": {
     "n": 28,
@@ -44,12 +44,12 @@
     "landed": 0.9167
    },
    "ncaab": {
-    "n": 228,
-    "won": 223,
-    "expected": 214.5,
-    "z": 2.42,
-    "quoted": 0.9408,
-    "landed": 0.9781
+    "n": 200,
+    "won": 195,
+    "expected": 188.2,
+    "z": 2.06,
+    "quoted": 0.9412,
+    "landed": 0.975
    },
    "nfl": {
     "n": 4,
@@ -60,35 +60,35 @@
     "landed": 1.0
    },
    "rugby": {
-    "n": 11,
-    "won": 8,
-    "expected": 9.9,
-    "z": -1.83,
-    "quoted": 0.8956,
-    "landed": 0.7273
+    "n": 7,
+    "won": 5,
+    "expected": 6.2,
+    "z": -1.4,
+    "quoted": 0.8835,
+    "landed": 0.7143
    }
   },
   "listAll": {
-   "n": 364,
-   "won": 335,
-   "expected": 329.0,
-   "z": 1.09,
-   "quoted": 0.9039,
-   "landed": 0.9203
+   "n": 330,
+   "won": 302,
+   "expected": 297.4,
+   "z": 0.88,
+   "quoted": 0.9011,
+   "landed": 0.9152
   },
   "honesty": {
    "worstBand": {
-    "n": 5648,
-    "won": 3919,
-    "expected": 3816.5,
-    "z": 2.91,
+    "n": 5546,
+    "won": 3847,
+    "expected": 3747.5,
+    "z": 2.86,
     "quoted": 0.6757,
-    "landed": 0.6939,
+    "landed": 0.6937,
     "band": "65-70%"
    }
   },
   "coverage": {
-   "fixtures": 482,
+   "fixtures": 495,
    "unrated": 0
   }
  },
@@ -112,14 +112,14 @@
   {
    "key": "hq-card-empty-days",
    "owner": "accas",
-   "title": "22 of 53 Card days had no full-rule group",
-   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-12-11, 2026-12-12, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-22, 2026-12-23, 2026-12-24. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "title": "23 of 54 Card days had no full-rule group",
+   "brief": "Days since 2026-10-29 with no Card group under the full rule: 2026-12-12, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25. A thin Card earns nothing. Test the fillers on the replay before loosening anything: the opposition at 7+ (opp7), five short legs (short), the Championship-tier leagues that landed above quote. Ship the one that keeps the return and fills the most days.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 53,
+    "n": 54,
     "won": 31,
-    "expected": 53.0,
+    "expected": 54.0,
     "quoted": 1.0,
-    "landed": 0.585,
+    "landed": 0.574,
     "z": -4.0
    },
    "metric": "card",
@@ -145,17 +145,17 @@
    "key": "hq-band-65",
    "owner": "calib",
    "title": "Football 65-70% band lands over its quote",
-   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 65-70%: 3919 of 5648 landed (69%) against 3816.5 expected (68% quoted), z +2.9. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 65-70%: 3847 of 5546 landed (69%) against 3747.5 expected (68% quoted), z +2.9. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 5648,
-    "won": 3919,
-    "expected": 3816.5,
-    "z": 2.91,
+    "n": 5546,
+    "won": 3847,
+    "expected": 3747.5,
+    "z": 2.86,
     "quoted": 0.6757,
-    "landed": 0.6939
+    "landed": 0.6937
    },
    "metric": "honesty",
-   "score": 5.82
+   "score": 5.72
   },
   {
    "key": "hq-card-opp-0",
