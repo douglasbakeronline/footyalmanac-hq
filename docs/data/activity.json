@@ -1,6 +1,19 @@
 {
  "prs": [
   {
+   "n": 918,
+   "title": "[odds] Price more of the Odds tab legs",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/918",
+   "owner": "odds",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-27T13:50:54Z",
+   "merged": "2026-12-27T13:53:28Z",
+   "closed": "2026-12-27T13:53:28Z",
+   "objective": "odds-coverage",
+   "outcome": "evidence"
+  },
+  {
    "n": 916,
    "title": "[scout] Add a free data source for an uncovered league",
    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/916",
@@ -636,23 +649,16 @@
    "closed": "2026-12-19T16:53:50Z",
    "objective": "hq-card-return",
    "outcome": "evidence"
-  },
-  {
-   "n": 830,
-   "title": "[accas] 19 of 46 Card days had no full-rule group",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/830",
-   "owner": "accas",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-18T22:22:33Z",
-   "merged": "2026-12-18T22:25:05Z",
-   "closed": "2026-12-18T22:25:05Z",
-   "objective": "hq-card-empty-days",
-   "outcome": "evidence"
   }
  ],
- "fetched": "2026-12-27T13:45:44.165008+00:00",
+ "fetched": "2026-12-27T13:58:31.017716+00:00",
  "commits": [
+  {
+   "sha": "2d8418b",
+   "msg": "Office agent (odds): Price more of the Odds tab legs (#918)",
+   "date": "2026-12-27T13:53:27Z",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/2d8418b6188c0e43c70ed2bcc57001e442c39c34"
+  },
   {
    "sha": "2f1dd87",
    "msg": "Archive predictions and record for 2026-12-27 [skip ci]",
@@ -766,17 +772,35 @@
    "msg": "Archive predictions and record for 2026-12-26 [skip ci]",
    "date": "2026-12-26T14:08:17Z",
    "url": "https://github.com/douglasbakeronline/footyalmanac/commit/c9e5d99e871d8a17fa31c530506be37db22de676"
-  },
-  {
-   "sha": "c9185c3",
-   "msg": "Office agent (quality): Check today's fixtures for duplicates, wrong dates and doubtful name matches (#913)",
-   "date": "2026-12-26T14:02:49Z",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/commit/c9185c315fee6820a7825ecc908d91d8c92f1acf"
   }
  ],
  "runs": [
   {
    "conclusion": "",
+   "createdAt": "2026-12-27T13:53:46Z",
+   "name": "Rebuild and publish",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52118627642"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-27T13:50:57Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52118303207"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-27T13:50:57Z",
+   "name": "Evaluation",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52118303201"
+  },
+  {
+   "conclusion": "success",
+   "createdAt": "2026-12-27T13:50:50Z",
+   "name": "Tests",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52118289387"
+  },
+  {
+   "conclusion": "failure",
    "createdAt": "2026-12-27T13:44:23Z",
    "name": "Office agents",
    "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52117533194"
@@ -810,30 +834,6 @@
    "createdAt": "2026-12-27T11:05:01Z",
    "name": "Rebuild and publish",
    "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52099023583"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-27T10:42:50Z",
-   "name": "Card review",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52096589334"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-27T09:59:27Z",
-   "name": "Office merge window",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52091603414"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-27T07:14:37Z",
-   "name": "Briefing watch",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52073719804"
-  },
-  {
-   "conclusion": "success",
-   "createdAt": "2026-12-27T07:05:01Z",
-   "name": "Rebuild and publish",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/actions/runs/52072693681"
   }
  ]
 }
