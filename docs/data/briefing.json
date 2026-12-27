@@ -1,51 +1,28 @@
 {
- "time": "2026-12-27T07:55:20.174886+00:00",
+ "time": "2026-12-27T13:45:19.402490+00:00",
  "date": "2026-12-27",
- "stage": "briefing",
+ "stage": "refresh",
  "pricing": {
-  "priced": 38,
-  "total": 45,
-  "site": true,
-  "generated": "2026-12-27T07:09:33Z"
+  "footballData": 16,
+  "oddsApi": 0,
+  "oddsApiLeft": null,
+  "priced": 16,
+  "total": 81
  },
  "review": {
   "dropped": [
-   "Multiplier",
-   "Multiplier (alternative)",
-   "Multiplier"
+   "Steady",
+   "Balanced",
+   "Stretch"
   ],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 82,
+  "today": 81,
   "list": 2,
-  "tomorrow": 87
+  "tomorrow": 84
  },
  "impactful": [
-  {
-   "sport": "rugby",
-   "event": "Benetton Treviso v Zebre",
-   "comp": "URC",
-   "when": "2026-12-27T13:30Z",
-   "date": "2026-12-27",
-   "selection": "Benetton Treviso",
-   "opp": "Zebre",
-   "p": 0.9317,
-   "modelPick": "Benetton Treviso",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.8768,
-   "hitN": 138,
-   "id": "604090",
-   "elo": [
-    1478,
-    1174
-   ],
-   "homeSide": true,
-   "form": "WWDWL",
-   "status": "pending",
-   "why": "93% Benetton Treviso, rating 1478 v 1174, form WWDWL, at home, calls at this level won 88% (138)"
-  },
   {
    "sport": "ncaab",
    "event": "Duquesne Dukes v Cleary University Cougars",
@@ -68,40 +45,11 @@
    "homeSide": true,
    "form": "LLWWL",
    "status": "pending",
+   "odds": 1.06,
+   "oddsSrc": "estimate: model fair price, no market price yet",
+   "est": true,
+   "implied": 0.9434,
    "why": "95% Duquesne Dukes, rating 1655 v 1328, form LLWWL, at home, calls at this level won 93% (1395)"
-  },
-  {
-   "sport": "football",
-   "event": "Heart of Midlothian v Hibernian",
-   "comp": "Premiership",
-   "lg": "sco.1",
-   "country": "Scotland",
-   "tier": 1,
-   "when": "2026-12-27T12:00:00Z",
-   "date": "2026-12-27",
-   "selection": "Heart of Midlothian",
-   "opp": "Hibernian",
-   "side": "h",
-   "home": "Heart of Midlothian",
-   "away": "Hibernian",
-   "p": 0.6875,
-   "modelPick": "Heart of Midlothian",
-   "list": false,
-   "reserve": true,
-   "hit": 0.6838,
-   "hitN": 1240,
-   "score": [
-    2,
-    0
-   ],
-   "xg": [
-    2.22,
-    0.92
-   ],
-   "rankH": null,
-   "rankA": null,
-   "status": "pending",
-   "why": "69% Heart of Midlothian, likely 2-0, xG 2.2 v 0.9, calls at this level won 68% (1240)"
   },
   {
    "sport": "football",
@@ -134,7 +82,12 @@
    "rankH": null,
    "rankA": null,
    "status": "pending",
-   "why": "62% Arsenal, likely 1-1, xG 1.0 v 2.0, calls at this level won 62% (1811)"
+   "odds": 1.41,
+   "best": 1.44,
+   "b365": 1.44,
+   "oddsSrc": "UK bookmaker average (football-data.co.uk)",
+   "implied": 0.7092,
+   "why": "62% Arsenal, likely 1-1, xG 1.0 v 2.0, calls at this level won 62% (1811), market 1.41 (71%)"
   },
   {
    "sport": "rugby",
@@ -158,6 +111,10 @@
    "homeSide": true,
    "form": "LLWLW",
    "status": "pending",
+   "odds": 1.15,
+   "oddsSrc": "estimate: model fair price, no market price yet",
+   "est": true,
+   "implied": 0.8696,
    "why": "87% Montpellier Herault, rating 1652 v 1476, form LLWLW, at home, calls at this level won 88% (138)"
   },
   {
@@ -182,7 +139,67 @@
    "homeSide": true,
    "form": "LWWLW",
    "status": "pending",
+   "odds": 1.15,
+   "oddsSrc": "estimate: model fair price, no market price yet",
+   "est": true,
+   "implied": 0.8696,
    "why": "87% Stade Toulousain, rating 1720 v 1545, form LWWLW, at home, calls at this level won 88% (138)"
+  },
+  {
+   "sport": "nfl",
+   "event": "New York Jets v New England Patriots",
+   "comp": "NFL",
+   "when": "2026-12-27T18:00Z",
+   "date": "2026-12-27",
+   "selection": "New England Patriots",
+   "opp": "New York Jets",
+   "p": 0.6776,
+   "modelPick": "New England Patriots",
+   "tierName": "Firm",
+   "list": false,
+   "hit": 0.667,
+   "hitN": 33,
+   "id": "401873151",
+   "elo": [
+    1579,
+    1400
+   ],
+   "homeSide": false,
+   "form": "WLWWL",
+   "status": "pending",
+   "odds": 1.48,
+   "oddsSrc": "estimate: model fair price, no market price yet",
+   "est": true,
+   "implied": 0.6757,
+   "why": "68% New England Patriots, rating 1579 v 1400, form WLWWL, away, calls at this level won 67% (33)"
+  },
+  {
+   "sport": "nfl",
+   "event": "New Orleans Saints v Arizona Cardinals",
+   "comp": "NFL",
+   "when": "2026-12-27T18:00Z",
+   "date": "2026-12-27",
+   "selection": "New Orleans Saints",
+   "opp": "Arizona Cardinals",
+   "p": 0.6735,
+   "modelPick": "New Orleans Saints",
+   "tierName": "Firm",
+   "list": false,
+   "hit": 0.667,
+   "hitN": 33,
+   "id": "401873148",
+   "elo": [
+    1388,
+    1313
+   ],
+   "homeSide": true,
+   "form": "WLLLL",
+   "status": "pending",
+   "odds": 1.48,
+   "oddsSrc": "estimate: model fair price, no market price yet",
+   "est": true,
+   "implied": 0.6757,
+   "why": "67% New Orleans Saints, rating 1388 v 1313, form WLLLL, at home, calls at this level won 67% (33)"
   }
  ],
  "tomorrow": [
@@ -544,5 +561,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/105",
  "issue": 105,
- "text": "Good morning Douglas. Sunday 27 December, 07:55 UK.\n\n### Yesterday\n**Susie (Auditor):** Daily List 1/1; football overall 45% of 166; other sports 8/16.\n\n**Jade (Accumulator Strategist): yesterday's groups**\n\n| Group | Odds | Result | Legs | Lost on |\n|---|---|---|---|---|\n| Card 2x | 2.07 | Lost | 1 won, 2 lost | Huddersfield Town (1-1), Boreham Wood (2-2) |\n| Daily 2x | 2.16 | Lost | 1 won, 2 lost | Al Faisaly (1-1), Huddersfield Town (1-1) |\n\nRunning record: 55 of 158 groups won (tested chances expected 62.0), legs 373/511, return on 1 unit a group -23.02.\n\n### Today: what matters and why\n- **Benetton Treviso v Zebre** (URC, 13:30): 93% Benetton Treviso, rating 1478 v 1174, form WWDWL, at home, calls at this level won 88% (138)\n- **Duquesne Dukes v Cleary University Cougars** (NCAA, 19:00): 95% Duquesne Dukes, rating 1655 v 1328, form LLWWL, at home, calls at this level won 93% (1395)\n- **Heart of Midlothian v Hibernian** (Premiership, 12:00): 69% Heart of Midlothian, likely 2-0, xG 2.2 v 0.9, calls at this level won 68% (1240)\n- **Crystal Palace v Arsenal** (Premier League, 19:00): 62% Arsenal, likely 1-1, xG 1.0 v 2.0, calls at this level won 62% (1811)\n- **Montpellier Herault v Bayonne** (Top 14, 15:00): 87% Montpellier Herault, rating 1652 v 1476, form LLWLW, at home, calls at this level won 88% (138)\n- **Stade Toulousain v Toulon** (Top 14, 20:05): 87% Stade Toulousain, rating 1720 v 1545, form LWWLW, at home, calls at this level won 88% (138)\n\n**Nina (Daily Board):** 82 games rated by the model today, 2 on the Daily List.\n\n### Tomorrow\n- **FC Porto v CD Nacional** (Primeira Liga, 20:45): 85% FC Porto, likely 2-0, xG 2.7 v 0.6, calls at this level won 84% (379)\n- **Grambling Tigers v College of Biblical Studies Ambassadors** (NCAA, 20:00): 96% Grambling Tigers, rating 1616 v 1237, form WLWWL, at home, calls at this level won 93% (1395)\n- **South Carolina Upstate Spartans v Virginia Lynchburg Dragons** (NCAA, 19:00): 96% South Carolina Upstate Spartans, rating 1492 v 1122, form LLLWW, at home, calls at this level won 93% (1395)\n- **Old Dominion Monarchs v Charleston Southern Buccaneers** (NCAA, 22:00): 89% Old Dominion Monarchs, rating 1787 v 1593, form WWLLW, at home, calls at this level won 93% (1395)\n- **Southern Jaguars v Southern New Orleans Knights** (NCAA, 20:00): 87% Southern Jaguars, rating 1515 v 1347, form LLLLW, at home, calls at this level won 93% (1395)\n\n### Three groups of five\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (38 of today's 45 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier, Multiplier (alternative), Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Sunday 27 December, 13:45 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (16 of today's 81 picks priced in all); tennis, rugby and smaller leagues use the model's fair price until an odds API key is added.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Steady, Balanced, Stretch.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
