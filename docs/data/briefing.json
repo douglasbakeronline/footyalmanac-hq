@@ -1,26 +1,21 @@
 {
- "time": "2026-12-27T13:45:19.402490+00:00",
+ "time": "2026-12-27T17:27:13.816948+00:00",
  "date": "2026-12-27",
  "stage": "refresh",
  "pricing": {
-  "footballData": 16,
-  "oddsApi": 0,
-  "oddsApiLeft": null,
-  "priced": 16,
-  "total": 81
+  "priced": 20,
+  "total": 28,
+  "site": true,
+  "generated": "2026-12-27T17:23:29Z"
  },
  "review": {
-  "dropped": [
-   "Steady",
-   "Balanced",
-   "Stretch"
-  ],
+  "dropped": [],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 81,
+  "today": 54,
   "list": 2,
-  "tomorrow": 84
+  "tomorrow": 83
  },
  "impactful": [
   {
@@ -45,10 +40,6 @@
    "homeSide": true,
    "form": "LLWWL",
    "status": "pending",
-   "odds": 1.06,
-   "oddsSrc": "estimate: model fair price, no market price yet",
-   "est": true,
-   "implied": 0.9434,
    "why": "95% Duquesne Dukes, rating 1655 v 1328, form LLWWL, at home, calls at this level won 93% (1395)"
   },
   {
@@ -82,40 +73,7 @@
    "rankH": null,
    "rankA": null,
    "status": "pending",
-   "odds": 1.41,
-   "best": 1.44,
-   "b365": 1.44,
-   "oddsSrc": "UK bookmaker average (football-data.co.uk)",
-   "implied": 0.7092,
-   "why": "62% Arsenal, likely 1-1, xG 1.0 v 2.0, calls at this level won 62% (1811), market 1.41 (71%)"
-  },
-  {
-   "sport": "rugby",
-   "event": "Montpellier Herault v Bayonne",
-   "comp": "Top 14",
-   "when": "2026-12-27T15:00Z",
-   "date": "2026-12-27",
-   "selection": "Montpellier Herault",
-   "opp": "Bayonne",
-   "p": 0.8667,
-   "modelPick": "Montpellier Herault",
-   "tierName": "Strong",
-   "list": false,
-   "hit": 0.8768,
-   "hitN": 138,
-   "id": "604448",
-   "elo": [
-    1652,
-    1476
-   ],
-   "homeSide": true,
-   "form": "LLWLW",
-   "status": "pending",
-   "odds": 1.15,
-   "oddsSrc": "estimate: model fair price, no market price yet",
-   "est": true,
-   "implied": 0.8696,
-   "why": "87% Montpellier Herault, rating 1652 v 1476, form LLWLW, at home, calls at this level won 88% (138)"
+   "why": "62% Arsenal, likely 1-1, xG 1.0 v 2.0, calls at this level won 62% (1811)"
   },
   {
    "sport": "rugby",
@@ -139,10 +97,6 @@
    "homeSide": true,
    "form": "LWWLW",
    "status": "pending",
-   "odds": 1.15,
-   "oddsSrc": "estimate: model fair price, no market price yet",
-   "est": true,
-   "implied": 0.8696,
    "why": "87% Stade Toulousain, rating 1720 v 1545, form LWWLW, at home, calls at this level won 88% (138)"
   },
   {
@@ -167,10 +121,6 @@
    "homeSide": false,
    "form": "WLWWL",
    "status": "pending",
-   "odds": 1.48,
-   "oddsSrc": "estimate: model fair price, no market price yet",
-   "est": true,
-   "implied": 0.6757,
    "why": "68% New England Patriots, rating 1579 v 1400, form WLWWL, away, calls at this level won 67% (33)"
   },
   {
@@ -195,11 +145,31 @@
    "homeSide": true,
    "form": "WLLLL",
    "status": "pending",
-   "odds": 1.48,
-   "oddsSrc": "estimate: model fair price, no market price yet",
-   "est": true,
-   "implied": 0.6757,
    "why": "67% New Orleans Saints, rating 1388 v 1313, form WLLLL, at home, calls at this level won 67% (33)"
+  },
+  {
+   "sport": "nfl",
+   "event": "Kansas City Chiefs v San Francisco 49ers",
+   "comp": "NFL",
+   "when": "2026-12-27T21:25Z",
+   "date": "2026-12-27",
+   "selection": "San Francisco 49ers",
+   "opp": "Kansas City Chiefs",
+   "p": 0.6376,
+   "modelPick": "San Francisco 49ers",
+   "tierName": "Firm",
+   "list": false,
+   "hit": 0.6537,
+   "hitN": 52,
+   "id": "401873153",
+   "elo": [
+    1719,
+    1571
+   ],
+   "homeSide": false,
+   "form": "WWWWW",
+   "status": "pending",
+   "why": "64% San Francisco 49ers, rating 1719 v 1571, form WWWWW, away, calls at this level won 65% (52)"
   }
  ],
  "tomorrow": [
@@ -561,5 +531,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/105",
  "issue": 105,
- "text": "Good afternoon Douglas. Sunday 27 December, 13:45 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (16 of today's 81 picks priced in all); tennis, rugby and smaller leagues use the model's fair price until an odds API key is added.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Steady, Balanced, Stretch.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Sunday 27 December, 17:27 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (20 of today's 28 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
