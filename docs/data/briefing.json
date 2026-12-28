@@ -1,21 +1,19 @@
 {
- "time": "2026-12-28T12:49:43.230024+00:00",
+ "time": "2026-12-28T17:15:04.956974+00:00",
  "date": "2026-12-28",
  "stage": "refresh",
  "pricing": {
-  "priced": 20,
-  "total": 26,
+  "priced": 18,
+  "total": 23,
   "site": true,
-  "generated": "2026-12-28T11:09:21Z"
+  "generated": "2026-12-28T16:08:28Z"
  },
  "review": {
-  "dropped": [
-   "Multiplier"
-  ],
+  "dropped": [],
   "haircut": 0.0719
  },
  "counts": {
-  "today": 71,
+  "today": 67,
   "list": 4,
   "tomorrow": 121
  },
@@ -103,30 +101,6 @@
   },
   {
    "sport": "ncaab",
-   "event": "Old Dominion Monarchs v Charleston Southern Buccaneers",
-   "comp": "NCAA",
-   "when": "2026-12-28T22:00Z",
-   "date": "2026-12-28",
-   "selection": "Old Dominion Monarchs",
-   "opp": "Charleston Southern Buccaneers",
-   "p": 0.8729,
-   "modelPick": "Old Dominion Monarchs",
-   "tierName": "Strong",
-   "list": true,
-   "hit": 0.9254,
-   "hitN": 1395,
-   "id": "401911388",
-   "elo": [
-    1787,
-    1593
-   ],
-   "homeSide": true,
-   "form": "WWLLW",
-   "status": "pending",
-   "why": "87% Old Dominion Monarchs, rating 1787 v 1593, form WWLLW, at home, calls at this level won 93% (1395)"
-  },
-  {
-   "sport": "ncaab",
    "event": "Southern Jaguars v Southern New Orleans Knights",
    "comp": "NCAA",
    "when": "2026-12-28T20:00Z",
@@ -148,6 +122,30 @@
    "form": "LLLLW",
    "status": "pending",
    "why": "87% Southern Jaguars, rating 1515 v 1347, form LLLLW, at home, calls at this level won 93% (1395)"
+  },
+  {
+   "sport": "ncaab",
+   "event": "Old Dominion Monarchs v Charleston Southern Buccaneers",
+   "comp": "NCAA",
+   "when": "2026-12-28T22:00Z",
+   "date": "2026-12-28",
+   "selection": "Old Dominion Monarchs",
+   "opp": "Charleston Southern Buccaneers",
+   "p": 0.864,
+   "modelPick": "Old Dominion Monarchs",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.9254,
+   "hitN": 1395,
+   "id": "401911388",
+   "elo": [
+    1787,
+    1593
+   ],
+   "homeSide": true,
+   "form": "WWLLW",
+   "status": "pending",
+   "why": "86% Old Dominion Monarchs, rating 1787 v 1593, form WWLLW, at home, calls at this level won 93% (1395)"
   },
   {
    "sport": "cfb",
@@ -433,5 +431,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/107",
  "issue": 107,
- "text": "Good afternoon Douglas. Monday 28 December, 12:49 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (20 of today's 26 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Monday 28 December, 17:15 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (18 of today's 23 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Every group still clears its price after the haircut.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
