@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28T16:11:45",
- "fetched": "2026-12-28T17:15:13.066384+00:00",
+ "generated": "2026-12-28T21:35:12",
+ "fetched": "2026-12-28T21:36:50.176442+00:00",
  "bar": 0.85,
  "days": [
   {
    "date": "2026-12-28",
-   "count": 69,
+   "count": 20,
    "games": [
     {
      "t": "20:00",
-     "ko": "2026-12-28T20:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-28T20:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Grambling Tigers",
@@ -18,15 +18,41 @@
      "side": "h",
      "pick": "Grambling Tigers",
      "c": 0.9605,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
+    },
+    {
+     "t": "19:00",
+     "ko": "2026-12-28T19:00:00Z",
+     "lg": "NCAA",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "South Carolina Upstate Spartans",
+     "a": "Virginia Lynchburg Dragons",
+     "side": "h",
+     "pick": "South Carolina Upstate Spartans",
+     "c": 0.9584,
+     "p": null,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "20:00",
-     "ko": "2026-12-28T20:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-28T20:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Southern Jaguars",
@@ -34,10 +60,40 @@
      "side": "h",
      "pick": "Southern Jaguars",
      "c": 0.8691,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
+    },
+    {
+     "t": "20:45",
+     "ko": "2026-12-28T20:45:00Z",
+     "lg": "pt.1",
+     "lgName": "Portugal Primeira Liga",
+     "sport": "football",
+     "h": "FC Porto",
+     "a": "CD Nacional",
+     "side": "h",
+     "pick": "FC Porto",
+     "c": 0.8463,
+     "p": {
+      "h": 0.8463,
+      "d": 0.1105,
+      "a": 0.0432
+     },
+     "hit": 0.8444,
+     "hitN": 379,
+     "list": false,
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "22:00",
@@ -49,40 +105,11 @@
      "a": "Charleston Southern Buccaneers",
      "side": "h",
      "pick": "Old Dominion Monarchs",
-     "c": 0.864,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "20:45",
-     "ko": "2026-12-28T20:45:00Z",
-     "lg": "pt.1",
-     "lgName": "Primeira Liga",
-     "country": "Portugal",
-     "h": "FC Porto",
-     "a": "CD Nacional",
-     "side": "h",
-     "pick": "FC Porto",
-     "c": 0.8463,
-     "p": {
-      "h": 0.8463,
-      "d": 0.1105,
-      "a": 0.0432
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5002,
-     "o25": 0.5712,
-     "hit": 0.8444,
-     "hitN": 379,
-     "celtic": false,
+     "c": 0.8452,
+     "hit": 0.7818,
+     "hitN": 600,
      "list": false,
-     "reserve": true,
-     "unrated": false
+     "reserve": true
     },
     {
      "t": "12:30",
@@ -129,35 +156,6 @@
      "status": "won",
      "score": null,
      "res": "125-102"
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "AFC Fylde",
-     "a": "Gateshead",
-     "side": "h",
-     "pick": "AFC Fylde",
-     "c": 0.7413,
-     "p": {
-      "h": 0.7413,
-      "d": 0.165,
-      "a": 0.0938
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5273,
-     "o25": 0.572,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "02:00",
@@ -276,9 +274,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "lost",
      "score": null,
-     "res": null
+     "res": "1-2"
     },
     {
      "t": "00:00",
@@ -300,267 +298,6 @@
      "status": "won",
      "score": null,
      "res": "132-96"
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Dartford",
-     "a": "Dulwich Hamlet",
-     "side": "h",
-     "pick": "Dartford",
-     "c": 0.6138,
-     "p": {
-      "h": 0.6138,
-      "d": 0.2159,
-      "a": 0.1703
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5514,
-     "o25": 0.5576,
-     "hit": 0.5574,
-     "hitN": 131,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Uxbridge",
-     "a": "Chertsey Town",
-     "side": "h",
-     "pick": "Uxbridge",
-     "c": 0.6114,
-     "p": {
-      "h": 0.6114,
-      "d": 0.2104,
-      "a": 0.1782
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5656,
-     "o25": 0.573,
-     "hit": 0.5574,
-     "hitN": 131,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Ramsgate",
-     "a": "Chatham Town",
-     "side": "h",
-     "pick": "Ramsgate",
-     "c": 0.6096,
-     "p": {
-      "h": 0.6096,
-      "d": 0.2034,
-      "a": 0.187
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5822,
-     "o25": 0.5915,
-     "hit": 0.5574,
-     "hitN": 131,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Buxton",
-     "a": "Radcliffe",
-     "side": "h",
-     "pick": "Buxton",
-     "c": 0.6043,
-     "p": {
-      "h": 0.6043,
-      "d": 0.1982,
-      "a": 0.1975
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5975,
-     "o25": 0.6075,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Carlisle",
-     "a": "Hartlepool",
-     "side": "h",
-     "pick": "Carlisle",
-     "c": 0.6031,
-     "p": {
-      "h": 0.6031,
-      "d": 0.2284,
-      "a": 0.1685
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5341,
-     "o25": 0.5351,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Cheshunt",
-     "a": "Enfield Town",
-     "side": "a",
-     "pick": "Enfield Town",
-     "c": 0.5946,
-     "p": {
-      "h": 0.1833,
-      "d": 0.222,
-      "a": 0.5946
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5542,
-     "o25": 0.5561,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Leatherhead",
-     "a": "Carshalton Athletic",
-     "side": "h",
-     "pick": "Leatherhead",
-     "c": 0.5908,
-     "p": {
-      "h": 0.5908,
-      "d": 0.2122,
-      "a": 0.197
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5778,
-     "o25": 0.5823,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Chichester City",
-     "a": "Gosport Borough",
-     "side": "h",
-     "pick": "Chichester City",
-     "c": 0.5857,
-     "p": {
-      "h": 0.5857,
-      "d": 0.2106,
-      "a": 0.2037
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5847,
-     "o25": 0.5892,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "AFC Hornchurch",
-     "a": "Boreham Wood",
-     "side": "a",
-     "pick": "Boreham Wood",
-     "c": 0.5814,
-     "p": {
-      "h": 0.1902,
-      "d": 0.2284,
-      "a": 0.5814
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5512,
-     "o25": 0.5495,
-     "hit": 0.5352,
-     "hitN": 99,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "16:00",
@@ -586,209 +323,6 @@
      "o25": 0.5157,
      "hit": 0.5868,
      "hitN": 4716,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Whitehawk",
-     "a": "Eastbourne Borough",
-     "side": "a",
-     "pick": "Eastbourne Borough",
-     "c": 0.5678,
-     "p": {
-      "h": 0.1987,
-      "d": 0.2335,
-      "a": 0.5678
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5508,
-     "o25": 0.546,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Cray Wanderers",
-     "a": "Whyteleafe",
-     "side": "h",
-     "pick": "Cray Wanderers",
-     "c": 0.5539,
-     "p": {
-      "h": 0.5539,
-      "d": 0.217,
-      "a": 0.229
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5916,
-     "o25": 0.5914,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Hednesford Town",
-     "a": "Chorley",
-     "side": "h",
-     "pick": "Hednesford Town",
-     "c": 0.5522,
-     "p": {
-      "h": 0.5522,
-      "d": 0.2283,
-      "a": 0.2196
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.571,
-     "o25": 0.5666,
-     "hit": 0.5352,
-     "hitN": 99,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Worthing",
-     "a": "Aldershot Town",
-     "side": "h",
-     "pick": "Worthing",
-     "c": 0.5488,
-     "p": {
-      "h": 0.5488,
-      "d": 0.2387,
-      "a": 0.2125
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5531,
-     "o25": 0.5447,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Maidenhead",
-     "a": "Walton & Hersham",
-     "side": "h",
-     "pick": "Maidenhead",
-     "c": 0.5459,
-     "p": {
-      "h": 0.5459,
-      "d": 0.2484,
-      "a": 0.2058
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.537,
-     "o25": 0.525,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Chesham United",
-     "a": "Slough Town",
-     "side": "h",
-     "pick": "Chesham United",
-     "c": 0.5437,
-     "p": {
-      "h": 0.5437,
-      "d": 0.227,
-      "a": 0.2293
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5783,
-     "o25": 0.5738,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Southport",
-     "a": "Chester",
-     "side": "a",
-     "pick": "Chester",
-     "c": 0.5324,
-     "p": {
-      "h": 0.2119,
-      "d": 0.2557,
-      "a": 0.5324
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5319,
-     "o25": 0.5163,
-     "hit": 0.4896,
-     "hitN": 194,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -853,151 +387,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Billericay Town",
-     "a": "Chelmsford City",
-     "side": "h",
-     "pick": "Billericay Town",
-     "c": 0.5079,
-     "p": {
-      "h": 0.5079,
-      "d": 0.2518,
-      "a": 0.2403
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5517,
-     "o25": 0.5354,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "AFC Totton",
-     "a": "Farnborough",
-     "side": "h",
-     "pick": "AFC Totton",
-     "c": 0.5013,
-     "p": {
-      "h": 0.5013,
-      "d": 0.2499,
-      "a": 0.2487
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5579,
-     "o25": 0.5419,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Spalding United",
-     "a": "Harborough Town",
-     "side": "h",
-     "pick": "Spalding United",
-     "c": 0.4946,
-     "p": {
-      "h": 0.4946,
-      "d": 0.268,
-      "a": 0.2374
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5304,
-     "o25": 0.5075,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Dover",
-     "a": "Ebbsfleet United",
-     "side": "a",
-     "pick": "Ebbsfleet United",
-     "c": 0.4939,
-     "p": {
-      "h": 0.2497,
-      "d": 0.2565,
-      "a": 0.4939
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.55,
-     "o25": 0.5311,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Farnham Town",
-     "a": "Dorking Wanderers",
-     "side": "h",
-     "pick": "Farnham Town",
-     "c": 0.4913,
-     "p": {
-      "h": 0.4913,
-      "d": 0.2319,
-      "a": 0.2768
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5933,
-     "o25": 0.5841,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "18:45",
      "ko": "2026-12-28T18:45:00Z",
      "lg": "pt.1",
@@ -1027,151 +416,6 @@
      "unrated": false
     },
     {
-     "t": "14:50",
-     "ko": "2026-12-28T14:50:00Z",
-     "lg": "af.308",
-     "lgName": "Division 1",
-     "country": "Saudi Arabia",
-     "h": "Al Anwar",
-     "a": "Al-Raed",
-     "side": "h",
-     "pick": "Al Anwar",
-     "c": 0.4787,
-     "p": {
-      "h": 0.4787,
-      "d": 0.2661,
-      "a": 0.2552
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5403,
-     "o25": 0.517,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-28T16:00:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Bombada",
-     "a": "Hawks",
-     "side": "h",
-     "pick": "Bombada",
-     "c": 0.4783,
-     "p": {
-      "h": 0.4783,
-      "d": 0.2994,
-      "a": 0.2223
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4897,
-     "o25": 0.4577,
-     "hit": 0.4867,
-     "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Sutton Utd",
-     "a": "Southend",
-     "side": "a",
-     "pick": "Southend",
-     "c": 0.4782,
-     "p": {
-      "h": 0.2592,
-      "d": 0.2626,
-      "a": 0.4782
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5461,
-     "o25": 0.524,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Morecambe",
-     "a": "Marine",
-     "side": "h",
-     "pick": "Morecambe",
-     "c": 0.4702,
-     "p": {
-      "h": 0.4702,
-      "d": 0.2466,
-      "a": 0.2832
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5755,
-     "o25": 0.5594,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7sc",
-     "lgName": "Southern League Premier Central",
-     "country": "England",
-     "h": "Worcester City",
-     "a": "Halesowen Town",
-     "side": "h",
-     "pick": "Worcester City",
-     "c": 0.4628,
-     "p": {
-      "h": 0.4628,
-      "d": 0.2618,
-      "a": 0.2754
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5529,
-     "o25": 0.5303,
-     "hit": 0.439,
-     "hitN": 335,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "16:00",
      "ko": "2026-12-28T16:00:00Z",
      "lg": "af.542",
@@ -1195,93 +439,6 @@
      "o25": 0.5204,
      "hit": 0.4867,
      "hitN": 9010,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:30",
-     "ko": "2026-12-28T15:30:00Z",
-     "lg": "afc.677",
-     "lgName": "QSL Cup",
-     "country": "Qatar",
-     "h": "Al Kharaitiyat",
-     "a": "Al Bidda",
-     "side": "h",
-     "pick": "Al Kharaitiyat",
-     "c": 0.4506,
-     "p": {
-      "h": 0.4506,
-      "d": 0.2661,
-      "a": 0.2832
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5393,
-     "o25": 0.51,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Merthyr Town",
-     "a": "Brackley Town",
-     "side": "h",
-     "pick": "Merthyr Town",
-     "c": 0.4469,
-     "p": {
-      "h": 0.4469,
-      "d": 0.2499,
-      "a": 0.3032
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5768,
-     "o25": 0.5587,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Wingate & Finchley",
-     "a": "St Albans City",
-     "side": "h",
-     "pick": "Wingate & Finchley",
-     "c": 0.4453,
-     "p": {
-      "h": 0.4453,
-      "d": 0.2484,
-      "a": 0.3063
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5798,
-     "o25": 0.5622,
-     "hit": null,
-     "hitN": null,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -1319,238 +476,6 @@
     {
      "t": "16:00",
      "ko": "2026-12-28T16:00:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Hart Acedemy",
-     "a": "Dutch Lions",
-     "side": "h",
-     "pick": "Hart Acedemy",
-     "c": 0.4345,
-     "p": {
-      "h": 0.4345,
-      "d": 0.2854,
-      "a": 0.2802
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5252,
-     "o25": 0.4929,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Three Bridges",
-     "a": "Burgess Hill Town",
-     "side": "h",
-     "pick": "Three Bridges",
-     "c": 0.4216,
-     "p": {
-      "h": 0.4216,
-      "d": 0.238,
-      "a": 0.3404
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.601,
-     "o25": 0.5878,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-28T16:00:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Colley Stars",
-     "a": "BST Galaxy",
-     "side": "h",
-     "pick": "Colley Stars",
-     "c": 0.4173,
-     "p": {
-      "h": 0.4173,
-      "d": 0.3227,
-      "a": 0.26
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.4797,
-     "o25": 0.4382,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "AFC Telford United",
-     "a": "Macclesfield",
-     "side": "h",
-     "pick": "AFC Telford United",
-     "c": 0.4149,
-     "p": {
-      "h": 0.4149,
-      "d": 0.2651,
-      "a": 0.3201
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5599,
-     "o25": 0.5345,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Torquay",
-     "a": "Salisbury",
-     "side": "h",
-     "pick": "Torquay",
-     "c": 0.4146,
-     "p": {
-      "h": 0.4146,
-      "d": 0.2899,
-      "a": 0.2956
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5234,
-     "o25": 0.4888,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Weston-super-Mare",
-     "a": "Truro City",
-     "side": "a",
-     "pick": "Truro City",
-     "c": 0.4079,
-     "p": {
-      "h": 0.3113,
-      "d": 0.2807,
-      "a": 0.4079
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5378,
-     "o25": 0.506,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Brentwood Town",
-     "a": "Aveley",
-     "side": "h",
-     "pick": "Brentwood Town",
-     "c": 0.4069,
-     "p": {
-      "h": 0.4069,
-      "d": 0.2469,
-      "a": 0.3461
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.589,
-     "o25": 0.5716,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Lewes",
-     "a": "Welling United",
-     "side": "a",
-     "pick": "Welling United",
-     "c": 0.4053,
-     "p": {
-      "h": 0.3111,
-      "d": 0.2837,
-      "a": 0.4053
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.534,
-     "o25": 0.5012,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-28T16:00:00Z",
      "lg": "af.542",
      "lgName": "Iraqi League",
      "country": "Iraq",
@@ -1576,380 +501,32 @@
      "list": false,
      "reserve": false,
      "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Scarborough Athletic",
-     "a": "Worksop Town",
-     "side": "h",
-     "pick": "Scarborough Athletic",
-     "c": 0.3974,
-     "p": {
-      "h": 0.3974,
-      "d": 0.2611,
-      "a": 0.3416
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5685,
-     "o25": 0.5446,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Spennymoor Town",
-     "a": "Hebburn Town",
-     "side": "a",
-     "pick": "Hebburn Town",
-     "c": 0.3955,
-     "p": {
-      "h": 0.3419,
-      "d": 0.2626,
-      "a": 0.3955
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5663,
-     "o25": 0.5417,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Oxford City",
-     "a": "Hereford",
-     "side": "h",
-     "pick": "Oxford City",
-     "c": 0.3945,
-     "p": {
-      "h": 0.3945,
-      "d": 0.2883,
-      "a": 0.3171
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.529,
-     "o25": 0.4943,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Woking",
-     "a": "Yeovil Town",
-     "side": "a",
-     "pick": "Yeovil Town",
-     "c": 0.3821,
-     "p": {
-      "h": 0.363,
-      "d": 0.2549,
-      "a": 0.3821
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5791,
-     "o25": 0.5579,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:00",
-     "ko": "2026-12-28T16:00:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Kanifing East",
-     "a": "Brikama United",
-     "side": "h",
-     "pick": "Kanifing East",
-     "c": 0.375,
-     "p": {
-      "h": 0.375,
-      "d": 0.3026,
-      "a": 0.3224
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5122,
-     "o25": 0.4727,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Bedford Town",
-     "a": "King's Lynn Town",
-     "side": "h",
-     "pick": "Bedford Town",
-     "c": 0.3702,
-     "p": {
-      "h": 0.3702,
-      "d": 0.2684,
-      "a": 0.3614
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5596,
-     "o25": 0.5324,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Horsham",
-     "a": "Tonbridge Angels",
-     "side": "h",
-     "pick": "Horsham",
-     "c": 0.37,
-     "p": {
-      "h": 0.37,
-      "d": 0.288,
-      "a": 0.342
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5319,
-     "o25": 0.4969,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Braintree",
-     "a": "Folkestone Invicta",
-     "side": "a",
-     "pick": "Folkestone Invicta",
-     "c": 0.3651,
-     "p": {
-      "h": 0.3648,
-      "d": 0.2701,
-      "a": 0.3651
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5572,
-     "o25": 0.5293,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Tamworth",
-     "a": "Kidderminster Harriers",
-     "side": "h",
-     "pick": "Tamworth",
-     "c": 0.3613,
-     "p": {
-      "h": 0.3613,
-      "d": 0.2876,
-      "a": 0.3512
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5329,
-     "o25": 0.4981,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Altrincham",
-     "a": "Barrow",
-     "side": "a",
-     "pick": "Barrow",
-     "c": 0.3558,
-     "p": {
-      "h": 0.3542,
-      "d": 0.2899,
-      "a": 0.3558
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5299,
-     "o25": 0.4942,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Hampton & Richmond",
-     "a": "Hemel Hempstead Town",
-     "side": "h",
-     "pick": "Hampton & Richmond",
-     "c": 0.353,
-     "p": {
-      "h": 0.353,
-      "d": 0.2964,
-      "a": 0.3507
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5214,
-     "o25": 0.4836,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2026-12-28T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Dagenham & Redbridge",
-     "a": "Maidstone Utd",
-     "side": "h",
-     "pick": "Dagenham & Redbridge",
-     "c": 0.3486,
-     "p": {
-      "h": 0.3486,
-      "d": 0.3213,
-      "a": 0.3302
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.4911,
-     "o25": 0.4469,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     }
    ],
    "pinned": {
     "list": {
-     "n": 4,
+     "n": 3,
      "won": 0,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 4
+     "started": 3,
+     "upcoming": 0
     },
     "reserve": {
-     "n": 8,
+     "n": 9,
      "won": 6,
-     "lost": 0,
+     "lost": 1,
      "void": 0,
      "started": 1,
      "upcoming": 1
     },
     "groupA": {
-     "n": 4,
+     "n": 3,
      "won": 0,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 4
+     "started": 3,
+     "upcoming": 0
     },
     "groupB": {
      "n": 0,
@@ -2062,22 +639,6 @@
      "reserve": false
     },
     {
-     "t": "01:00",
-     "ko": "2026-12-29T01:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Oklahoma Sooners",
-     "a": "UL Monroe Warhawks",
-     "side": "h",
-     "pick": "Oklahoma Sooners",
-     "c": 0.9776,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
      "t": "22:00",
      "ko": "2026-12-29T22:00Z",
      "lg": "ncaab",
@@ -2104,6 +665,22 @@
      "side": "h",
      "pick": "Houston Cougars",
      "c": 0.9754,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
+     "t": "01:00",
+     "ko": "2026-12-29T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Oklahoma Sooners",
+     "a": "UL Monroe Warhawks",
+     "side": "h",
+     "pick": "Oklahoma Sooners",
+     "c": 0.9638,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -2174,22 +751,6 @@
      "reserve": false
     },
     {
-     "t": "00:30",
-     "ko": "2026-12-29T00:30Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Mississippi State Bulldogs",
-     "a": "Campbell Fighting Camels",
-     "side": "h",
-     "pick": "Mississippi State Bulldogs",
-     "c": 0.9352,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
      "t": "00:00",
      "ko": "2026-12-29T00:00Z",
      "lg": "ncaab",
@@ -2206,6 +767,22 @@
      "reserve": false
     },
     {
+     "t": "00:30",
+     "ko": "2026-12-29T00:30Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Mississippi State Bulldogs",
+     "a": "Campbell Fighting Camels",
+     "side": "h",
+     "pick": "Mississippi State Bulldogs",
+     "c": 0.9315,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "03:00",
      "ko": "2026-12-29T03:00Z",
      "lg": "ncaab",
@@ -2215,7 +792,7 @@
      "a": "Cornell Big Red",
      "side": "h",
      "pick": "Washington Huskies",
-     "c": 0.9011,
+     "c": 0.9093,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -2279,7 +856,7 @@
      "a": "Stetson Hatters",
      "side": "h",
      "pick": "Central Arkansas Bears",
-     "c": 0.8887,
+     "c": 0.8849,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -2327,7 +904,7 @@
      "a": "Virginia Cavaliers",
      "side": "a",
      "pick": "Virginia Cavaliers",
-     "c": 0.8353,
+     "c": 0.8263,
      "hit": 0.7818,
      "hitN": 600,
      "list": false,
@@ -2407,7 +984,7 @@
      "a": "West Florida Argonauts",
      "side": "h",
      "pick": "Tarleton State Texans",
-     "c": 0.7622,
+     "c": 0.7684,
      "hit": 0.7521,
      "hitN": 585,
      "list": false,
@@ -2616,18 +1193,18 @@
      "a": "Jeddah Club",
      "side": "h",
      "pick": "Al Wehda Club",
-     "c": 0.6818,
+     "c": 0.6815,
      "p": {
-      "h": 0.6818,
-      "d": 0.1968,
+      "h": 0.6815,
+      "d": 0.197,
       "a": 0.1215
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.5247,
-     "o25": 0.548,
+     "btts": 0.5245,
+     "o25": 0.5477,
      "hit": 0.6793,
      "hitN": 2254,
      "celtic": false,
@@ -2748,7 +1325,23 @@
      "a": "New Orleans Pelicans",
      "side": "h",
      "pick": "Toronto Raptors",
-     "c": 0.643,
+     "c": 0.6382,
+     "hit": 0.6496,
+     "hitN": 197,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "03:30",
+     "ko": "2026-12-29T03:30Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Denver Nuggets",
+     "a": "Minnesota Timberwolves",
+     "side": "h",
+     "pick": "Denver Nuggets",
+     "c": 0.635,
      "hit": 0.6496,
      "hitN": 197,
      "list": false,
@@ -2764,40 +1357,24 @@
      "a": "Solihull Moors",
      "side": "h",
      "pick": "Forest Green",
-     "c": 0.6329,
+     "c": 0.6318,
      "p": {
-      "h": 0.6329,
-      "d": 0.198,
-      "a": 0.1691
+      "h": 0.6318,
+      "d": 0.1988,
+      "a": 0.1694
      },
      "score": [
       2,
       1
      ],
-     "btts": 0.5747,
-     "o25": 0.5884,
+     "btts": 0.5737,
+     "o25": 0.5871,
      "hit": 0.7052,
      "hitN": 78,
      "celtic": false,
      "list": false,
      "reserve": true,
      "unrated": false
-    },
-    {
-     "t": "03:30",
-     "ko": "2026-12-29T03:30Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Denver Nuggets",
-     "a": "Minnesota Timberwolves",
-     "side": "h",
-     "pick": "Denver Nuggets",
-     "c": 0.6271,
-     "hit": 0.6496,
-     "hitN": 197,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "19:45",
@@ -3563,18 +2140,18 @@
      "a": "Harrogate Town",
      "side": "a",
      "pick": "Harrogate Town",
-     "c": 0.4829,
+     "c": 0.4819,
      "p": {
-      "h": 0.2567,
-      "d": 0.2604,
-      "a": 0.4829
+      "h": 0.2568,
+      "d": 0.2613,
+      "a": 0.4819
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5479,
-     "o25": 0.5269,
+     "btts": 0.5469,
+     "o25": 0.5255,
      "hit": 0.4634,
      "hitN": 259,
      "celtic": true,
@@ -3911,18 +2488,18 @@
      "a": "Eastleigh",
      "side": "h",
      "pick": "Wealdstone",
-     "c": 0.448,
+     "c": 0.4475,
      "p": {
-      "h": 0.448,
-      "d": 0.2644,
-      "a": 0.2876
+      "h": 0.4475,
+      "d": 0.2651,
+      "a": 0.2874
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5534,
-     "o25": 0.5292,
+     "btts": 0.5524,
+     "o25": 0.5278,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -3940,18 +2517,18 @@
      "a": "Al Najma",
      "side": "a",
      "pick": "Al Najma",
-     "c": 0.4446,
+     "c": 0.4444,
      "p": {
       "h": 0.2963,
-      "d": 0.2592,
-      "a": 0.4446
+      "d": 0.2593,
+      "a": 0.4444
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5626,
-     "o25": 0.5404,
+     "btts": 0.5624,
+     "o25": 0.5401,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -4308,6 +2885,35 @@
      "unrated": false
     },
     {
+     "t": "16:30",
+     "ko": "2026-12-29T16:30:00Z",
+     "lg": "af.845",
+     "lgName": "GFA League",
+     "country": "Gambia",
+     "h": "Greater Tomorrow",
+     "a": "Fortune",
+     "side": "a",
+     "pick": "Fortune",
+     "c": 0.407,
+     "p": {
+      "h": 0.2626,
+      "d": 0.3304,
+      "a": 0.407
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4731,
+     "o25": 0.43,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "08:45",
      "ko": "2026-12-29T08:45:00Z",
      "lg": "au.1",
@@ -4329,35 +2935,6 @@
      ],
      "btts": 0.5702,
      "o25": 0.5472,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "16:30",
-     "ko": "2026-12-29T16:30:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Greater Tomorrow",
-     "a": "Fortune",
-     "side": "a",
-     "pick": "Fortune",
-     "c": 0.4062,
-     "p": {
-      "h": 0.2625,
-      "d": 0.3313,
-      "a": 0.4062
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4723,
-     "o25": 0.429,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4723,18 +3300,18 @@
      "a": "Al Orubah",
      "side": "h",
      "pick": "Al Okhdood",
-     "c": 0.3709,
+     "c": 0.3708,
      "p": {
-      "h": 0.3709,
-      "d": 0.2734,
-      "a": 0.3558
+      "h": 0.3708,
+      "d": 0.2735,
+      "a": 0.3557
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5523,
-     "o25": 0.523,
+     "btts": 0.5521,
+     "o25": 0.5227,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -4772,35 +3349,6 @@
      "unrated": false
     },
     {
-     "t": "16:30",
-     "ko": "2026-12-29T16:30:00Z",
-     "lg": "af.845",
-     "lgName": "GFA League",
-     "country": "Gambia",
-     "h": "Falcons",
-     "a": "Real de Banjul",
-     "side": "d",
-     "pick": "Draw",
-     "c": 0.3689,
-     "p": {
-      "h": 0.2956,
-      "d": 0.3689,
-      "a": 0.3354
-     },
-     "score": [
-      0,
-      0
-     ],
-     "btts": 0.4444,
-     "o25": 0.3954,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "19:45",
      "ko": "2026-12-29T19:45:00Z",
      "lg": "en.4",
@@ -4822,6 +3370,35 @@
      ],
      "btts": 0.5528,
      "o25": 0.5236,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "16:30",
+     "ko": "2026-12-29T16:30:00Z",
+     "lg": "af.845",
+     "lgName": "GFA League",
+     "country": "Gambia",
+     "h": "Falcons",
+     "a": "Real de Banjul",
+     "side": "d",
+     "pick": "Draw",
+     "c": 0.3672,
+     "p": {
+      "h": 0.2949,
+      "d": 0.3672,
+      "a": 0.3379
+     },
+     "score": [
+      0,
+      0
+     ],
+     "btts": 0.4457,
+     "o25": 0.3969,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -4926,18 +3503,18 @@
      "a": "Medina United",
      "side": "a",
      "pick": "Medina United",
-     "c": 0.3484,
+     "c": 0.3498,
      "p": {
       "h": 0.3235,
-      "d": 0.3281,
-      "a": 0.3484
+      "d": 0.3267,
+      "a": 0.3498
      },
      "score": [
       0,
       0
      ],
-     "btts": 0.4835,
-     "o25": 0.438,
+     "btts": 0.4849,
+     "o25": 0.4397,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -5007,7 +3584,7 @@
   },
   {
    "date": "2026-12-30",
-   "count": 114,
+   "count": 116,
    "games": [
     {
      "t": "01:00",
@@ -5170,6 +3747,22 @@
      "reserve": false
     },
     {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Illinois Fighting Illini",
+     "a": "Seattle U Redhawks",
+     "side": "h",
+     "pick": "Illinois Fighting Illini",
+     "c": 0.9734,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "00:30",
      "ko": "2026-12-30T00:30Z",
      "lg": "ncaab",
@@ -5202,6 +3795,22 @@
      "reserve": false
     },
     {
+     "t": "01:00",
+     "ko": "2026-12-30T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Michigan State Spartans",
+     "a": "Pennsylvania Quakers",
+     "side": "h",
+     "pick": "Michigan State Spartans",
+     "c": 0.9609,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "03:00",
      "ko": "2026-12-30T03:00Z",
      "lg": "ncaab",
@@ -5212,22 +3821,6 @@
      "side": "h",
      "pick": "Saint Mary's Gaels",
      "c": 0.9517,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-30T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Illinois Fighting Illini",
-     "a": "Seattle U Redhawks",
-     "side": "h",
-     "pick": "Illinois Fighting Illini",
-     "c": 0.9492,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -5298,22 +3891,6 @@
      "reserve": false
     },
     {
-     "t": "01:00",
-     "ko": "2026-12-30T01:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Michigan State Spartans",
-     "a": "Pennsylvania Quakers",
-     "side": "h",
-     "pick": "Michigan State Spartans",
-     "c": 0.9357,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
      "t": "02:00",
      "ko": "2026-12-30T02:00Z",
      "lg": "ncaab",
@@ -5346,22 +3923,6 @@
      "reserve": false
     },
     {
-     "t": "00:00",
-     "ko": "2026-12-30T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Villanova Wildcats",
-     "a": "Fairleigh Dickinson Knights",
-     "side": "h",
-     "pick": "Villanova Wildcats",
-     "c": 0.9212,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
      "t": "03:00",
      "ko": "2026-12-30T03:00Z",
      "lg": "ncaab",
@@ -5372,6 +3933,22 @@
      "side": "h",
      "pick": "Alabama Crimson Tide",
      "c": 0.9192,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
+    },
+    {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Villanova Wildcats",
+     "a": "Fairleigh Dickinson Knights",
+     "side": "h",
+     "pick": "Villanova Wildcats",
+     "c": 0.9119,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -5500,22 +4077,6 @@
      "side": "h",
      "pick": "UC Irvine Anteaters",
      "c": 0.8699,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-30T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Belmont Bruins",
-     "a": "Northern Iowa Panthers",
-     "side": "h",
-     "pick": "Belmont Bruins",
-     "c": 0.8521,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -5673,22 +4234,6 @@
      "side": "h",
      "pick": "UCLA Bruins",
      "c": 0.7858,
-     "hit": 0.7521,
-     "hitN": 585,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "00:00",
-     "ko": "2026-12-30T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Merrimack Warriors",
-     "a": "Iona Gaels",
-     "side": "h",
-     "pick": "Merrimack Warriors",
-     "c": 0.785,
      "hit": 0.7521,
      "hitN": 585,
      "list": false,
@@ -5892,6 +4437,22 @@
      "list": false,
      "reserve": true,
      "unrated": false
+    },
+    {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Belmont Bruins",
+     "a": "Northern Iowa Panthers",
+     "side": "h",
+     "pick": "Belmont Bruins",
+     "c": 0.7212,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "23:00",
@@ -6114,6 +4675,22 @@
     {
      "t": "00:00",
      "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Rider Broncs",
+     "a": "Quinnipiac Bobcats",
+     "side": "a",
+     "pick": "Quinnipiac Bobcats",
+     "c": 0.6506,
+     "hit": 0.6334,
+     "hitN": 622,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
      "lg": "nba",
      "lgName": "NBA",
      "sport": "nba",
@@ -6124,6 +4701,22 @@
      "c": 0.6483,
      "hit": 0.6496,
      "hitN": 197,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Indiana State Sycamores",
+     "a": "Drake Bulldogs",
+     "side": "a",
+     "pick": "Drake Bulldogs",
+     "c": 0.6482,
+     "hit": 0.6027,
+     "hitN": 659,
      "list": false,
      "reserve": true
     },
@@ -6155,6 +4748,22 @@
      "list": false,
      "reserve": true,
      "unrated": false
+    },
+    {
+     "t": "00:00",
+     "ko": "2026-12-30T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Merrimack Warriors",
+     "a": "Iona Gaels",
+     "side": "h",
+     "pick": "Merrimack Warriors",
+     "c": 0.6377,
+     "hit": 0.6027,
+     "hitN": 659,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "23:00",
@@ -6372,18 +4981,18 @@
      "a": "Hajer",
      "side": "h",
      "pick": "Al Saqer",
-     "c": 0.5653,
+     "c": 0.5651,
      "p": {
-      "h": 0.5653,
-      "d": 0.2409,
-      "a": 0.1938
+      "h": 0.5651,
+      "d": 0.241,
+      "a": 0.1939
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5383,
-     "o25": 0.5308,
+     "btts": 0.5381,
+     "o25": 0.5305,
      "hit": 0.5868,
      "hitN": 4716,
      "celtic": false,
@@ -6778,18 +5387,18 @@
      "a": "Al Zulfi",
      "side": "a",
      "pick": "Al Zulfi",
-     "c": 0.4816,
+     "c": 0.4814,
      "p": {
       "h": 0.2634,
-      "d": 0.2551,
-      "a": 0.4816
+      "d": 0.2552,
+      "a": 0.4814
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5574,
-     "o25": 0.5383,
+     "btts": 0.5572,
+     "o25": 0.538,
      "hit": 0.4867,
      "hitN": 9010,
      "celtic": false,
@@ -7242,18 +5851,18 @@
      "a": "Al Jabalain",
      "side": "h",
      "pick": "Damac",
-     "c": 0.3985,
+     "c": 0.3984,
      "p": {
-      "h": 0.3985,
-      "d": 0.2832,
-      "a": 0.3183
+      "h": 0.3984,
+      "d": 0.2834,
+      "a": 0.3182
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5357,
-     "o25": 0.5029,
+     "btts": 0.5355,
+     "o25": 0.5026,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -7634,7 +6243,7 @@
      "a": "Florida Gulf Coast Eagles",
      "side": "h",
      "pick": "Central Arkansas Bears",
-     "c": 0.9059,
+     "c": 0.8964,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -7758,38 +6367,6 @@
      "lg": "ncaab",
      "lgName": "NCAA",
      "sport": "ncaab",
-     "h": "William & Mary Tribe",
-     "a": "Drexel Dragons",
-     "side": "h",
-     "pick": "William & Mary Tribe",
-     "c": 0.8574,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "20:00",
-     "ko": "2026-12-31T20:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "UT Arlington Mavericks",
-     "a": "Jacksonville Dolphins",
-     "side": "h",
-     "pick": "UT Arlington Mavericks",
-     "c": 0.8547,
-     "hit": 0.9254,
-     "hitN": 1395,
-     "list": true,
-     "reserve": false
-    },
-    {
-     "t": "19:00",
-     "ko": "2026-12-31T19:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
      "h": "Bellarmine Knights",
      "a": "North Alabama Lions",
      "side": "h",
@@ -7811,6 +6388,38 @@
      "side": "h",
      "pick": "Charleston Cougars",
      "c": 0.8361,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "19:00",
+     "ko": "2026-12-31T19:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "William & Mary Tribe",
+     "a": "Drexel Dragons",
+     "side": "h",
+     "pick": "William & Mary Tribe",
+     "c": 0.8344,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "20:00",
+     "ko": "2026-12-31T20:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "UT Arlington Mavericks",
+     "a": "Jacksonville Dolphins",
+     "side": "h",
+     "pick": "UT Arlington Mavericks",
+     "c": 0.8321,
      "hit": 0.7818,
      "hitN": 600,
      "list": false,
@@ -10546,7 +9155,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 287,
+   "count": 286,
    "games": [
     {
      "t": "13:00",
@@ -10866,8 +9475,8 @@
      "reserve": true
     },
     {
-     "t": "21:00",
-     "ko": "2027-01-02T21:00Z",
+     "t": "22:00",
+     "ko": "2027-01-02T22:00Z",
      "lg": "ncaab",
      "lgName": "NCAA",
      "sport": "ncaab",
@@ -11510,35 +10119,6 @@
      "reserve": true
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "South Shields",
-     "a": "Radcliffe",
-     "side": "h",
-     "pick": "South Shields",
-     "c": 0.7425,
-     "p": {
-      "h": 0.7425,
-      "d": 0.151,
-      "a": 0.1065
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5705,
-     "o25": 0.6146,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "21:00",
      "ko": "2027-01-02T21:00Z",
      "lg": "ncaab",
@@ -11605,6 +10185,64 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
+     "country": "England",
+     "h": "South Shields",
+     "a": "Radcliffe",
+     "side": "h",
+     "pick": "South Shields",
+     "c": 0.7323,
+     "p": {
+      "h": 0.7323,
+      "d": 0.1535,
+      "a": 0.1141
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5779,
+     "o25": 0.6185,
+     "hit": 0.718,
+     "hitN": 39,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7ss",
+     "lgName": "Southern League Premier South",
+     "country": "England",
+     "h": "Taunton Town",
+     "a": "Yate Town",
+     "side": "h",
+     "pick": "Taunton Town",
+     "c": 0.7313,
+     "p": {
+      "h": 0.7313,
+      "d": 0.1576,
+      "a": 0.1112
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.567,
+     "o25": 0.6077,
+     "hit": 0.796,
+     "hitN": 49,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.3",
      "lgName": "League One",
      "country": "England",
@@ -11626,35 +10264,6 @@
      "o25": 0.5361,
      "hit": 0.7414,
      "hitN": 820,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Taunton Town",
-     "a": "Yate Town",
-     "side": "h",
-     "pick": "Taunton Town",
-     "c": 0.7297,
-     "p": {
-      "h": 0.7297,
-      "d": 0.1587,
-      "a": 0.1116
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.566,
-     "o25": 0.6062,
-     "hit": 0.796,
-     "hitN": 49,
      "celtic": false,
      "list": false,
      "reserve": true,
@@ -11686,76 +10295,18 @@
      "a": "Farnborough",
      "side": "h",
      "pick": "Torquay",
-     "c": 0.7223,
+     "c": 0.728,
      "p": {
-      "h": 0.7223,
-      "d": 0.1735,
-      "a": 0.1042
+      "h": 0.728,
+      "d": 0.1707,
+      "a": 0.1013
      },
      "score": [
       2,
       0
      ],
-     "btts": 0.532,
-     "o25": 0.5697,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Farnham Town",
-     "a": "Walton & Hersham",
-     "side": "h",
-     "pick": "Farnham Town",
-     "c": 0.721,
-     "p": {
-      "h": 0.721,
-      "d": 0.1721,
-      "a": 0.1069
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5383,
-     "o25": 0.5757,
-     "hit": 0.718,
-     "hitN": 39,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Carlisle",
-     "a": "Solihull Moors",
-     "side": "h",
-     "pick": "Carlisle",
-     "c": 0.7202,
-     "p": {
-      "h": 0.7202,
-      "d": 0.1649,
-      "a": 0.1149
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5609,
-     "o25": 0.5982,
+     "btts": 0.5315,
+     "o25": 0.5712,
      "hit": 0.718,
      "hitN": 39,
      "celtic": false,
@@ -11794,6 +10345,35 @@
      "hitN": 600,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "St Albans City",
+     "a": "Cheshunt",
+     "side": "h",
+     "pick": "St Albans City",
+     "c": 0.7163,
+     "p": {
+      "h": 0.7163,
+      "d": 0.1793,
+      "a": 0.1043
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5241,
+     "o25": 0.5593,
+     "hit": 0.796,
+     "hitN": 49,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
     },
     {
      "t": "15:00",
@@ -11843,6 +10423,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.5",
+     "lgName": "National League",
+     "country": "England",
+     "h": "Carlisle",
+     "a": "Solihull Moors",
+     "side": "h",
+     "pick": "Carlisle",
+     "c": 0.7092,
+     "p": {
+      "h": 0.7092,
+      "d": 0.1701,
+      "a": 0.1207
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.5613,
+     "o25": 0.5952,
+     "hit": 0.718,
+     "hitN": 39,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.7n",
      "lgName": "Northern Premier League",
      "country": "England",
@@ -11870,6 +10479,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Aveley",
+     "a": "Stanway Rovers",
+     "side": "h",
+     "pick": "Aveley",
+     "c": 0.702,
+     "p": {
+      "h": 0.702,
+      "d": 0.1826,
+      "a": 0.1154
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5356,
+     "o25": 0.5663,
+     "hit": 0.796,
+     "hitN": 49,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "21:30",
      "ko": "2027-01-02T21:30Z",
      "lg": "ncaab",
@@ -11882,51 +10520,6 @@
      "c": 0.7017,
      "hit": 0.6884,
      "hitN": 600,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "St Albans City",
-     "a": "Cheshunt",
-     "side": "h",
-     "pick": "St Albans City",
-     "c": 0.7004,
-     "p": {
-      "h": 0.7004,
-      "d": 0.1867,
-      "a": 0.1129
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5265,
-     "o25": 0.5562,
-     "hit": 0.796,
-     "hitN": 49,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
-     "t": "21:00",
-     "ko": "2027-01-02T21:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Saint Louis Billikens",
-     "a": "St. Bonaventure Bonnies",
-     "side": "h",
-     "pick": "Saint Louis Billikens",
-     "c": 0.6974,
-     "hit": 0.6334,
-     "hitN": 622,
      "list": false,
      "reserve": true
     },
@@ -11990,6 +10583,35 @@
      "hitN": 128,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Burgess Hill Town",
+     "a": "Whitehawk",
+     "side": "h",
+     "pick": "Burgess Hill Town",
+     "c": 0.6948,
+     "p": {
+      "h": 0.6948,
+      "d": 0.1886,
+      "a": 0.1166
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5292,
+     "o25": 0.5571,
+     "hit": 0.6437,
+     "hitN": 73,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
     },
     {
      "t": "15:00",
@@ -12114,35 +10736,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Burgess Hill Town",
-     "a": "Whitehawk",
-     "side": "h",
-     "pick": "Burgess Hill Town",
-     "c": 0.6907,
-     "p": {
-      "h": 0.6907,
-      "d": 0.1897,
-      "a": 0.1197
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5318,
-     "o25": 0.5585,
-     "hit": 0.6437,
-     "hitN": 73,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
-    },
-    {
      "t": "19:00",
      "ko": "2027-01-02T19:00Z",
      "lg": "ncaab",
@@ -12164,25 +10757,25 @@
      "lg": "en.7i",
      "lgName": "Isthmian League Premier",
      "country": "England",
-     "h": "Aveley",
-     "a": "Stanway Rovers",
+     "h": "Enfield Town",
+     "a": "Wingate & Finchley",
      "side": "h",
-     "pick": "Aveley",
-     "c": 0.687,
+     "pick": "Enfield Town",
+     "c": 0.6871,
      "p": {
-      "h": 0.687,
-      "d": 0.1917,
-      "a": 0.1213
+      "h": 0.6871,
+      "d": 0.1755,
+      "a": 0.1373
      },
      "score": [
       2,
-      0
+      1
      ],
-     "btts": 0.5313,
-     "o25": 0.5567,
+     "btts": 0.5743,
+     "o25": 0.602,
      "hit": 0.6437,
      "hitN": 73,
-     "celtic": false,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -12236,6 +10829,51 @@
      "reserve": true
     },
     {
+     "t": "21:00",
+     "ko": "2027-01-02T21:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Saint Louis Billikens",
+     "a": "St. Bonaventure Bonnies",
+     "side": "h",
+     "pick": "Saint Louis Billikens",
+     "c": 0.6836,
+     "hit": 0.6334,
+     "hitN": 622,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Farnham Town",
+     "a": "Walton & Hersham",
+     "side": "h",
+     "pick": "Farnham Town",
+     "c": 0.6793,
+     "p": {
+      "h": 0.6793,
+      "d": 0.1915,
+      "a": 0.1292
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5416,
+     "o25": 0.5653,
+     "hit": 0.8148,
+     "hitN": 54,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "18:00",
      "ko": "2027-01-02T18:00Z",
      "lg": "ncaab",
@@ -12282,64 +10920,6 @@
      "hitN": 622,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Braintree",
-     "a": "Ebbsfleet United",
-     "side": "a",
-     "pick": "Ebbsfleet United",
-     "c": 0.6729,
-     "p": {
-      "h": 0.1324,
-      "d": 0.1948,
-      "a": 0.6729
-     },
-     "score": [
-      0,
-      2
-     ],
-     "btts": 0.5409,
-     "o25": 0.5625,
-     "hit": 0.8148,
-     "hitN": 54,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Enfield Town",
-     "a": "Wingate & Finchley",
-     "side": "h",
-     "pick": "Enfield Town",
-     "c": 0.67,
-     "p": {
-      "h": 0.67,
-      "d": 0.1815,
-      "a": 0.1485
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5779,
-     "o25": 0.6012,
-     "hit": 0.6437,
-     "hitN": 73,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "20:00",
@@ -12448,22 +11028,6 @@
      "reserve": true
     },
     {
-     "t": "19:00",
-     "ko": "2027-01-02T19:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Norfolk State Spartans",
-     "a": "North Carolina Central Eagles",
-     "side": "h",
-     "pick": "Norfolk State Spartans",
-     "c": 0.6583,
-     "hit": 0.6334,
-     "hitN": 622,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
      "lg": "en.7sc",
@@ -12473,18 +11037,18 @@
      "a": "Kettering Town",
      "side": "a",
      "pick": "Kettering Town",
-     "c": 0.6539,
+     "c": 0.6546,
      "p": {
-      "h": 0.1226,
-      "d": 0.2235,
-      "a": 0.6539
+      "h": 0.1223,
+      "d": 0.223,
+      "a": 0.6546
      },
      "score": [
       0,
       2
      ],
-     "btts": 0.4943,
-     "o25": 0.506,
+     "btts": 0.4946,
+     "o25": 0.5065,
      "hit": 0.6437,
      "hitN": 73,
      "celtic": false,
@@ -12599,6 +11163,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Billericay Town",
+     "a": "Folkestone Invicta",
+     "side": "h",
+     "pick": "Billericay Town",
+     "c": 0.6468,
+     "p": {
+      "h": 0.6468,
+      "d": 0.2106,
+      "a": 0.1427
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5317,
+     "o25": 0.5447,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": null,
      "ko": null,
      "lg": "fr.1",
@@ -12642,6 +11235,35 @@
      "hitN": 659,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Braintree",
+     "a": "Ebbsfleet United",
+     "side": "a",
+     "pick": "Ebbsfleet United",
+     "c": 0.6438,
+     "p": {
+      "h": 0.1501,
+      "d": 0.206,
+      "a": 0.6438
+     },
+     "score": [
+      0,
+      2
+     ],
+     "btts": 0.5454,
+     "o25": 0.5589,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
     },
     {
      "t": "20:00",
@@ -12692,6 +11314,35 @@
      "reserve": true
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Weston-super-Mare",
+     "a": "Slough Town",
+     "side": "h",
+     "pick": "Weston-super-Mare",
+     "c": 0.6413,
+     "p": {
+      "h": 0.6413,
+      "d": 0.2046,
+      "a": 0.1541
+     },
+     "score": [
+      2,
+      0
+     ],
+     "btts": 0.5513,
+     "o25": 0.5647,
+     "hit": 0.7052,
+     "hitN": 78,
+     "celtic": false,
+     "list": false,
+     "reserve": true,
+     "unrated": false
+    },
+    {
      "t": "22:00",
      "ko": "2027-01-02T22:00Z",
      "lg": "ncaab",
@@ -12706,35 +11357,6 @@
      "hitN": 659,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Weston-super-Mare",
-     "a": "Slough Town",
-     "side": "h",
-     "pick": "Weston-super-Mare",
-     "c": 0.6368,
-     "p": {
-      "h": 0.6368,
-      "d": 0.2061,
-      "a": 0.1571
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5523,
-     "o25": 0.5646,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": true,
-     "unrated": false
     },
     {
      "t": "17:00",
@@ -12844,35 +11466,6 @@
      "hitN": 659,
      "list": false,
      "reserve": true
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Billericay Town",
-     "a": "Folkestone Invicta",
-     "side": "h",
-     "pick": "Billericay Town",
-     "c": 0.6249,
-     "p": {
-      "h": 0.6249,
-      "d": 0.2192,
-      "a": 0.1559
-     },
-     "score": [
-      2,
-      0
-     ],
-     "btts": 0.5342,
-     "o25": 0.5411,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "14:30",
@@ -12996,27 +11589,27 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Eastbourne Borough",
-     "a": "Lewes",
+     "h": "Morecambe",
+     "a": "Hebburn Town",
      "side": "h",
-     "pick": "Eastbourne Borough",
-     "c": 0.6114,
+     "pick": "Morecambe",
+     "c": 0.6101,
      "p": {
-      "h": 0.6114,
-      "d": 0.2193,
-      "a": 0.1693
+      "h": 0.6101,
+      "d": 0.2091,
+      "a": 0.1808
      },
      "score": [
       2,
-      0
+      1
      ],
-     "btts": 0.5461,
-     "o25": 0.551,
-     "hit": 0.5574,
-     "hitN": 131,
+     "btts": 0.5695,
+     "o25": 0.5772,
+     "hit": 0.7052,
+     "hitN": 78,
      "celtic": true,
      "list": false,
      "reserve": false,
@@ -13054,27 +11647,27 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
      "country": "England",
-     "h": "Morecambe",
-     "a": "Hebburn Town",
+     "h": "Eastbourne Borough",
+     "a": "Lewes",
      "side": "h",
-     "pick": "Morecambe",
-     "c": 0.6032,
+     "pick": "Eastbourne Borough",
+     "c": 0.6012,
      "p": {
-      "h": 0.6032,
-      "d": 0.2116,
-      "a": 0.1852
+      "h": 0.6012,
+      "d": 0.2249,
+      "a": 0.1739
      },
      "score": [
-      2,
+      1,
       1
      ],
-     "btts": 0.5696,
-     "o25": 0.5757,
-     "hit": 0.7052,
-     "hitN": 78,
+     "btts": 0.543,
+     "o25": 0.5449,
+     "hit": 0.5574,
+     "hitN": 131,
      "celtic": true,
      "list": false,
      "reserve": false,
@@ -13119,18 +11712,47 @@
      "a": "Worcester City",
      "side": "h",
      "pick": "Bromsgrove Sporting",
-     "c": 0.5906,
+     "c": 0.5931,
      "p": {
-      "h": 0.5906,
-      "d": 0.2261,
-      "a": 0.1833
+      "h": 0.5931,
+      "d": 0.2266,
+      "a": 0.1803
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5489,
-     "o25": 0.549,
+     "btts": 0.546,
+     "o25": 0.5463,
+     "hit": 0.5389,
+     "hitN": 193,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Welling United",
+     "a": "Cray Wanderers",
+     "side": "h",
+     "pick": "Welling United",
+     "c": 0.5809,
+     "p": {
+      "h": 0.5809,
+      "d": 0.227,
+      "a": 0.1922
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5546,
+     "o25": 0.5533,
      "hit": 0.5389,
      "hitN": 193,
      "celtic": false,
@@ -13228,25 +11850,25 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
+     "lg": "en.6s",
+     "lgName": "National League South",
      "country": "England",
-     "h": "Tamworth",
-     "a": "Gateshead",
+     "h": "Horsham",
+     "a": "Hemel Hempstead Town",
      "side": "h",
-     "pick": "Tamworth",
-     "c": 0.5762,
+     "pick": "Horsham",
+     "c": 0.5742,
      "p": {
-      "h": 0.5762,
-      "d": 0.2341,
-      "a": 0.1897
+      "h": 0.5742,
+      "d": 0.2555,
+      "a": 0.1703
      },
      "score": [
       1,
-      1
+      0
      ],
-     "btts": 0.5436,
-     "o25": 0.5395,
+     "btts": 0.5044,
+     "o25": 0.4941,
      "hit": 0.5352,
      "hitN": 99,
      "celtic": false,
@@ -13315,85 +11937,27 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Welling United",
-     "a": "Cray Wanderers",
+     "h": "Tamworth",
+     "a": "Gateshead",
      "side": "h",
-     "pick": "Welling United",
-     "c": 0.5654,
+     "pick": "Tamworth",
+     "c": 0.5653,
      "p": {
-      "h": 0.5654,
-      "d": 0.2319,
-      "a": 0.2027
+      "h": 0.5653,
+      "d": 0.2346,
+      "a": 0.2001
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5555,
-     "o25": 0.551,
-     "hit": 0.5389,
-     "hitN": 193,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Hampton & Richmond",
-     "a": "Tonbridge Angels",
-     "side": "a",
-     "pick": "Tonbridge Angels",
-     "c": 0.5647,
-     "p": {
-      "h": 0.1958,
-      "d": 0.2395,
-      "a": 0.5647
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5413,
-     "o25": 0.5342,
+     "btts": 0.5504,
+     "o25": 0.5449,
      "hit": 0.5352,
      "hitN": 99,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7sc",
-     "lgName": "Southern League Premier Central",
-     "country": "England",
-     "h": "Halesowen Town",
-     "a": "Redditch United",
-     "side": "h",
-     "pick": "Halesowen Town",
-     "c": 0.5645,
-     "p": {
-      "h": 0.5645,
-      "d": 0.2331,
-      "a": 0.2024
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5538,
-     "o25": 0.5488,
-     "hit": 0.5389,
-     "hitN": 193,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -13452,35 +12016,6 @@
      "o25": 0.4414,
      "hit": 0.5868,
      "hitN": 4716,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Buxton",
-     "a": "Darlington 1883",
-     "side": "h",
-     "pick": "Buxton",
-     "c": 0.5604,
-     "p": {
-      "h": 0.5604,
-      "d": 0.2093,
-      "a": 0.2303
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.603,
-     "o25": 0.6058,
-     "hit": 0.5352,
-     "hitN": 99,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -13547,6 +12082,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7sc",
+     "lgName": "Southern League Premier Central",
+     "country": "England",
+     "h": "Halesowen Town",
+     "a": "Redditch United",
+     "side": "h",
+     "pick": "Halesowen Town",
+     "c": 0.5565,
+     "p": {
+      "h": 0.5565,
+      "d": 0.2372,
+      "a": 0.2063
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5511,
+     "o25": 0.5439,
+     "hit": 0.5389,
+     "hitN": 193,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.7ss",
      "lgName": "Southern League Premier South",
      "country": "England",
@@ -13554,21 +12118,50 @@
      "a": "Frome Town",
      "side": "h",
      "pick": "Bath City",
-     "c": 0.5547,
+     "c": 0.5559,
      "p": {
-      "h": 0.5547,
-      "d": 0.2457,
-      "a": 0.1995
+      "h": 0.5559,
+      "d": 0.2448,
+      "a": 0.1994
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5362,
-     "o25": 0.526,
+     "btts": 0.5372,
+     "o25": 0.5275,
      "hit": 0.5389,
      "hitN": 193,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
+     "country": "England",
+     "h": "Buxton",
+     "a": "Darlington 1883",
+     "side": "h",
+     "pick": "Buxton",
+     "c": 0.555,
+     "p": {
+      "h": 0.555,
+      "d": 0.209,
+      "a": 0.236
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.6064,
+     "o25": 0.6089,
+     "hit": 0.5352,
+     "hitN": 99,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -13583,18 +12176,18 @@
      "a": "Scunthorpe",
      "side": "h",
      "pick": "Woking",
-     "c": 0.5545,
+     "c": 0.5532,
      "p": {
-      "h": 0.5545,
-      "d": 0.2268,
-      "a": 0.2187
+      "h": 0.5532,
+      "d": 0.2262,
+      "a": 0.2206
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5724,
-     "o25": 0.5687,
+     "btts": 0.5742,
+     "o25": 0.5707,
      "hit": 0.5352,
      "hitN": 99,
      "celtic": false,
@@ -13656,35 +12249,6 @@
      "hit": 0.5352,
      "hitN": 99,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "AFC Totton",
-     "a": "Truro City",
-     "side": "a",
-     "pick": "Truro City",
-     "c": 0.55,
-     "p": {
-      "h": 0.203,
-      "d": 0.247,
-      "a": 0.55
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5369,
-     "o25": 0.5258,
-     "hit": 0.5352,
-     "hitN": 99,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -13866,27 +12430,56 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Horsham",
-     "a": "Hemel Hempstead Town",
+     "h": "Oxford City",
+     "a": "King's Lynn Town",
      "side": "h",
-     "pick": "Horsham",
-     "c": 0.5385,
+     "pick": "Oxford City",
+     "c": 0.541,
      "p": {
-      "h": 0.5385,
-      "d": 0.2748,
-      "a": 0.1867
+      "h": 0.541,
+      "d": 0.2562,
+      "a": 0.2028
      },
      "score": [
       1,
-      0
+      1
      ],
-     "btts": 0.4956,
-     "o25": 0.4759,
+     "btts": 0.5258,
+     "o25": 0.5109,
      "hit": 0.4896,
      "hitN": 194,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Carshalton Athletic",
+     "a": "Three Bridges",
+     "side": "h",
+     "pick": "Carshalton Athletic",
+     "c": 0.5387,
+     "p": {
+      "h": 0.5387,
+      "d": 0.2112,
+      "a": 0.2501
+     },
+     "score": [
+      2,
+      1
+     ],
+     "btts": 0.6106,
+     "o25": 0.6113,
+     "hit": 0.4811,
+     "hitN": 266,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -13916,35 +12509,6 @@
      "o25": 0.4805,
      "hit": 0.5262,
      "hitN": 3790,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Carshalton Athletic",
-     "a": "Three Bridges",
-     "side": "h",
-     "pick": "Carshalton Athletic",
-     "c": 0.5345,
-     "p": {
-      "h": 0.5345,
-      "d": 0.2092,
-      "a": 0.2563
-     },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.6161,
-     "o25": 0.6173,
-     "hit": 0.4811,
-     "hitN": 266,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -14009,6 +12573,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Hampton & Richmond",
+     "a": "Tonbridge Angels",
+     "side": "a",
+     "pick": "Tonbridge Angels",
+     "c": 0.5267,
+     "p": {
+      "h": 0.2303,
+      "d": 0.243,
+      "a": 0.5267
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5578,
+     "o25": 0.5461,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "17:30",
      "ko": "2027-01-02T17:30:00Z",
      "lg": "es.1",
@@ -14032,35 +12625,6 @@
      "o25": 0.529,
      "hit": 0.5262,
      "hitN": 3790,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Oxford City",
-     "a": "King's Lynn Town",
-     "side": "h",
-     "pick": "Oxford City",
-     "c": 0.5226,
-     "p": {
-      "h": 0.5226,
-      "d": 0.2666,
-      "a": 0.2108
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5187,
-     "o25": 0.4988,
-     "hit": 0.4896,
-     "hitN": 194,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -14098,6 +12662,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "AFC Totton",
+     "a": "Truro City",
+     "side": "a",
+     "pick": "Truro City",
+     "c": 0.5208,
+     "p": {
+      "h": 0.2252,
+      "d": 0.254,
+      "a": 0.5208
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5413,
+     "o25": 0.5251,
+     "hit": 0.4896,
+     "hitN": 194,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.6n",
      "lgName": "National League North",
      "country": "England",
@@ -14105,18 +12698,18 @@
      "a": "Worksop Town",
      "side": "a",
      "pick": "Worksop Town",
-     "c": 0.5215,
+     "c": 0.5137,
      "p": {
-      "h": 0.2414,
-      "d": 0.2371,
-      "a": 0.5215
+      "h": 0.2433,
+      "d": 0.243,
+      "a": 0.5137
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5712,
-     "o25": 0.5613,
+     "btts": 0.5643,
+     "o25": 0.5517,
      "hit": 0.4896,
      "hitN": 194,
      "celtic": false,
@@ -14163,18 +12756,18 @@
      "a": "Rushall Olympic",
      "side": "h",
      "pick": "Alvechurch",
-     "c": 0.5097,
+     "c": 0.51,
      "p": {
-      "h": 0.5097,
-      "d": 0.2621,
+      "h": 0.51,
+      "d": 0.2618,
       "a": 0.2282
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.533,
-     "o25": 0.5133,
+     "btts": 0.5334,
+     "o25": 0.5138,
      "hit": 0.4811,
      "hitN": 266,
      "celtic": true,
@@ -14214,35 +12807,6 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Worthing",
-     "a": "Kidderminster Harriers",
-     "side": "h",
-     "pick": "Worthing",
-     "c": 0.5074,
-     "p": {
-      "h": 0.5074,
-      "d": 0.2639,
-      "a": 0.2287
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5312,
-     "o25": 0.5107,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.1",
      "lgName": "Premier League",
      "country": "England",
@@ -14265,35 +12829,6 @@
      "hit": 0.5262,
      "hitN": 3790,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Hednesford Town",
-     "a": "Macclesfield",
-     "side": "h",
-     "pick": "Hednesford Town",
-     "c": 0.5,
-     "p": {
-      "h": 0.5,
-      "d": 0.2529,
-      "a": 0.2471
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5534,
-     "o25": 0.5362,
-     "hit": 0.4896,
-     "hitN": 194,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -14330,6 +12865,64 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.5",
+     "lgName": "National League",
+     "country": "England",
+     "h": "Worthing",
+     "a": "Kidderminster Harriers",
+     "side": "h",
+     "pick": "Worthing",
+     "c": 0.4966,
+     "p": {
+      "h": 0.4966,
+      "d": 0.2577,
+      "a": 0.2458
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5468,
+     "o25": 0.5276,
+     "hit": 0.4634,
+     "hitN": 259,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7ss",
+     "lgName": "Southern League Premier South",
+     "country": "England",
+     "h": "Chippenham Town",
+     "a": "Malvern Town",
+     "side": "h",
+     "pick": "Chippenham Town",
+     "c": 0.4961,
+     "p": {
+      "h": 0.4961,
+      "d": 0.2325,
+      "a": 0.2714
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5905,
+     "o25": 0.5813,
+     "hit": 0.439,
+     "hitN": 335,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "sco.2",
      "lgName": "Championship",
      "country": "Scotland",
@@ -14352,35 +12945,6 @@
      "hit": 0.475,
      "hitN": 5290,
      "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Chippenham Town",
-     "a": "Malvern Town",
-     "side": "h",
-     "pick": "Chippenham Town",
-     "c": 0.4953,
-     "p": {
-      "h": 0.4953,
-      "d": 0.2333,
-      "a": 0.2714
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5894,
-     "o25": 0.5798,
-     "hit": 0.439,
-     "hitN": 335,
-     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -14453,18 +13017,18 @@
      "a": "Plymouth Parkway",
      "side": "h",
      "pick": "Poole Town",
-     "c": 0.4912,
+     "c": 0.4917,
      "p": {
-      "h": 0.4912,
-      "d": 0.2446,
-      "a": 0.2642
+      "h": 0.4917,
+      "d": 0.2438,
+      "a": 0.2644
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5714,
-     "o25": 0.557,
+     "btts": 0.5725,
+     "o25": 0.5584,
      "hit": 0.439,
      "hitN": 335,
      "celtic": false,
@@ -14656,18 +13220,18 @@
      "a": "Stourbridge",
      "side": "h",
      "pick": "Leamington",
-     "c": 0.4834,
+     "c": 0.4837,
      "p": {
-      "h": 0.4834,
-      "d": 0.2528,
+      "h": 0.4837,
+      "d": 0.2525,
       "a": 0.2639
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5605,
-     "o25": 0.5424,
+     "btts": 0.5609,
+     "o25": 0.543,
      "hit": 0.439,
      "hitN": 335,
      "celtic": true,
@@ -14685,18 +13249,18 @@
      "a": "Real Bedford",
      "side": "a",
      "pick": "Real Bedford",
-     "c": 0.4826,
+     "c": 0.4829,
      "p": {
-      "h": 0.2856,
-      "d": 0.2319,
-      "a": 0.4826
+      "h": 0.2855,
+      "d": 0.2316,
+      "a": 0.4829
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5964,
-     "o25": 0.587,
+     "btts": 0.5968,
+     "o25": 0.5875,
      "hit": 0.439,
      "hitN": 335,
      "celtic": true,
@@ -14743,18 +13307,18 @@
      "a": "Anstey Nomads",
      "side": "a",
      "pick": "Anstey Nomads",
-     "c": 0.4758,
+     "c": 0.4762,
      "p": {
-      "h": 0.2588,
-      "d": 0.2654,
-      "a": 0.4758
+      "h": 0.2587,
+      "d": 0.2651,
+      "a": 0.4762
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5425,
-     "o25": 0.5192,
+     "btts": 0.5429,
+     "o25": 0.5198,
      "hit": 0.439,
      "hitN": 335,
      "celtic": false,
@@ -14821,6 +13385,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
+     "country": "England",
+     "h": "Hednesford Town",
+     "a": "Macclesfield",
+     "side": "h",
+     "pick": "Hednesford Town",
+     "c": 0.4727,
+     "p": {
+      "h": 0.4727,
+      "d": 0.2585,
+      "a": 0.2688
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.555,
+     "o25": 0.5341,
+     "hit": 0.4634,
+     "hitN": 259,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "12:50",
      "ko": "2027-01-02T12:50:00Z",
      "lg": "af.303",
@@ -14859,20 +13452,78 @@
      "a": "Bishop's Stortford",
      "side": "h",
      "pick": "Hitchin Town",
-     "c": 0.4704,
+     "c": 0.4706,
      "p": {
-      "h": 0.4704,
-      "d": 0.2641,
+      "h": 0.4706,
+      "d": 0.2638,
       "a": 0.2656
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5467,
-     "o25": 0.5235,
+     "btts": 0.547,
+     "o25": 0.5241,
      "hit": 0.439,
      "hitN": 335,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7ss",
+     "lgName": "Southern League Premier South",
+     "country": "England",
+     "h": "Gosport Borough",
+     "a": "Sholing",
+     "side": "h",
+     "pick": "Gosport Borough",
+     "c": 0.4666,
+     "p": {
+      "h": 0.4666,
+      "d": 0.2502,
+      "a": 0.2832
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5707,
+     "o25": 0.5529,
+     "hit": 0.439,
+     "hitN": 335,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Chesham United",
+     "a": "Dorking Wanderers",
+     "side": "a",
+     "pick": "Dorking Wanderers",
+     "c": 0.465,
+     "p": {
+      "h": 0.2982,
+      "d": 0.2369,
+      "a": 0.465
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5934,
+     "o25": 0.5814,
+     "hit": 0.4634,
+     "hitN": 259,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -14946,47 +13597,18 @@
      "a": "Uxbridge",
      "side": "h",
      "pick": "Wimborne Town",
-     "c": 0.4583,
+     "c": 0.4623,
      "p": {
-      "h": 0.4583,
-      "d": 0.2829,
-      "a": 0.2588
+      "h": 0.4623,
+      "d": 0.2837,
+      "a": 0.254
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5216,
-     "o25": 0.4915,
-     "hit": 0.439,
-     "hitN": 335,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Gosport Borough",
-     "a": "Sholing",
-     "side": "h",
-     "pick": "Gosport Borough",
-     "c": 0.4572,
-     "p": {
-      "h": 0.4572,
-      "d": 0.2506,
-      "a": 0.2922
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5729,
-     "o25": 0.5547,
+     "btts": 0.5189,
+     "o25": 0.4889,
      "hit": 0.439,
      "hitN": 335,
      "celtic": false,
@@ -15053,30 +13675,30 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
+     "t": "13:00",
+     "ko": "2027-01-02T13:00:00Z",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Bedford Town",
-     "a": "Brackley Town",
+     "h": "Wealdstone",
+     "a": "Aldershot Town",
      "side": "h",
-     "pick": "Bedford Town",
-     "c": 0.4526,
+     "pick": "Wealdstone",
+     "c": 0.4558,
      "p": {
-      "h": 0.4526,
-      "d": 0.2524,
-      "a": 0.295
+      "h": 0.4558,
+      "d": 0.2676,
+      "a": 0.2766
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5713,
-     "o25": 0.5522,
+     "btts": 0.546,
+     "o25": 0.5209,
      "hit": 0.4634,
      "hitN": 259,
-     "celtic": true,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15106,35 +13728,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "FC Halifax Town",
-     "a": "Southend",
-     "side": "h",
-     "pick": "FC Halifax Town",
-     "c": 0.4519,
-     "p": {
-      "h": 0.4519,
-      "d": 0.2484,
-      "a": 0.2998
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5781,
-     "o25": 0.5607,
-     "hit": 0.4634,
-     "hitN": 259,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15200,25 +13793,54 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Chesham United",
-     "a": "Dorking Wanderers",
+     "h": "AFC Fylde",
+     "a": "Boreham Wood",
      "side": "a",
-     "pick": "Dorking Wanderers",
-     "c": 0.4442,
+     "pick": "Boreham Wood",
+     "c": 0.4465,
      "p": {
-      "h": 0.3188,
-      "d": 0.2369,
-      "a": 0.4442
+      "h": 0.3139,
+      "d": 0.2395,
+      "a": 0.4465
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5985,
-     "o25": 0.586,
+     "btts": 0.5938,
+     "o25": 0.5802,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Dulwich Hamlet",
+     "a": "Leatherhead",
+     "side": "h",
+     "pick": "Dulwich Hamlet",
+     "c": 0.4456,
+     "p": {
+      "h": 0.4456,
+      "d": 0.2452,
+      "a": 0.3092
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5848,
+     "o25": 0.5687,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -15229,28 +13851,28 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
      "country": "England",
-     "h": "AFC Fylde",
-     "a": "Boreham Wood",
-     "side": "a",
-     "pick": "Boreham Wood",
-     "c": 0.4441,
+     "h": "Chatham Town",
+     "a": "Dartford",
+     "side": "h",
+     "pick": "Chatham Town",
+     "c": 0.4443,
      "p": {
-      "h": 0.3178,
-      "d": 0.2381,
-      "a": 0.4441
+      "h": 0.4443,
+      "d": 0.2661,
+      "a": 0.2896
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5967,
-     "o25": 0.5837,
+     "btts": 0.5518,
+     "o25": 0.5268,
      "hit": null,
      "hitN": null,
-     "celtic": true,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15285,30 +13907,30 @@
      "unrated": false
     },
     {
-     "t": "13:00",
-     "ko": "2027-01-02T13:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Wealdstone",
-     "a": "Aldershot Town",
+     "h": "Bedford Town",
+     "a": "Brackley Town",
      "side": "h",
-     "pick": "Wealdstone",
-     "c": 0.4408,
+     "pick": "Bedford Town",
+     "c": 0.4396,
      "p": {
-      "h": 0.4408,
-      "d": 0.2692,
-      "a": 0.2901
+      "h": 0.4396,
+      "d": 0.254,
+      "a": 0.3065
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5479,
-     "o25": 0.5215,
+     "btts": 0.5722,
+     "o25": 0.552,
      "hit": null,
      "hitN": null,
-     "celtic": false,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15345,28 +13967,57 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Dulwich Hamlet",
-     "a": "Leatherhead",
-     "side": "h",
-     "pick": "Dulwich Hamlet",
-     "c": 0.4389,
+     "h": "Scarborough Athletic",
+     "a": "Chester",
+     "side": "a",
+     "pick": "Chester",
+     "c": 0.439,
      "p": {
-      "h": 0.4389,
-      "d": 0.2494,
-      "a": 0.3118
+      "h": 0.2855,
+      "d": 0.2755,
+      "a": 0.439
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5797,
-     "o25": 0.5616,
+     "btts": 0.5387,
+     "o25": 0.5099,
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.5",
+     "lgName": "National League",
+     "country": "England",
+     "h": "Sutton Utd",
+     "a": "Harrogate Town",
+     "side": "a",
+     "pick": "Harrogate Town",
+     "c": 0.4381,
+     "p": {
+      "h": 0.2813,
+      "d": 0.2806,
+      "a": 0.4381
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5312,
+     "o25": 0.5007,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15488,35 +14139,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "AFC Telford United",
-     "a": "Marine",
-     "side": "h",
-     "pick": "AFC Telford United",
-     "c": 0.4329,
-     "p": {
-      "h": 0.4329,
-      "d": 0.2599,
-      "a": 0.3071
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5642,
-     "o25": 0.5413,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "14:30",
      "ko": "2027-01-02T14:30:00Z",
      "lg": "af.968",
@@ -15538,35 +14160,6 @@
      ],
      "btts": 0.5342,
      "o25": 0.5036,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Scarborough Athletic",
-     "a": "Chester",
-     "side": "a",
-     "pick": "Chester",
-     "c": 0.4318,
-     "p": {
-      "h": 0.297,
-      "d": 0.2712,
-      "a": 0.4318
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.547,
-     "o25": 0.5196,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -15606,28 +14199,28 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
+     "lg": "en.6s",
+     "lgName": "National League South",
      "country": "England",
-     "h": "Forest Green",
-     "a": "Barrow",
-     "side": "h",
-     "pick": "Forest Green",
-     "c": 0.4279,
+     "h": "Maidenhead",
+     "a": "Salisbury",
+     "side": "a",
+     "pick": "Salisbury",
+     "c": 0.4313,
      "p": {
-      "h": 0.4279,
-      "d": 0.2638,
-      "a": 0.3083
+      "h": 0.2764,
+      "d": 0.2923,
+      "a": 0.4313
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5594,
-     "o25": 0.5348,
+     "btts": 0.516,
+     "o25": 0.4815,
      "hit": null,
      "hitN": null,
-     "celtic": true,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15635,28 +14228,28 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Southport",
-     "a": "Chorley",
-     "side": "a",
-     "pick": "Chorley",
-     "c": 0.4265,
+     "h": "Forest Green",
+     "a": "Barrow",
+     "side": "h",
+     "pick": "Forest Green",
+     "c": 0.4263,
      "p": {
-      "h": 0.3103,
-      "d": 0.2631,
-      "a": 0.4265
+      "h": 0.4263,
+      "d": 0.2655,
+      "a": 0.3082
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5606,
-     "o25": 0.5363,
+     "btts": 0.557,
+     "o25": 0.5317,
      "hit": null,
      "hitN": null,
-     "celtic": false,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15715,6 +14308,35 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
+     "country": "England",
+     "h": "Southport",
+     "a": "Chorley",
+     "side": "a",
+     "pick": "Chorley",
+     "c": 0.4247,
+     "p": {
+      "h": 0.307,
+      "d": 0.2683,
+      "a": 0.4247
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.553,
+     "o25": 0.5265,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -15780,25 +14402,25 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Maidenhead",
-     "a": "Salisbury",
-     "side": "a",
-     "pick": "Salisbury",
-     "c": 0.4232,
+     "h": "FC Halifax Town",
+     "a": "Southend",
+     "side": "h",
+     "pick": "FC Halifax Town",
+     "c": 0.4212,
      "p": {
-      "h": 0.2816,
-      "d": 0.2951,
-      "a": 0.4232
+      "h": 0.4212,
+      "d": 0.2547,
+      "a": 0.3241
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5141,
-     "o25": 0.4784,
+     "btts": 0.5747,
+     "o25": 0.5539,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -15838,25 +14460,25 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Sutton Utd",
-     "a": "Harrogate Town",
-     "side": "a",
-     "pick": "Harrogate Town",
-     "c": 0.4209,
+     "h": "Merthyr Town",
+     "a": "Harborough Town",
+     "side": "h",
+     "pick": "Merthyr Town",
+     "c": 0.4206,
      "p": {
-      "h": 0.2973,
-      "d": 0.2817,
-      "a": 0.4209
+      "h": 0.4206,
+      "d": 0.2679,
+      "a": 0.3115
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5338,
-     "o25": 0.5021,
+     "btts": 0.5546,
+     "o25": 0.5281,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -15867,25 +14489,25 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
+     "lg": "en.6n",
+     "lgName": "National League North",
      "country": "England",
-     "h": "Chatham Town",
-     "a": "Dartford",
+     "h": "AFC Telford United",
+     "a": "Marine",
      "side": "h",
-     "pick": "Chatham Town",
-     "c": 0.4192,
+     "pick": "AFC Telford United",
+     "c": 0.4198,
      "p": {
-      "h": 0.4192,
-      "d": 0.2683,
-      "a": 0.3126
+      "h": 0.4198,
+      "d": 0.2582,
+      "a": 0.322
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5542,
-     "o25": 0.5276,
+     "btts": 0.5696,
+     "o25": 0.5473,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -15903,18 +14525,18 @@
      "a": "Basingstoke Town",
      "side": "h",
      "pick": "Bracknell Town",
-     "c": 0.4191,
+     "c": 0.4195,
      "p": {
-      "h": 0.4191,
-      "d": 0.2458,
-      "a": 0.3351
+      "h": 0.4195,
+      "d": 0.245,
+      "a": 0.3355
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.589,
-     "o25": 0.5722,
+     "btts": 0.5902,
+     "o25": 0.5738,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -15932,18 +14554,47 @@
      "a": "Bury Town",
      "side": "h",
      "pick": "Leiston",
-     "c": 0.4174,
+     "c": 0.4176,
      "p": {
-      "h": 0.4174,
-      "d": 0.244,
-      "a": 0.3386
+      "h": 0.4176,
+      "d": 0.2437,
+      "a": 0.3387
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5922,
-     "o25": 0.5762,
+     "btts": 0.5926,
+     "o25": 0.5767,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Maldon & Tiptree",
+     "a": "Brentwood Town",
+     "side": "h",
+     "pick": "Maldon & Tiptree",
+     "c": 0.4166,
+     "p": {
+      "h": 0.4166,
+      "d": 0.2405,
+      "a": 0.3429
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5977,
+     "o25": 0.5833,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -16021,16 +14672,16 @@
      "pick": "Racing Club Warwick",
      "c": 0.4123,
      "p": {
-      "h": 0.3244,
-      "d": 0.2633,
+      "h": 0.3246,
+      "d": 0.2631,
       "a": 0.4123
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.563,
-     "o25": 0.5382,
+     "btts": 0.5633,
+     "o25": 0.5387,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -16068,35 +14719,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Merthyr Town",
-     "a": "Harborough Town",
-     "side": "h",
-     "pick": "Merthyr Town",
-     "c": 0.4112,
-     "p": {
-      "h": 0.4112,
-      "d": 0.267,
-      "a": 0.3218
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5576,
-     "o25": 0.5313,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "18:00",
      "ko": "2027-01-02T18:00:00Z",
      "lg": "fr.2",
@@ -16121,35 +14743,6 @@
      "hit": null,
      "hitN": null,
      "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Whyteleafe",
-     "a": "Ramsgate",
-     "side": "a",
-     "pick": "Ramsgate",
-     "c": 0.408,
-     "p": {
-      "h": 0.3557,
-      "d": 0.2363,
-      "a": 0.408
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.6054,
-     "o25": 0.5929,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -16208,6 +14801,35 @@
      "hit": null,
      "hitN": null,
      "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7ss",
+     "lgName": "Southern League Premier South",
+     "country": "England",
+     "h": "Havant & Wville",
+     "a": "Chichester City",
+     "side": "h",
+     "pick": "Havant & Wville",
+     "c": 0.4066,
+     "p": {
+      "h": 0.4066,
+      "d": 0.2363,
+      "a": 0.3571
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.6055,
+     "o25": 0.5929,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
      "list": false,
      "reserve": false,
      "unrated": false
@@ -16445,64 +15067,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6n",
-     "lgName": "National League North",
-     "country": "England",
-     "h": "Spalding United",
-     "a": "Hereford",
-     "side": "a",
-     "pick": "Hereford",
-     "c": 0.4,
-     "p": {
-      "h": 0.3237,
-      "d": 0.2762,
-      "a": 0.4
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5456,
-     "o25": 0.5153,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7i",
-     "lgName": "Isthmian League Premier",
-     "country": "England",
-     "h": "Maldon & Tiptree",
-     "a": "Brentwood Town",
-     "side": "h",
-     "pick": "Maldon & Tiptree",
-     "c": 0.3989,
-     "p": {
-      "h": 0.3989,
-      "d": 0.2441,
-      "a": 0.357
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5942,
-     "o25": 0.5781,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "13:00",
      "ko": "2027-01-02T13:00:00Z",
      "lg": "af.400",
@@ -16561,6 +15125,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7ss",
+     "lgName": "Southern League Premier South",
+     "country": "England",
+     "h": "Chertsey Town",
+     "a": "Hanworth Villa",
+     "side": "h",
+     "pick": "Chertsey Town",
+     "c": 0.3976,
+     "p": {
+      "h": 0.3976,
+      "d": 0.2527,
+      "a": 0.3498
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5812,
+     "o25": 0.5611,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "16:00",
      "ko": "2027-01-02T16:00:00Z",
      "lg": "af.567",
@@ -16595,80 +15188,22 @@
      "lg": "en.7ss",
      "lgName": "Southern League Premier South",
      "country": "England",
-     "h": "Chertsey Town",
-     "a": "Hanworth Villa",
-     "side": "h",
-     "pick": "Chertsey Town",
-     "c": 0.3963,
-     "p": {
-      "h": 0.3963,
-      "d": 0.2524,
-      "a": 0.3513
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5818,
-     "o25": 0.5618,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
-     "h": "Havant & Wville",
-     "a": "Chichester City",
-     "side": "h",
-     "pick": "Havant & Wville",
-     "c": 0.3962,
-     "p": {
-      "h": 0.3962,
-      "d": 0.234,
-      "a": 0.3698
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.6099,
-     "o25": 0.5985,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.7ss",
-     "lgName": "Southern League Premier South",
-     "country": "England",
      "h": "Hanwell Town",
      "a": "Berkhamsted",
      "side": "h",
      "pick": "Hanwell Town",
-     "c": 0.3961,
+     "c": 0.3966,
      "p": {
-      "h": 0.3961,
-      "d": 0.2962,
-      "a": 0.3078
+      "h": 0.3966,
+      "d": 0.2953,
+      "a": 0.3081
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5181,
-     "o25": 0.4809,
+     "btts": 0.5192,
+     "o25": 0.4823,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -16744,18 +15279,47 @@
      "a": "Gloucester City",
      "side": "a",
      "pick": "Gloucester City",
-     "c": 0.3903,
+     "c": 0.3907,
      "p": {
-      "h": 0.3621,
-      "d": 0.2476,
-      "a": 0.3903
+      "h": 0.3625,
+      "d": 0.2468,
+      "a": 0.3907
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5895,
-     "o25": 0.5718,
+     "btts": 0.5907,
+     "o25": 0.5733,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Dover",
+     "a": "Maidstone Utd",
+     "side": "h",
+     "pick": "Dover",
+     "c": 0.3901,
+     "p": {
+      "h": 0.3901,
+      "d": 0.2777,
+      "a": 0.3321
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5446,
+     "o25": 0.5137,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -16851,6 +15415,35 @@
      "unrated": false
     },
     {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.7i",
+     "lgName": "Isthmian League Premier",
+     "country": "England",
+     "h": "Whyteleafe",
+     "a": "Ramsgate",
+     "side": "a",
+     "pick": "Ramsgate",
+     "c": 0.3852,
+     "p": {
+      "h": 0.3779,
+      "d": 0.2369,
+      "a": 0.3852
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.6061,
+     "o25": 0.5934,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "12:55",
      "ko": "2027-01-02T12:55:00Z",
      "lg": "af.303",
@@ -16909,35 +15502,6 @@
      "unrated": false
     },
     {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
-     "country": "England",
-     "h": "Dover",
-     "a": "Maidstone Utd",
-     "side": "h",
-     "pick": "Dover",
-     "c": 0.3843,
-     "p": {
-      "h": 0.3843,
-      "d": 0.2736,
-      "a": 0.3421
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5512,
-     "o25": 0.5218,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "13:00",
      "ko": "2027-01-02T13:00:00Z",
      "lg": "af.400",
@@ -16959,35 +15523,6 @@
      ],
      "btts": 0.4298,
      "o25": 0.3823,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "Altrincham",
-     "a": "Yeovil Town",
-     "side": "a",
-     "pick": "Yeovil Town",
-     "c": 0.3838,
-     "p": {
-      "h": 0.3434,
-      "d": 0.2728,
-      "a": 0.3838
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5524,
-     "o25": 0.5233,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -17056,6 +15591,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6s",
+     "lgName": "National League South",
+     "country": "England",
+     "h": "Dagenham & Redbridge",
+     "a": "Chelmsford City",
+     "side": "h",
+     "pick": "Dagenham & Redbridge",
+     "c": 0.3816,
+     "p": {
+      "h": 0.3816,
+      "d": 0.319,
+      "a": 0.2994
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.4911,
+     "o25": 0.448,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "af.183",
      "lgName": "League One",
      "country": "Scotland",
@@ -17114,6 +15678,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.5",
+     "lgName": "National League",
+     "country": "England",
+     "h": "AFC Hornchurch",
+     "a": "Hartlepool",
+     "side": "a",
+     "pick": "Hartlepool",
+     "c": 0.3749,
+     "p": {
+      "h": 0.3232,
+      "d": 0.3019,
+      "a": 0.3749
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5131,
+     "o25": 0.4738,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.7sc",
      "lgName": "Southern League Premier Central",
      "country": "England",
@@ -17121,18 +15714,18 @@
      "a": "Needham Market",
      "side": "h",
      "pick": "Peterborough Sports",
-     "c": 0.3744,
+     "c": 0.3746,
      "p": {
-      "h": 0.3744,
-      "d": 0.26,
-      "a": 0.3656
+      "h": 0.3746,
+      "d": 0.2597,
+      "a": 0.3658
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5718,
-     "o25": 0.5483,
+     "btts": 0.5722,
+     "o25": 0.5489,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -17317,25 +15910,25 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.6s",
-     "lgName": "National League South",
+     "lg": "en.5",
+     "lgName": "National League",
      "country": "England",
-     "h": "Dagenham & Redbridge",
-     "a": "Chelmsford City",
-     "side": "h",
-     "pick": "Dagenham & Redbridge",
+     "h": "Altrincham",
+     "a": "Yeovil Town",
+     "side": "a",
+     "pick": "Yeovil Town",
      "c": 0.3691,
      "p": {
-      "h": 0.3691,
-      "d": 0.3152,
-      "a": 0.3157
+      "h": 0.3541,
+      "d": 0.2768,
+      "a": 0.3691
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.497,
-     "o25": 0.4542,
+     "btts": 0.5476,
+     "o25": 0.5169,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -17375,6 +15968,35 @@
     {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
+     "lg": "en.6n",
+     "lgName": "National League North",
+     "country": "England",
+     "h": "Spalding United",
+     "a": "Hereford",
+     "side": "h",
+     "pick": "Spalding United",
+     "c": 0.3674,
+     "p": {
+      "h": 0.3674,
+      "d": 0.2754,
+      "a": 0.3573
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5496,
+     "o25": 0.5195,
+     "hit": null,
+     "hitN": null,
+     "celtic": true,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "15:00",
+     "ko": "2027-01-02T15:00:00Z",
      "lg": "en.5",
      "lgName": "National League",
      "country": "England",
@@ -17382,18 +16004,18 @@
      "a": "Eastleigh",
      "side": "a",
      "pick": "Eastleigh",
-     "c": 0.3655,
+     "c": 0.3649,
      "p": {
-      "h": 0.3465,
-      "d": 0.288,
-      "a": 0.3655
+      "h": 0.3463,
+      "d": 0.2888,
+      "a": 0.3649
      },
      "score": [
       1,
       1
      ],
-     "btts": 0.5322,
-     "o25": 0.4972,
+     "btts": 0.5312,
+     "o25": 0.4959,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -17568,35 +16190,6 @@
      ],
      "btts": 0.4928,
      "o25": 0.4489,
-     "hit": null,
-     "hitN": null,
-     "celtic": true,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "15:00",
-     "ko": "2027-01-02T15:00:00Z",
-     "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
-     "h": "AFC Hornchurch",
-     "a": "Hartlepool",
-     "side": "h",
-     "pick": "AFC Hornchurch",
-     "c": 0.3513,
-     "p": {
-      "h": 0.3513,
-      "d": 0.3018,
-      "a": 0.347
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5145,
-     "o25": 0.475,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -17935,22 +16528,6 @@
      "reserve": true
     },
     {
-     "t": "19:00",
-     "ko": "2027-01-03T19:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Tulsa Golden Hurricane",
-     "a": "Florida Atlantic Owls",
-     "side": "h",
-     "pick": "Tulsa Golden Hurricane",
-     "c": 0.8069,
-     "hit": 0.7818,
-     "hitN": 600,
-     "list": false,
-     "reserve": true
-    },
-    {
      "t": "11:30",
      "ko": "2027-01-03T11:30:00Z",
      "lg": "it.1",
@@ -17992,6 +16569,22 @@
      "c": 0.7882,
      "hit": 0.7668,
      "hitN": 133,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "19:00",
+     "ko": "2027-01-03T19:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Tulsa Golden Hurricane",
+     "a": "Florida Atlantic Owls",
+     "side": "h",
+     "pick": "Tulsa Golden Hurricane",
+     "c": 0.782,
+     "hit": 0.7521,
+     "hitN": 585,
      "list": false,
      "reserve": true
     },
@@ -18038,22 +16631,6 @@
      "side": "a",
      "pick": "Northern Illinois Huskies",
      "c": 0.7658,
-     "hit": 0.7521,
-     "hitN": 585,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "00:00",
-     "ko": "2027-01-03T00:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Abilene Christian Wildcats",
-     "a": "Jacksonville Dolphins",
-     "side": "h",
-     "pick": "Abilene Christian Wildcats",
-     "c": 0.7648,
      "hit": 0.7521,
      "hitN": 585,
      "list": false,
@@ -18147,6 +16724,22 @@
      "side": "a",
      "pick": "Grand Canyon Lopes",
      "c": 0.742,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "00:00",
+     "ko": "2027-01-03T00:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Abilene Christian Wildcats",
+     "a": "Jacksonville Dolphins",
+     "side": "h",
+     "pick": "Abilene Christian Wildcats",
+     "c": 0.7373,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
