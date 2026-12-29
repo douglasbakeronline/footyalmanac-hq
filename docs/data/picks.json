@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:53:41",
- "fetched": "2026-12-29T18:58:17.093913+00:00",
+ "generated": "2026-12-29T19:21:43",
+ "fetched": "2026-12-29T19:35:39.445935+00:00",
  "bar": 0.85,
  "days": [
   {
@@ -146,8 +146,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-29T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-29T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Houston Cougars",
@@ -155,10 +155,15 @@
      "side": "h",
      "pick": "Houston Cougars",
      "c": 0.9754,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "23:00",
@@ -199,8 +204,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-29T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-29T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Oklahoma State Cowboys",
@@ -208,10 +213,15 @@
      "side": "h",
      "pick": "Oklahoma State Cowboys",
      "c": 0.9624,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "22:00",
@@ -425,9 +435,9 @@
      "list": false,
      "reserve": true,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "65-74"
     },
     {
      "t": "23:00",
@@ -572,8 +582,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-29T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-29T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Dartmouth Big Green",
@@ -581,10 +591,15 @@
      "side": "h",
      "pick": "Dartmouth Big Green",
      "c": 0.7219,
+     "p": null,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "19:45",
@@ -716,8 +731,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-29T19:00Z",
-     "lg": "cfb",
+     "ko": "2026-12-29T19:00:00Z",
+     "lg": "NCAA FBS",
      "lgName": "NCAA FBS",
      "sport": "cfb",
      "h": "South Carolina Gamecocks",
@@ -725,10 +740,15 @@
      "side": "h",
      "pick": "South Carolina Gamecocks",
      "c": 0.6691,
+     "p": null,
      "hit": 0.7422,
      "hitN": 128,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "13:15",
@@ -855,8 +875,8 @@
      "t": "19:00",
      "ko": "2026-12-29T19:00:00Z",
      "lg": "en.5",
-     "lgName": "National League",
-     "country": "England",
+     "lgName": "England National League",
+     "sport": "football",
      "h": "Forest Green",
      "a": "Solihull Moors",
      "side": "h",
@@ -867,18 +887,14 @@
       "d": 0.1988,
       "a": 0.1694
      },
-     "score": [
-      2,
-      1
-     ],
-     "btts": 0.5737,
-     "o25": 0.5871,
      "hit": 0.7052,
      "hitN": 78,
-     "celtic": false,
      "list": false,
      "reserve": true,
-     "unrated": false
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "19:45",
@@ -2221,16 +2237,16 @@
      "won": 13,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 8
+     "started": 2,
+     "upcoming": 6
     },
     "reserve": {
      "n": 21,
-     "won": 9,
+     "won": 10,
      "lost": 1,
      "void": 0,
-     "started": 1,
-     "upcoming": 10
+     "started": 3,
+     "upcoming": 7
     },
     "groupA": {
      "n": 5,
@@ -2245,8 +2261,8 @@
      "won": 2,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 3
+     "started": 1,
+     "upcoming": 2
     }
    }
   },
@@ -2908,6 +2924,22 @@
      "reserve": true
     },
     {
+     "t": "03:00",
+     "ko": "2026-12-30T03:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Sacramento Kings",
+     "a": "Philadelphia 76ers",
+     "side": "a",
+     "pick": "Philadelphia 76ers",
+     "c": 0.7698,
+     "hit": 0.7668,
+     "hitN": 133,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "23:00",
      "ko": "2026-12-30T23:00Z",
      "lg": "ncaab",
@@ -2920,22 +2952,6 @@
      "c": 0.7691,
      "hit": 0.7521,
      "hitN": 585,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "03:00",
-     "ko": "2026-12-30T03:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Sacramento Kings",
-     "a": "Philadelphia 76ers",
-     "side": "a",
-     "pick": "Philadelphia 76ers",
-     "c": 0.763,
-     "hit": 0.7668,
-     "hitN": 133,
      "list": false,
      "reserve": true
     },
@@ -8426,6 +8442,22 @@
      "reserve": true
     },
     {
+     "t": "23:00",
+     "ko": "2027-01-02T23:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Virginia Cavaliers",
+     "a": "SMU Mustangs",
+     "side": "h",
+     "pick": "Virginia Cavaliers",
+     "c": 0.8245,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "11:00",
      "ko": "2027-01-02T11:00:00Z",
      "lg": "af.410",
@@ -8497,22 +8529,6 @@
      "side": "h",
      "pick": "Stephen F. Austin Lumberjacks",
      "c": 0.8185,
-     "hit": 0.7818,
-     "hitN": 600,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "23:00",
-     "ko": "2027-01-02T23:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Virginia Cavaliers",
-     "a": "SMU Mustangs",
-     "side": "h",
-     "pick": "Virginia Cavaliers",
-     "c": 0.8148,
      "hit": 0.7818,
      "hitN": 600,
      "list": false,
@@ -9083,6 +9099,22 @@
      "unrated": false
     },
     {
+     "t": "18:00",
+     "ko": "2027-01-02T18:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "NC State Wolfpack",
+     "a": "Clemson Tigers",
+     "side": "h",
+     "pick": "NC State Wolfpack",
+     "c": 0.731,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "15:00",
      "ko": "2027-01-02T15:00:00Z",
      "lg": "en.3",
@@ -9155,22 +9187,6 @@
      "list": false,
      "reserve": true,
      "unrated": false
-    },
-    {
-     "t": "18:00",
-     "ko": "2027-01-02T18:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "NC State Wolfpack",
-     "a": "Clemson Tigers",
-     "side": "h",
-     "pick": "NC State Wolfpack",
-     "c": 0.718,
-     "hit": 0.6884,
-     "hitN": 600,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "21:00",
