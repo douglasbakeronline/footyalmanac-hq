@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-30T14:43+00:00",
+ "generated": "2026-12-31T14:53+00:00",
  "window": 28,
- "since": "2026-12-02",
+ "since": "2026-12-03",
  "objectives": {
   "card": {
    "groups": 59,
@@ -20,36 +20,36 @@
   },
   "list": {
    "football": {
-    "n": 62,
-    "won": 52,
-    "expected": 51.9,
-    "z": 0.03,
-    "quoted": 0.8375,
-    "landed": 0.8387
+    "n": 57,
+    "won": 50,
+    "expected": 47.9,
+    "z": 0.77,
+    "quoted": 0.8401,
+    "landed": 0.8772
    },
    "tennis": {
-    "n": 17,
-    "won": 13,
-    "expected": 14.2,
-    "z": -0.77,
-    "quoted": 0.834,
-    "landed": 0.7647
+    "n": 13,
+    "won": 10,
+    "expected": 10.9,
+    "z": -0.73,
+    "quoted": 0.8421,
+    "landed": 0.7692
    },
    "nba": {
-    "n": 9,
-    "won": 8,
-    "expected": 7.7,
-    "z": 0.3,
-    "quoted": 0.854,
-    "landed": 0.8889
+    "n": 7,
+    "won": 6,
+    "expected": 5.9,
+    "z": 0.09,
+    "quoted": 0.8443,
+    "landed": 0.8571
    },
    "ncaab": {
-    "n": 205,
-    "won": 200,
-    "expected": 193.3,
-    "z": 2.06,
-    "quoted": 0.9427,
-    "landed": 0.9756
+    "n": 193,
+    "won": 189,
+    "expected": 181.4,
+    "z": 2.34,
+    "quoted": 0.9399,
+    "landed": 0.9793
    },
    "nfl": {
     "n": 2,
@@ -69,26 +69,26 @@
    }
   },
   "listAll": {
-   "n": 303,
-   "won": 281,
-   "expected": 275.9,
-   "z": 1.05,
-   "quoted": 0.9106,
-   "landed": 0.9274
+   "n": 280,
+   "won": 263,
+   "expected": 255.0,
+   "z": 1.72,
+   "quoted": 0.9108,
+   "landed": 0.9393
   },
   "honesty": {
    "worstBand": {
-    "n": 5647,
-    "won": 3912,
-    "expected": 3815.7,
-    "z": 2.74,
+    "n": 5656,
+    "won": 3920,
+    "expected": 3821.8,
+    "z": 2.79,
     "quoted": 0.6757,
-    "landed": 0.6928,
+    "landed": 0.6931,
     "band": "65-70%"
    }
   },
   "coverage": {
-   "fixtures": 461,
+   "fixtures": 519,
    "unrated": 0
   }
  },
@@ -145,17 +145,17 @@
    "key": "hq-band-65",
    "owner": "calib",
    "title": "Football 65-70% band lands over its quote",
-   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 65-70%: 3912 of 5647 landed (69%) against 3815.7 expected (68% quoted), z +2.7. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Every graded football call quoted (pick, or pick-or-draw where the predicted score is a draw) 65-70%: 3920 of 5656 landed (69%) against 3821.8 expected (68% quoted), z +2.8. A gap in either direction is a bug. Check whether the calibration curve (calibration.json, a straight line in confidence) can bend enough here, or whether one group of competitions (wider API-Football leagues, cups, Celtic's Law) drives it. calibration.json only changes through tune.py's gates (Rule 5): improve the method, never hand-edit the file.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 5647,
-    "won": 3912,
-    "expected": 3815.7,
-    "z": 2.74,
+    "n": 5656,
+    "won": 3920,
+    "expected": 3821.8,
+    "z": 2.79,
     "quoted": 0.6757,
-    "landed": 0.6928
+    "landed": 0.6931
    },
    "metric": "honesty",
-   "score": 5.48
+   "score": 5.58
   },
   {
    "key": "hq-card-opp-0",
@@ -209,17 +209,17 @@
    "key": "hq-price-1.3",
    "owner": "value",
    "title": "Legs priced 1.3-1.6 land below their chance",
-   "brief": "Group legs priced 1.30 to 1.6 since 2026-10-19: 106 of 171 landed (62%) against 121.1 expected (71% quoted), z -2.6. The leg's chance is already the lower of the tested rate and the bookmaker's fair chance, so check which of the two is too high at this price and whether the bookmaker's margin is being removed correctly.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "brief": "Group legs priced 1.30 to 1.6 since 2026-10-19: 106 of 172 landed (62%) against 121.8 expected (71% quoted), z -2.7. The leg's chance is already the lower of the tested rate and the bookmaker's fair chance, so check which of the two is too high at this price and whether the bookmaker's margin is being removed correctly.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 171,
+    "n": 172,
     "won": 106,
-    "expected": 121.1,
-    "z": -2.56,
-    "quoted": 0.708,
-    "landed": 0.6199
+    "expected": 121.8,
+    "z": -2.68,
+    "quoted": 0.7083,
+    "landed": 0.6163
    },
    "metric": "groups",
-   "score": 3.84
+   "score": 4.02
   },
   {
    "key": "hq-card-legs-nba",
@@ -286,15 +286,6 @@
    "score": 3.24
   },
   {
-   "key": "hq-card-pool-replay",
-   "owner": "accas",
-   "title": "Replay every Card variant on the archived pool, not the football-data rows",
-   "brief": "tools/card_replay.py rebuilds the Card from predictions/<date>.json rows priced by football-data.co.uk, a few dozen fixtures a day; the live Card draws on groupings-archive/pool-<date>.json.gz, 900+ priced fixtures a day with first and last prices, every book, the opposition's price and each result. Make the pool the replay's source from 30 Oct 2026 so the nightly card-review issue compares the variants on the legs the Card really had.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
-   "evidence": null,
-   "metric": "card",
-   "score": 3.0
-  },
-  {
    "key": "hq-league-en.7sc",
    "owner": "experiment",
    "title": "England Southern League Premier Central lands below its quotes",
@@ -329,18 +320,18 @@
   {
    "key": "hq-groups-legs",
    "owner": "accas",
-   "title": "Odds tab legs: 272/380 against 285 expected",
-   "brief": "Distinct group legs since the honest-chance rule (2026-10-19): 272 of 380 landed (72%) against 284.9 expected (75% quoted), z -1.6. Each leg's chance is already the lower of the tested rate and the bookmaker's fair chance, so a shortfall here means one of those is still too high for the kind of leg the rules pick. Find which sport, price range or competition carries it. Prices never feed a model.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
+   "title": "Odds tab legs: 274/383 against 287 expected",
+   "brief": "Distinct group legs since the honest-chance rule (2026-10-19): 274 of 383 landed (72%) against 287.4 expected (75% quoted), z -1.6. Each leg's chance is already the lower of the tested rate and the bookmaker's fair chance, so a shortfall here means one of those is still too high for the kind of leg the rules pick. Find which sport, price range or competition carries it. Prices never feed a model.\n\nUse the live record only to locate the gap: never fit on record.json (Rule 1). Test any fix on history, paired and bootstrapped, fitted on the last completed season and confirmed on the current one (Rule 3 gates: 250+ check games, p(worse) at most 0.30, gain at least 0.0005 log loss). If it passes, ship the code change with its evidence. If it does not, ship a dated claude/ note with the numbers so nobody repeats it. Check claude/ and RELEASES.md first: if this exact idea was already rejected, test a different one.",
    "evidence": {
-    "n": 380,
-    "won": 272,
-    "expected": 284.9,
-    "z": -1.56,
-    "quoted": 0.7498,
-    "landed": 0.7158
+    "n": 383,
+    "won": 274,
+    "expected": 287.4,
+    "z": -1.6,
+    "quoted": 0.7503,
+    "landed": 0.7154
    },
    "metric": "honesty",
-   "score": 2.34
+   "score": 2.4
   },
   {
    "key": "hq-sport-mlb",

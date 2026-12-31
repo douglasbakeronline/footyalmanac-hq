@@ -1,17 +1,17 @@
 {
- "id": 1798688711606,
- "time": "2026-12-31T03:45:11.606366+00:00",
- "trigger": "work",
+ "id": 1798728838783,
+ "time": "2026-12-31T14:53:58.783658+00:00",
+ "trigger": "scheduled 13:30",
  "lines": [
   {
    "agent": "chief",
-   "yesterday": "Daily List, last 28 days: 281 of 303 landed against 276 expected (93% landed, 91% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.7); 461 football fixtures on the board, 0 unrated.",
+   "yesterday": "Daily List, last 28 days: 263 of 280 landed against 255 expected (94% landed, 91% quoted); widest football band gap 65-70%: 69% landed v 68% quoted (z +2.8); 519 football fixtures on the board, 0 unrated.",
    "today": "Top of the backlog for legs: Card tennis legs: 9/18 against 14 expected. Dev work: PR #904 Write the office review and next week's priorities (shipped, evidence only).",
    "blockers": "None."
   },
   {
    "agent": "scout",
-   "yesterday": "Swept 519 football fixtures across 73 competitions for 2026-12-31, plus 428 other-sport and 0 tennis matches.",
+   "yesterday": "Swept 519 football fixtures across 73 competitions for 2026-12-31, plus 428 other-sport and 10 tennis matches.",
    "today": "Next sweep at 13:00 for late-added fixtures and kick-off changes. Dev work: PR #916 Add a free data source for an uncovered league (shipped, evidence only).",
    "blockers": "None."
   },
@@ -41,7 +41,7 @@
   },
   {
    "agent": "sports",
-   "yesterday": "Other sports: NFL 120/192, MLB 27/40, NBA 319/492, RUGBY 118/169, CFB 376/537, NCAAB 1872/2446, WNBA 9/11. Tennis 64% over 1622 matches (expected 64%).",
+   "yesterday": "Other sports: NFL 120/192, MLB 27/40, NBA 323/497, RUGBY 118/169, CFB 377/538, NCAAB 1880/2457, WNBA 9/11. Tennis 64% over 1622 matches (expected 64%).",
    "today": "Build up NBA and rugby graded history before they go on the board. Dev work: PR #928 Daily List tennis: 20/26 against 22 expected (shipped, evidence only).",
    "blockers": "None."
   },
@@ -59,7 +59,7 @@
   },
   {
    "agent": "curator",
-   "yesterday": "Daily List for 2026-12-31: 1 picks. Top: Real Madrid v Getafe 87%.",
+   "yesterday": "Daily List for 2026-12-31: 1 picks. Top: Real Madrid v Getafe 88%.",
    "today": "Re-rank at 13:00 if any team news shifts confidence. Dev work: PR #933 Reserve (tennis) landing below its quotes (shipped, evidence only).",
    "blockers": "None."
   },
@@ -77,7 +77,7 @@
   },
   {
    "agent": "h2",
-   "yesterday": "98% of today's picks carry a live bookmaker price (target 60%).",
+   "yesterday": "96% of today's picks carry a live bookmaker price (target 60%).",
    "today": "Price every candidate leg before the 07:45 briefing and flag anything still on an estimate.",
    "blockers": "None."
   },
@@ -101,7 +101,7 @@
   },
   {
    "agent": "h6",
-   "yesterday": "CFB: 376/537 correct (70%, target 55%).",
+   "yesterday": "CFB: 377/538 correct (70%, target 55%).",
    "today": "Grow graded history before the sport goes on the board.",
    "blockers": "None."
   },
@@ -117,7 +117,7 @@
   {
    "owner": "curator",
    "name": "Daily List hit rate",
-   "actual": 0.9274,
+   "actual": 0.9393,
    "target": 0.8,
    "fmt": "pct",
    "higher": true,
@@ -126,7 +126,7 @@
   {
    "owner": "chief",
    "name": "List landed minus quoted",
-   "actual": 0.016800000000000037,
+   "actual": 0.02849999999999997,
    "target": -0.02,
    "fmt": "pt",
    "higher": true,
@@ -225,7 +225,7 @@
   {
    "owner": "h2",
    "name": "Legs with a live price",
-   "actual": 0.975,
+   "actual": 0.9591836734693877,
    "target": 0.6,
    "fmt": "pct",
    "higher": true,
@@ -261,7 +261,7 @@
   {
    "owner": "h6",
    "name": "CFB hit rate",
-   "actual": 0.7001862197392924,
+   "actual": 0.7007434944237918,
    "target": 0.55,
    "fmt": "pct",
    "higher": true,
@@ -298,7 +298,7 @@
    "key": "hq-band-65",
    "owner": "calib",
    "title": "Football 65-70% band lands over its quote",
-   "score": 5.48,
+   "score": 5.58,
    "metric": "honesty"
   },
   {
@@ -326,7 +326,7 @@
    "key": "hq-price-1.3",
    "owner": "value",
    "title": "Legs priced 1.3-1.6 land below their chance",
-   "score": 3.84,
+   "score": 4.02,
    "metric": "groups"
   }
  ],
@@ -348,36 +348,36 @@
   },
   "list": {
    "football": {
-    "n": 62,
-    "won": 52,
-    "expected": 51.9,
-    "z": 0.03,
-    "quoted": 0.8375,
-    "landed": 0.8387
+    "n": 57,
+    "won": 50,
+    "expected": 47.9,
+    "z": 0.77,
+    "quoted": 0.8401,
+    "landed": 0.8772
    },
    "tennis": {
-    "n": 17,
-    "won": 13,
-    "expected": 14.2,
-    "z": -0.77,
-    "quoted": 0.834,
-    "landed": 0.7647
+    "n": 13,
+    "won": 10,
+    "expected": 10.9,
+    "z": -0.73,
+    "quoted": 0.8421,
+    "landed": 0.7692
    },
    "nba": {
-    "n": 9,
-    "won": 8,
-    "expected": 7.7,
-    "z": 0.3,
-    "quoted": 0.854,
-    "landed": 0.8889
+    "n": 7,
+    "won": 6,
+    "expected": 5.9,
+    "z": 0.09,
+    "quoted": 0.8443,
+    "landed": 0.8571
    },
    "ncaab": {
-    "n": 205,
-    "won": 200,
-    "expected": 193.3,
-    "z": 2.06,
-    "quoted": 0.9427,
-    "landed": 0.9756
+    "n": 193,
+    "won": 189,
+    "expected": 181.4,
+    "z": 2.34,
+    "quoted": 0.9399,
+    "landed": 0.9793
    },
    "nfl": {
     "n": 2,
@@ -397,39 +397,46 @@
    }
   },
   "listAll": {
-   "n": 303,
-   "won": 281,
-   "expected": 275.9,
-   "z": 1.05,
-   "quoted": 0.9106,
-   "landed": 0.9274
+   "n": 280,
+   "won": 263,
+   "expected": 255.0,
+   "z": 1.72,
+   "quoted": 0.9108,
+   "landed": 0.9393
   },
   "honesty": {
    "worstBand": {
-    "n": 5647,
-    "won": 3912,
-    "expected": 3815.7,
-    "z": 2.74,
+    "n": 5656,
+    "won": 3920,
+    "expected": 3821.8,
+    "z": 2.79,
     "quoted": 0.6757,
-    "landed": 0.6928,
+    "landed": 0.6931,
     "band": "65-70%"
    }
   },
   "coverage": {
-   "fixtures": 461,
+   "fixtures": 519,
    "unrated": 0
   }
  },
  "outcomes": {
   "days": 7,
-  "merged": 37,
+  "merged": 34,
   "count": {
    "model": 0,
    "data": 0,
    "tests": 4,
-   "evidence": 33
+   "evidence": 30
   },
   "items": [
+   {
+    "n": 948,
+    "title": "Card legs priced 1.0-1.3 land below their chance",
+    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/948",
+    "owner": "value",
+    "outcome": "evidence"
+   },
    {
     "n": 946,
     "title": "Replay every Card variant on the archived pool, not the football-data rows",
@@ -506,17 +513,23 @@
     "url": "https://github.com/douglasbakeronline/footyalmanac/pull/928",
     "owner": "sports",
     "outcome": "evidence"
-   },
-   {
-    "n": 927,
-    "title": "Legs priced 1.3-1.6 land below their chance",
-    "url": "https://github.com/douglasbakeronline/footyalmanac/pull/927",
-    "owner": "value",
-    "outcome": "evidence"
    }
   ]
  },
  "dev": [
+  {
+   "n": 948,
+   "title": "[value] Card legs priced 1.0-1.3 land below their chance",
+   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/948",
+   "owner": "value",
+   "platform": "office",
+   "status": "shipped",
+   "opened": "2026-12-31T14:49:39Z",
+   "merged": "2026-12-31T14:52:13Z",
+   "closed": "2026-12-31T14:52:13Z",
+   "objective": "hq-card-price-1.0",
+   "outcome": "evidence"
+  },
   {
    "n": 946,
    "title": "[accas] Replay every Card variant on the archived pool, not the football-data rows",
@@ -659,28 +672,15 @@
    "closed": "2026-12-29T15:37:39Z",
    "objective": "hq-list-tennis",
    "outcome": "evidence"
-  },
-  {
-   "n": 927,
-   "title": "[value] Legs priced 1.3-1.6 land below their chance",
-   "url": "https://github.com/douglasbakeronline/footyalmanac/pull/927",
-   "owner": "value",
-   "platform": "office",
-   "status": "shipped",
-   "opened": "2026-12-29T15:28:42Z",
-   "merged": "2026-12-29T15:31:17Z",
-   "closed": "2026-12-29T15:31:17Z",
-   "objective": "hq-price-1.3",
-   "outcome": "evidence"
   }
  ],
  "shipped": [
+  "PR #948 Card legs priced 1.0-1.3 land below their chance (shipped, evidence only) by value",
   "PR #946 Replay every Card variant on the archived pool, not the football-data rows (shipped, tests only) by accas",
   "PR #945 Tennis legs: 31/49 against 37 expected (shipped, evidence only) by legs",
   "PR #943 England Southern League Premier Central lands below its quotes (shipped, evidence only) by Mia",
   "PR #942 Card rugby legs: 12/18 against 14 expected (shipped, evidence only) by legs",
-  "PR #941 Card 2x groups: 16/64 against 25.4 expected (shipped, evidence only) by accas",
-  "PR #933 Reserve (tennis) landing below its quotes (shipped, evidence only) by Nina"
+  "PR #941 Card 2x groups: 16/64 against 25.4 expected (shipped, evidence only) by accas"
  ],
  "lessons": [
   "Calibration: 40%-50% band won 48% vs 45% expected",
@@ -913,7 +913,7 @@
   "top": [
    {
     "m": "Real Madrid v Getafe",
-    "c": 0.8684,
+    "c": 0.8768,
     "lg": "es.1"
    }
   ]
