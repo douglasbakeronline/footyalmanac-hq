@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T18:44:32",
- "fetched": "2026-12-31T18:54:43.148655+00:00",
+ "generated": "2026-12-31T19:15:22",
+ "fetched": "2026-12-31T19:28:49.575485+00:00",
  "bar": 0.85,
  "days": [
   {
    "date": "2026-12-31",
-   "count": 29,
+   "count": 28,
    "games": [
     {
      "t": "22:00",
@@ -83,8 +83,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-31T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-31T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Old Dominion Monarchs",
@@ -92,10 +92,15 @@
      "side": "h",
      "pick": "Old Dominion Monarchs",
      "c": 0.8861,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "00:00",
@@ -141,8 +146,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-31T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-31T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "William & Mary Tribe",
@@ -150,6 +155,27 @@
      "side": "h",
      "pick": "William & Mary Tribe",
      "c": 0.8196,
+     "p": null,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": true,
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
+    },
+    {
+     "t": "23:00",
+     "ko": "2026-12-31T23:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Long Beach State Beach",
+     "a": "UC Irvine Anteaters",
+     "side": "a",
+     "pick": "UC Irvine Anteaters",
+     "c": 0.8155,
      "hit": 0.7818,
      "hitN": 600,
      "list": true,
@@ -233,22 +259,6 @@
      "status": "won",
      "score": null,
      "res": "115-97"
-    },
-    {
-     "t": "23:00",
-     "ko": "2026-12-31T23:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Long Beach State Beach",
-     "a": "UC Irvine Anteaters",
-     "side": "a",
-     "pick": "UC Irvine Anteaters",
-     "c": 0.8047,
-     "hit": 0.7818,
-     "hitN": 600,
-     "list": false,
-     "reserve": true
     },
     {
      "t": "01:00",
@@ -414,8 +424,8 @@
     },
     {
      "t": "19:00",
-     "ko": "2026-12-31T19:00Z",
-     "lg": "ncaab",
+     "ko": "2026-12-31T19:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Queens University Royals",
@@ -423,10 +433,15 @@
      "side": "h",
      "pick": "Queens University Royals",
      "c": 0.7364,
+     "p": null,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "18:00",
@@ -448,35 +463,6 @@
      "status": "started",
      "score": null,
      "res": null
-    },
-    {
-     "t": "17:00",
-     "ko": "2026-12-31T17:00:00Z",
-     "lg": "sa.1",
-     "lgName": "Pro League",
-     "country": "Saudi Arabia",
-     "h": "Al Ittihad",
-     "a": "Al Taawoun",
-     "side": "h",
-     "pick": "Al Ittihad",
-     "c": 0.6238,
-     "p": {
-      "h": 0.6238,
-      "d": 0.211,
-      "a": 0.1652
-     },
-     "score": [
-      1,
-      0
-     ],
-     "btts": 0.5153,
-     "o25": 0.5151,
-     "hit": 0.7052,
-     "hitN": 78,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
     },
     {
      "t": "20:00",
@@ -626,35 +612,35 @@
    ],
    "pinned": {
     "list": {
-     "n": 10,
+     "n": 11,
      "won": 7,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 3
+     "started": 2,
+     "upcoming": 2
     },
     "reserve": {
-     "n": 13,
+     "n": 12,
      "won": 4,
      "lost": 0,
      "void": 0,
-     "started": 3,
-     "upcoming": 6
+     "started": 4,
+     "upcoming": 4
     },
     "groupA": {
      "n": 4,
      "won": 2,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 2
+     "started": 1,
+     "upcoming": 1
     },
     "groupB": {
      "n": 5,
-     "won": 4,
+     "won": 3,
      "lost": 0,
      "void": 0,
-     "started": 0,
+     "started": 1,
      "upcoming": 1
     }
    }
@@ -769,7 +755,7 @@
      "a": "UC Santa Barbara Gauchos",
      "side": "a",
      "pick": "UC Santa Barbara Gauchos",
-     "c": 0.7825,
+     "c": 0.7913,
      "hit": 0.7521,
      "hitN": 585,
      "list": false,
@@ -1468,8 +1454,8 @@
       1,
       1
      ],
-     "btts": 0.5764,
-     "o25": 0.5551,
+     "btts": 0.5759,
+     "o25": 0.5545,
      "hit": 0.4634,
      "hitN": 259,
      "celtic": false,
@@ -1729,8 +1715,8 @@
       1,
       1
      ],
-     "btts": 0.5581,
-     "o25": 0.5375,
+     "btts": 0.5576,
+     "o25": 0.5369,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -2280,8 +2266,8 @@
       1,
       1
      ],
-     "btts": 0.4915,
-     "o25": 0.449,
+     "btts": 0.4911,
+     "o25": 0.4486,
      "hit": null,
      "hitN": null,
      "celtic": true,
@@ -2739,8 +2725,8 @@
       3,
       0
      ],
-     "btts": 0.5389,
-     "o25": 0.6188,
+     "btts": 0.5386,
+     "o25": 0.6182,
      "hit": 0.718,
      "hitN": 39,
      "celtic": false,
@@ -5597,8 +5583,8 @@
       1,
       1
      ],
-     "btts": 0.5541,
-     "o25": 0.5256,
+     "btts": 0.5537,
+     "o25": 0.525,
      "hit": 0.4634,
      "hitN": 259,
      "celtic": true,
@@ -5713,8 +5699,8 @@
       1,
       1
      ],
-     "btts": 0.5407,
-     "o25": 0.5319,
+     "btts": 0.5402,
+     "o25": 0.5313,
      "hit": 0.4634,
      "hitN": 259,
      "celtic": true,
