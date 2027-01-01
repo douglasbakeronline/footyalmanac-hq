@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T19:14:00",
- "fetched": "2027-01-01T20:41:08.777828+00:00",
+ "generated": "2027-01-01T21:14:40",
+ "fetched": "2027-01-01T21:52:41.499608+00:00",
  "bar": 0.85,
  "days": [
   {
@@ -9,8 +9,8 @@
    "games": [
     {
      "t": "21:00",
-     "ko": "2027-01-01T21:00Z",
-     "lg": "ncaab",
+     "ko": "2027-01-01T21:00:00Z",
+     "lg": "NCAA",
      "lgName": "NCAA",
      "sport": "ncaab",
      "h": "Murray State Racers",
@@ -18,10 +18,15 @@
      "side": "h",
      "pick": "Murray State Racers",
      "c": 0.9134,
+     "p": null,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
-     "reserve": false
+     "reserve": false,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "01:00",
@@ -61,9 +66,9 @@
      "list": true,
      "reserve": false,
      "pinned": true,
-     "status": "started",
+     "status": "won",
      "score": null,
-     "res": null
+     "res": "82-54"
     },
     {
      "t": "22:00",
@@ -75,7 +80,7 @@
      "a": "San Antonio Spurs",
      "side": "a",
      "pick": "San Antonio Spurs",
-     "c": 0.826,
+     "c": 0.8277,
      "hit": 0.854,
      "hitN": 89,
      "list": true,
@@ -209,8 +214,8 @@
     },
     {
      "t": "21:00",
-     "ko": "2027-01-01T21:00Z",
-     "lg": "cfb",
+     "ko": "2027-01-01T21:00:00Z",
+     "lg": "NCAA FBS",
      "lgName": "NCAA FBS",
      "sport": "cfb",
      "h": "Georgia Bulldogs",
@@ -218,10 +223,15 @@
      "side": "h",
      "pick": "Georgia Bulldogs",
      "c": 0.7367,
+     "p": null,
      "hit": 0.7288,
      "hitN": 118,
      "list": false,
-     "reserve": true
+     "reserve": true,
+     "pinned": true,
+     "status": "started",
+     "score": null,
+     "res": null
     },
     {
      "t": "15:00",
@@ -973,27 +983,27 @@
    "pinned": {
     "list": {
      "n": 5,
-     "won": 2,
+     "won": 3,
      "lost": 0,
      "void": 0,
      "started": 1,
-     "upcoming": 2
+     "upcoming": 1
     },
     "reserve": {
      "n": 7,
      "won": 5,
      "lost": 0,
      "void": 0,
-     "started": 0,
-     "upcoming": 2
+     "started": 2,
+     "upcoming": 0
     },
     "groupA": {
      "n": 3,
-     "won": 1,
+     "won": 2,
      "lost": 0,
      "void": 0,
      "started": 1,
-     "upcoming": 1
+     "upcoming": 0
     },
     "groupB": {
      "n": 2,
@@ -1007,7 +1017,7 @@
   },
   {
    "date": "2027-01-02",
-   "count": 209,
+   "count": 212,
    "games": [
     {
      "t": "19:15",
@@ -1022,8 +1032,8 @@
      "c": 0.9173,
      "hit": 0.9254,
      "hitN": 1395,
-     "list": false,
-     "reserve": true
+     "list": true,
+     "reserve": false
     },
     {
      "t": "15:35",
@@ -1160,7 +1170,7 @@
      "a": "South Carolina Gamecocks",
      "side": "h",
      "pick": "LSU Tigers",
-     "c": 0.8712,
+     "c": 0.864,
      "hit": 0.9254,
      "hitN": 1395,
      "list": true,
@@ -1231,34 +1241,18 @@
      "reserve": false
     },
     {
-     "t": "02:30",
-     "ko": "2027-01-02T02:30Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Utah Jazz",
-     "a": "Boston Celtics",
-     "side": "a",
-     "pick": "Boston Celtics",
-     "c": 0.8479,
-     "hit": 0.854,
-     "hitN": 89,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "01:00",
-     "ko": "2027-01-02T01:00Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Milwaukee Bucks",
-     "a": "Philadelphia 76ers",
-     "side": "a",
-     "pick": "Philadelphia 76ers",
-     "c": 0.8186,
-     "hit": 0.854,
-     "hitN": 89,
+     "t": "23:00",
+     "ko": "2027-01-02T23:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Virginia Cavaliers",
+     "a": "SMU Mustangs",
+     "side": "h",
+     "pick": "Virginia Cavaliers",
+     "c": 0.8245,
+     "hit": 0.7818,
+     "hitN": 600,
      "list": true,
      "reserve": false
     },
@@ -1350,6 +1344,54 @@
      "unrated": false
     },
     {
+     "t": "19:00",
+     "ko": "2027-01-02T19:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Michigan Wolverines",
+     "a": "Washington Huskies",
+     "side": "h",
+     "pick": "Michigan Wolverines",
+     "c": 0.8058,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": true,
+     "reserve": false
+    },
+    {
+     "t": "01:00",
+     "ko": "2027-01-02T01:00Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Milwaukee Bucks",
+     "a": "Philadelphia 76ers",
+     "side": "a",
+     "pick": "Philadelphia 76ers",
+     "c": 0.7968,
+     "hit": 0.7668,
+     "hitN": 133,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "23:00",
+     "ko": "2027-01-02T23:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Louisville Cardinals",
+     "a": "Stanford Cardinal",
+     "side": "h",
+     "pick": "Louisville Cardinals",
+     "c": 0.7954,
+     "hit": 0.7521,
+     "hitN": 585,
+     "list": false,
+     "reserve": true
+    },
+    {
      "t": "00:00",
      "ko": "2027-01-02T00:00Z",
      "lg": "ncaab",
@@ -1362,22 +1404,6 @@
      "c": 0.7868,
      "hit": 0.7521,
      "hitN": 585,
-     "list": false,
-     "reserve": true
-    },
-    {
-     "t": "01:30",
-     "ko": "2027-01-02T01:30Z",
-     "lg": "nba",
-     "lgName": "NBA",
-     "sport": "nba",
-     "h": "Houston Rockets",
-     "a": "Dallas Mavericks",
-     "side": "h",
-     "pick": "Houston Rockets",
-     "c": 0.7865,
-     "hit": 0.7668,
-     "hitN": 133,
      "list": false,
      "reserve": true
     },
@@ -1398,18 +1424,18 @@
      "reserve": true
     },
     {
-     "t": "17:00",
-     "ko": "2027-01-02T17:00Z",
-     "lg": "ncaab",
-     "lgName": "NCAA",
-     "sport": "ncaab",
-     "h": "Purdue Boilermakers",
-     "a": "Rutgers Scarlet Knights",
+     "t": "01:30",
+     "ko": "2027-01-02T01:30Z",
+     "lg": "nba",
+     "lgName": "NBA",
+     "sport": "nba",
+     "h": "Houston Rockets",
+     "a": "Dallas Mavericks",
      "side": "h",
-     "pick": "Purdue Boilermakers",
-     "c": 0.7762,
-     "hit": 0.7521,
-     "hitN": 585,
+     "pick": "Houston Rockets",
+     "c": 0.7817,
+     "hit": 0.7668,
+     "hitN": 133,
      "list": false,
      "reserve": true
     },
@@ -1457,6 +1483,22 @@
      "list": false,
      "reserve": false,
      "unrated": false
+    },
+    {
+     "t": "18:00",
+     "ko": "2027-01-02T18:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "NC State Wolfpack",
+     "a": "Clemson Tigers",
+     "side": "h",
+     "pick": "NC State Wolfpack",
+     "c": 0.7473,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
     },
     {
      "t": "00:30",
@@ -1514,6 +1556,22 @@
      "side": "h",
      "pick": "Kansas Jayhawks",
      "c": 0.7385,
+     "hit": 0.6884,
+     "hitN": 600,
+     "list": false,
+     "reserve": true
+    },
+    {
+     "t": "17:00",
+     "ko": "2027-01-02T17:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Purdue Boilermakers",
+     "a": "Rutgers Scarlet Knights",
+     "side": "h",
+     "pick": "Purdue Boilermakers",
+     "c": 0.7377,
      "hit": 0.6884,
      "hitN": 600,
      "list": false,
@@ -6775,7 +6833,7 @@
   },
   {
    "date": "2027-01-03",
-   "count": 105,
+   "count": 108,
    "games": [
     {
      "t": "19:00",
@@ -6787,7 +6845,7 @@
      "a": "South Carolina Upstate Spartans",
      "side": "h",
      "pick": "High Point Panthers",
-     "c": 0.9643,
+     "c": 0.9579,
      "hit": 0.9254,
      "hitN": 1395,
      "list": false,
@@ -6840,6 +6898,22 @@
      "hitN": 12,
      "list": false,
      "reserve": true
+    },
+    {
+     "t": "01:00",
+     "ko": "2027-01-03T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Houston Cougars",
+     "a": "TCU Horned Frogs",
+     "side": "h",
+     "pick": "Houston Cougars",
+     "c": 0.8821,
+     "hit": 0.9254,
+     "hitN": 1395,
+     "list": true,
+     "reserve": false
     },
     {
      "t": "15:00",
@@ -6935,6 +7009,22 @@
      "reserve": false
     },
     {
+     "t": "03:00",
+     "ko": "2027-01-03T03:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Saint Mary's Gaels",
+     "a": "San Diego Toreros",
+     "side": "h",
+     "pick": "Saint Mary's Gaels",
+     "c": 0.8349,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": true,
+     "reserve": false
+    },
+    {
      "t": "11:00",
      "ko": "2027-01-03T11:00:00Z",
      "lg": "af.410",
@@ -6966,6 +7056,22 @@
     {
      "t": "01:00",
      "ko": "2027-01-03T01:00Z",
+     "lg": "ncaab",
+     "lgName": "NCAA",
+     "sport": "ncaab",
+     "h": "Oklahoma State Cowboys",
+     "a": "Colorado Buffaloes",
+     "side": "h",
+     "pick": "Oklahoma State Cowboys",
+     "c": 0.8091,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": true,
+     "reserve": false
+    },
+    {
+     "t": "01:00",
+     "ko": "2027-01-03T01:00Z",
      "lg": "nba",
      "lgName": "NBA",
      "sport": "nba",
@@ -6985,15 +7091,15 @@
      "lg": "ncaab",
      "lgName": "NCAA",
      "sport": "ncaab",
-     "h": "Houston Cougars",
-     "a": "TCU Horned Frogs",
-     "side": "h",
-     "pick": "Houston Cougars",
-     "c": 0.7743,
-     "hit": 0.7521,
-     "hitN": 585,
-     "list": false,
-     "reserve": true
+     "h": "Wisconsin Badgers",
+     "a": "Illinois Fighting Illini",
+     "side": "a",
+     "pick": "Illinois Fighting Illini",
+     "c": 0.8017,
+     "hit": 0.7818,
+     "hitN": 600,
+     "list": true,
+     "reserve": false
     },
     {
      "t": "11:30",
@@ -7398,11 +7504,11 @@
      "a": "Shabab Al Ahli Dubai",
      "side": "a",
      "pick": "Shabab Al Ahli Dubai",
-     "c": 0.6512,
+     "c": 0.651,
      "p": {
       "h": 0.154,
-      "d": 0.1948,
-      "a": 0.6512
+      "d": 0.195,
+      "a": 0.651
      },
      "score": [
       1,
@@ -8404,6 +8510,35 @@
      "unrated": false
     },
     {
+     "t": "13:30",
+     "ko": "2027-01-03T13:30:00Z",
+     "lg": "af.138",
+     "lgName": "Serie C - Girone A",
+     "country": "Italy",
+     "h": "Albinoleffe",
+     "a": "Giana Erminio",
+     "side": "h",
+     "pick": "Albinoleffe",
+     "c": 0.4763,
+     "p": {
+      "h": 0.4763,
+      "d": 0.282,
+      "a": 0.2417
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.534,
+     "o25": 0.5141,
+     "hit": 0.4867,
+     "hitN": 9010,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "19:45",
      "ko": "2027-01-03T19:45:00Z",
      "lg": "it.1",
@@ -8427,35 +8562,6 @@
      "o25": 0.4408,
      "hit": 0.475,
      "hitN": 5290,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:30",
-     "ko": "2027-01-03T13:30:00Z",
-     "lg": "af.138",
-     "lgName": "Serie C - Girone A",
-     "country": "Italy",
-     "h": "Albinoleffe",
-     "a": "Giana Erminio",
-     "side": "h",
-     "pick": "Albinoleffe",
-     "c": 0.4757,
-     "p": {
-      "h": 0.4757,
-      "d": 0.2839,
-      "a": 0.2404
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.534,
-     "o25": 0.5141,
-     "hit": 0.4867,
-     "hitN": 9010,
      "celtic": false,
      "list": false,
      "reserve": false,
@@ -9100,35 +9206,6 @@
      "unrated": false
     },
     {
-     "t": "11:30",
-     "ko": "2027-01-03T11:30:00Z",
-     "lg": "af.138",
-     "lgName": "Serie C - Girone A",
-     "country": "Italy",
-     "h": "Lumezzane",
-     "a": "Ospitaletto",
-     "side": "a",
-     "pick": "Ospitaletto",
-     "c": 0.4106,
-     "p": {
-      "h": 0.2972,
-      "d": 0.2922,
-      "a": 0.4106
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.4928,
-     "o25": 0.449,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
      "t": "12:55",
      "ko": "2027-01-03T12:55:00Z",
      "lg": "af.406",
@@ -9150,6 +9227,35 @@
      ],
      "btts": 0.5599,
      "o25": 0.5341,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
+     "t": "11:30",
+     "ko": "2027-01-03T11:30:00Z",
+     "lg": "af.138",
+     "lgName": "Serie C - Girone A",
+     "country": "Italy",
+     "h": "Lumezzane",
+     "a": "Ospitaletto",
+     "side": "a",
+     "pick": "Ospitaletto",
+     "c": 0.4058,
+     "p": {
+      "h": 0.3025,
+      "d": 0.2916,
+      "a": 0.4058
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.4928,
+     "o25": 0.449,
      "hit": null,
      "hitN": null,
      "celtic": false,
@@ -9225,11 +9331,11 @@
      "a": "Al-Ittihad Kalba",
      "side": "a",
      "pick": "Al-Ittihad Kalba",
-     "c": 0.4015,
+     "c": 0.4003,
      "p": {
-      "h": 0.3248,
+      "h": 0.326,
       "d": 0.2737,
-      "a": 0.4015
+      "a": 0.4003
      },
      "score": [
       1,
@@ -9564,6 +9670,35 @@
      "unrated": false
     },
     {
+     "t": "13:30",
+     "ko": "2027-01-03T13:30:00Z",
+     "lg": "af.138",
+     "lgName": "Serie C - Girone A",
+     "country": "Italy",
+     "h": "Arzignano Valchiampo",
+     "a": "Lecco",
+     "side": "a",
+     "pick": "Lecco",
+     "c": 0.3568,
+     "p": {
+      "h": 0.3517,
+      "d": 0.2914,
+      "a": 0.3568
+     },
+     "score": [
+      1,
+      1
+     ],
+     "btts": 0.5206,
+     "o25": 0.4833,
+     "hit": null,
+     "hitN": null,
+     "celtic": false,
+     "list": false,
+     "reserve": false,
+     "unrated": false
+    },
+    {
      "t": "13:00",
      "ko": "2027-01-03T13:00:00Z",
      "lg": "af.400",
@@ -9627,44 +9762,15 @@
      "lg": "af.138",
      "lgName": "Serie C - Girone A",
      "country": "Italy",
-     "h": "Arzignano Valchiampo",
-     "a": "Lecco",
-     "side": "h",
-     "pick": "Arzignano Valchiampo",
-     "c": 0.3535,
-     "p": {
-      "h": 0.3535,
-      "d": 0.2932,
-      "a": 0.3533
-     },
-     "score": [
-      1,
-      1
-     ],
-     "btts": 0.5206,
-     "o25": 0.4833,
-     "hit": null,
-     "hitN": null,
-     "celtic": false,
-     "list": false,
-     "reserve": false,
-     "unrated": false
-    },
-    {
-     "t": "13:30",
-     "ko": "2027-01-03T13:30:00Z",
-     "lg": "af.138",
-     "lgName": "Serie C - Girone A",
-     "country": "Italy",
      "h": "Dolomiti Bellunesi",
      "a": "Folgore Caratese",
-     "side": "a",
-     "pick": "Folgore Caratese",
-     "c": 0.3465,
+     "side": "h",
+     "pick": "Dolomiti Bellunesi",
+     "c": 0.3464,
      "p": {
-      "h": 0.3452,
-      "d": 0.3083,
-      "a": 0.3465
+      "h": 0.3464,
+      "d": 0.3072,
+      "a": 0.3464
      },
      "score": [
       1,
@@ -10561,11 +10667,11 @@
      "a": "AS Roma",
      "side": "a",
      "pick": "AS Roma",
-     "c": 0.624,
+     "c": 0.6242,
      "p": {
-      "h": 0.1663,
-      "d": 0.2097,
-      "a": 0.624
+      "h": 0.1658,
+      "d": 0.21,
+      "a": 0.6242
      },
      "score": [
       0,
@@ -10590,11 +10696,11 @@
      "a": "Brentford",
      "side": "h",
      "pick": "Arsenal",
-     "c": 0.6129,
+     "c": 0.6131,
      "p": {
-      "h": 0.6129,
-      "d": 0.215,
-      "a": 0.1721
+      "h": 0.6131,
+      "d": 0.2152,
+      "a": 0.1717
      },
      "score": [
       1,
@@ -10619,11 +10725,11 @@
      "a": "Hull City",
      "side": "h",
      "pick": "Nottingham Forest",
-     "c": 0.595,
+     "c": 0.5954,
      "p": {
-      "h": 0.595,
-      "d": 0.2353,
-      "a": 0.1697
+      "h": 0.5954,
+      "d": 0.2352,
+      "a": 0.1694
      },
      "score": [
       1,
@@ -10735,11 +10841,11 @@
      "a": "AFC Bournemouth",
      "side": "h",
      "pick": "Brighton & Hove Albion",
-     "c": 0.5537,
+     "c": 0.5539,
      "p": {
-      "h": 0.5537,
-      "d": 0.2351,
-      "a": 0.2112
+      "h": 0.5539,
+      "d": 0.2352,
+      "a": 0.2109
      },
      "score": [
       1,
@@ -10793,11 +10899,11 @@
      "a": "ACF Fiorentina",
      "side": "h",
      "pick": "AC Milan",
-     "c": 0.5331,
+     "c": 0.5348,
      "p": {
-      "h": 0.5331,
-      "d": 0.2459,
-      "a": 0.221
+      "h": 0.5348,
+      "d": 0.2455,
+      "a": 0.2197
      },
      "score": [
       1,
@@ -11257,11 +11363,11 @@
      "a": "Aston Villa",
      "side": "a",
      "pick": "Aston Villa",
-     "c": 0.3911,
+     "c": 0.3912,
      "p": {
-      "h": 0.3387,
-      "d": 0.2702,
-      "a": 0.3911
+      "h": 0.3384,
+      "d": 0.2703,
+      "a": 0.3912
      },
      "score": [
       1,
