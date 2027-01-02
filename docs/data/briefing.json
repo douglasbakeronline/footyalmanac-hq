@@ -1,12 +1,12 @@
 {
- "time": "2027-01-02T08:37:45.040603+00:00",
+ "time": "2027-01-02T12:46:09.074046+00:00",
  "date": "2027-01-02",
- "stage": "briefing",
+ "stage": "refresh",
  "pricing": {
-  "priced": 150,
-  "total": 163,
+  "priced": 154,
+  "total": 161,
   "site": true,
-  "generated": "2027-01-02T07:07:38Z"
+  "generated": "2027-01-02T12:15:26Z"
  },
  "review": {
   "dropped": [
@@ -17,11 +17,35 @@
   "haircut": 0.0719
  },
  "counts": {
-  "today": 341,
-  "list": 22,
-  "tomorrow": 179
+  "today": 328,
+  "list": 30,
+  "tomorrow": 206
  },
  "impactful": [
+  {
+   "sport": "rugby",
+   "event": "Bordeaux Begles v Perpignan",
+   "comp": "Top 14",
+   "when": "2027-01-02T15:35Z",
+   "date": "2027-01-02",
+   "selection": "Bordeaux Begles",
+   "opp": "Perpignan",
+   "p": 0.9092,
+   "modelPick": "Bordeaux Begles",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.8768,
+   "hitN": 138,
+   "id": "604453",
+   "elo": [
+    1643,
+    1393
+   ],
+   "homeSide": true,
+   "form": "WLWLW",
+   "status": "pending",
+   "why": "91% Bordeaux Begles, rating 1643 v 1393, form WLWLW, at home, calls at this level won 88% (138)"
+  },
   {
    "sport": "rugby",
    "event": "Zebre v Glasgow Warriors",
@@ -47,169 +71,100 @@
    "why": "90% Glasgow Warriors, rating 1707 v 1172, form WLWDW, away, calls at this level won 88% (138)"
   },
   {
-   "sport": "football",
-   "event": "Arsenal v Ipswich Town",
-   "comp": "Premier League",
-   "lg": "en.1",
-   "country": "England",
-   "tier": 1,
-   "when": "2027-01-02T15:00:00Z",
+   "sport": "rugby",
+   "event": "Leinster v Ulster",
+   "comp": "URC",
+   "when": "2027-01-02T19:45Z",
    "date": "2027-01-02",
-   "selection": "Arsenal",
-   "opp": "Ipswich Town",
-   "side": "h",
-   "home": "Arsenal",
-   "away": "Ipswich Town",
-   "p": 0.8103,
-   "modelPick": "Arsenal",
-   "list": false,
-   "reserve": false,
-   "hit": 0.8444,
-   "hitN": 379,
-   "score": [
-    2,
-    0
+   "selection": "Leinster",
+   "opp": "Ulster",
+   "p": 0.8499,
+   "modelPick": "Leinster",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.793,
+   "hitN": 87,
+   "id": "604100",
+   "elo": [
+    1726,
+    1575
    ],
-   "xg": [
-    2.36,
-    0.65
-   ],
-   "rankH": null,
-   "rankA": null,
+   "homeSide": true,
+   "form": "LWLWW",
    "status": "pending",
-   "why": "81% Arsenal, likely 2-0, xG 2.4 v 0.7, calls at this level won 84% (379)"
+   "why": "85% Leinster, rating 1726 v 1575, form LWLWW, at home, calls at this level won 79% (87)"
   },
   {
-   "sport": "football",
-   "event": "RCD Espanyol de Barcelona v FC Barcelona",
-   "comp": "La Liga",
-   "lg": "es.1",
-   "country": "Spain",
-   "tier": 1,
-   "when": "2027-01-02T20:00:00Z",
+   "sport": "rugby",
+   "event": "Stade Francais Paris v Castres Olympique",
+   "comp": "Top 14",
+   "when": "2027-01-02T15:35Z",
    "date": "2027-01-02",
-   "selection": "FC Barcelona",
-   "opp": "RCD Espanyol de Barcelona",
-   "side": "a",
-   "home": "RCD Espanyol de Barcelona",
-   "away": "FC Barcelona",
-   "p": 0.8077,
-   "modelPick": "FC Barcelona",
-   "list": false,
-   "reserve": true,
-   "hit": 0.8444,
-   "hitN": 379,
-   "score": [
-    0,
-    2
+   "selection": "Stade Francais Paris",
+   "opp": "Castres Olympique",
+   "p": 0.8481,
+   "modelPick": "Stade Francais Paris",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.793,
+   "hitN": 87,
+   "id": "604457",
+   "elo": [
+    1560,
+    1411
    ],
-   "xg": [
-    0.87,
-    2.08
-   ],
-   "rankH": null,
-   "rankA": null,
+   "homeSide": true,
+   "form": "WWLLD",
    "status": "pending",
-   "why": "81% FC Barcelona, likely 0-2, xG 0.9 v 2.1, calls at this level won 84% (379)"
+   "why": "85% Stade Francais Paris, rating 1560 v 1411, form WWLLD, at home, calls at this level won 79% (87)"
   },
   {
-   "sport": "football",
-   "event": "Liverpool v Coventry City",
-   "comp": "Premier League",
-   "lg": "en.1",
-   "country": "England",
-   "tier": 1,
-   "when": "2027-01-02T15:00:00Z",
+   "sport": "rugby",
+   "event": "Clermont Auvergne v Vannes",
+   "comp": "Top 14",
+   "when": "2027-01-02T15:35Z",
    "date": "2027-01-02",
-   "selection": "Liverpool",
-   "opp": "Coventry City",
-   "side": "h",
-   "home": "Liverpool",
-   "away": "Coventry City",
-   "p": 0.7669,
-   "modelPick": "Liverpool",
-   "list": false,
-   "reserve": false,
-   "hit": 0.7879,
-   "hitN": 566,
-   "score": [
-    2,
-    0
+   "selection": "Clermont Auvergne",
+   "opp": "Vannes",
+   "p": 0.8357,
+   "modelPick": "Clermont Auvergne",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.793,
+   "hitN": 87,
+   "id": "604454",
+   "elo": [
+    1513,
+    1381
    ],
-   "xg": [
-    2.46,
-    0.93
-   ],
-   "rankH": null,
-   "rankA": null,
+   "homeSide": true,
+   "form": "LWLWW",
    "status": "pending",
-   "why": "77% Liverpool, likely 2-0, xG 2.5 v 0.9, calls at this level won 79% (566)"
+   "why": "84% Clermont Auvergne, rating 1513 v 1381, form LWLWW, at home, calls at this level won 79% (87)"
   },
   {
-   "sport": "football",
-   "event": "Stockport County v Burton Albion",
-   "comp": "League One",
-   "lg": "en.3",
-   "country": "England",
-   "tier": 3,
-   "when": "2027-01-02T15:00:00Z",
+   "sport": "rugby",
+   "event": "Sharks v Lions",
+   "comp": "URC",
+   "when": "2027-01-02T15:00Z",
    "date": "2027-01-02",
-   "selection": "Stockport County",
-   "opp": "Burton Albion",
-   "side": "h",
-   "home": "Stockport County",
-   "away": "Burton Albion",
-   "p": 0.7431,
-   "modelPick": "Stockport County",
-   "list": false,
-   "reserve": true,
-   "hit": 0.7414,
-   "hitN": 820,
-   "score": [
-    2,
-    0
+   "selection": "Sharks",
+   "opp": "Lions",
+   "p": 0.8312,
+   "modelPick": "Sharks",
+   "tierName": "Strong",
+   "list": true,
+   "hit": 0.793,
+   "hitN": 87,
+   "id": "604094",
+   "elo": [
+    1633,
+    1506
    ],
-   "xg": [
-    2.24,
-    0.73
-   ],
-   "rankH": null,
-   "rankA": null,
+   "homeSide": true,
+   "form": "LWWWW",
    "status": "pending",
-   "why": "74% Stockport County, likely 2-0, xG 2.2 v 0.7, calls at this level won 74% (820)"
-  },
-  {
-   "sport": "football",
-   "event": "Sporting Clube de Portugal v CD Santa Clara",
-   "comp": "Primeira Liga",
-   "lg": "pt.1",
-   "country": "Portugal",
-   "tier": 1,
-   "when": "2027-01-02T20:30:00Z",
-   "date": "2027-01-02",
-   "selection": "Sporting Clube de Portugal",
-   "opp": "CD Santa Clara",
-   "side": "h",
-   "home": "Sporting Clube de Portugal",
-   "away": "CD Santa Clara",
-   "p": 0.7031,
-   "modelPick": "Sporting Clube de Portugal",
-   "list": false,
-   "reserve": false,
-   "hit": 0.7414,
-   "hitN": 820,
-   "score": [
-    1,
-    0
-   ],
-   "xg": [
-    1.82,
-    0.89
-   ],
-   "rankH": null,
-   "rankA": null,
-   "status": "pending",
-   "why": "70% Sporting Clube de Portugal, likely 1-0, xG 1.8 v 0.9, calls at this level won 74% (820)"
+   "why": "83% Sharks, rating 1633 v 1506, form LWWWW, at home, calls at this level won 79% (87)"
   }
  ],
  "tomorrow": [
@@ -406,5 +361,5 @@
  },
  "url": "https://github.com/douglasbakeronline/footyalmanac-hq/issues/112",
  "issue": 112,
- "text": "Good morning Douglas. Saturday 02 January, 08:37 UK.\n\n### Yesterday\n**Susie (Auditor):** football overall 56% of 41; tennis 10/15; other sports 23/26; groups landed 0/0, legs won 0/0.\n\n### Today: what matters and why\n- **Zebre v Glasgow Warriors** (URC, 15:00): 90% Glasgow Warriors, rating 1707 v 1172, form WLWDW, away, calls at this level won 88% (138)\n- **Arsenal v Ipswich Town** (Premier League, 15:00): 81% Arsenal, likely 2-0, xG 2.4 v 0.7, calls at this level won 84% (379)\n- **RCD Espanyol de Barcelona v FC Barcelona** (La Liga, 20:00): 81% FC Barcelona, likely 0-2, xG 0.9 v 2.1, calls at this level won 84% (379)\n- **Liverpool v Coventry City** (Premier League, 15:00): 77% Liverpool, likely 2-0, xG 2.5 v 0.9, calls at this level won 79% (566)\n- **Stockport County v Burton Albion** (League One, 15:00): 74% Stockport County, likely 2-0, xG 2.2 v 0.7, calls at this level won 74% (820)\n- **Sporting Clube de Portugal v CD Santa Clara** (Primeira Liga, 20:30): 70% Sporting Clube de Portugal, likely 1-0, xG 1.8 v 0.9, calls at this level won 74% (820)\n\n**Nina (Daily Board):** 341 games rated by the model today, 22 on the Daily List.\n\n### Tomorrow\n- **Real Madrid v Getafe** (La Liga, 15:15): 87% Real Madrid, likely 2-0, xG 2.3 v 0.5, calls at this level won 86% (337)\n- **FC Internazionale Milano v US Sassuolo Calcio** (Serie A, 11:30): 77% FC Internazionale Milano, likely 2-0, xG 2.8 v 0.9, calls at this level won 79% (566)\n- **Como 1907 v US Lecce** (Serie A, 14:00): 75% Como 1907, likely 1-0, xG 1.7 v 0.5, calls at this level won 79% (566)\n- **Paris v Le Havre** (Ligue 1, 16:15): 70% Paris, likely 2-0, xG 1.9 v 0.8, calls at this level won 74% (820)\n- **Parma Calcio 1913 v SSC Napoli** (Serie A, 17:00): 67% SSC Napoli, likely 0-1, xG 0.7 v 1.4, calls at this level won 68% (1240)\n\n### Three groups of five\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (150 of today's 163 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier, Multiplier (alternative), Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
+ "text": "Good afternoon Douglas. Saturday 02 January, 12:46 UK.\n\n### Updated groups from games still to start\n**Oscar (Odds Analyst):** 0 of the 0 legs below have a live bookmaker price (154 of today's 161 picks priced in all); prices from the Sports Almanac's Odds tab: API-Football for football, ESPN for US sports, The Odds API for tennis and rugby; only bookmaker-priced legs are grouped.\n\n**Jade (Accumulator Strategist):** Not enough strong picks left to start today to build a group inside the bands.\n\n**Ravi (Calibration):** Groupings review asks for a 7.2% haircut on every quoted chance, and the chances above already carry it. Held back today as not value at the real price: Multiplier, Multiplier (alternative), Multiplier.\n\nModel probabilities are footyalmanac's own; our backtest says bookmakers still price football slightly better than the model, so treat these as informed suggestions, not value bets. Accumulators multiply the bookmaker margin. Not betting advice."
 }
